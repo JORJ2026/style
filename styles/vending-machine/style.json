@@ -1,0 +1,20 @@
+{
+ "slug": "vending-machine",
+ "num": "",
+ "en": "Vending Machine",
+ "cn": "自动售货机",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of drinks and snacks behind glass, spiral coils and buttons.",
+ "line_cn": "",
+ "uses": [
+  "Choices",
+  "Automation",
+  "Snacks"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

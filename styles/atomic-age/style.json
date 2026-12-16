@@ -1,0 +1,20 @@
+{
+ "slug": "atomic-age",
+ "num": "",
+ "en": "Atomic Age",
+ "cn": "原子时代",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Starbursts, boomerangs and atoms orbiting on pastel backgrounds.",
+ "line_cn": "",
+ "uses": [
+  "Nostalgia",
+  "Science",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

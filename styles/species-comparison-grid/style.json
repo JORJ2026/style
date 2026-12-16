@@ -1,0 +1,20 @@
+{
+ "slug": "species-comparison-grid",
+ "num": "",
+ "en": "Species Comparison Grid",
+ "cn": "物种对比图",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of related species side by side with key differences.",
+ "line_cn": "",
+ "uses": [
+  "Biodiversity",
+  "Classification",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

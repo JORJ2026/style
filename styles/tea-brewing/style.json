@@ -1,0 +1,20 @@
+{
+ "slug": "tea-brewing",
+ "num": "",
+ "en": "Tea Brewing",
+ "cn": "泡茶",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Leaves unfurling in glass pots, steam and pouring rituals.",
+ "line_cn": "",
+ "uses": [
+  "Calm",
+  "Culture",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

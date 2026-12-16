@@ -1,0 +1,20 @@
+{
+ "slug": "picnic-blanket",
+ "num": "",
+ "en": "Picnic Blanket",
+ "cn": "野餐",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A gingham blanket with baskets, fruit and sandwiches in a park.",
+ "line_cn": "",
+ "uses": [
+  "Summer",
+  "Friendship",
+  "Outdoors"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

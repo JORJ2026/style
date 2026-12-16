@@ -1,0 +1,20 @@
+{
+ "slug": "field-guide-page",
+ "num": "",
+ "en": "Field Guide Page",
+ "cn": "野外图鉴",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Compact species comparisons with arrows to field marks and range maps.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Identification",
+  "Outdoors"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

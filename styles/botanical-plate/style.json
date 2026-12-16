@@ -1,0 +1,20 @@
+{
+ "slug": "botanical-plate",
+ "num": "",
+ "en": "Botanical Plate",
+ "cn": "植物学图版",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "A plant drawn life-size with dissected flower parts, numbered figures and Latin name, on cream paper.",
+ "line_cn": "",
+ "uses": [
+  "Botany",
+  "Education",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

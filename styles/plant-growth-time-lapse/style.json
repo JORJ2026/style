@@ -1,0 +1,20 @@
+{
+ "slug": "plant-growth-time-lapse",
+ "num": "",
+ "en": "Plant Growth Time-lapse",
+ "cn": "植物生长延时",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Seeds sprouting, leaves unfurling and stems turning to light.",
+ "line_cn": "",
+ "uses": [
+  "Biology",
+  "Growth",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

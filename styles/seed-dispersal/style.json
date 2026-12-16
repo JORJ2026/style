@@ -1,0 +1,20 @@
+{
+ "slug": "seed-dispersal",
+ "num": "",
+ "en": "Seed Dispersal",
+ "cn": "种子传播",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Seeds flying, floating and hitching rides across landscapes.",
+ "line_cn": "",
+ "uses": [
+  "Botany",
+  "Adaptation",
+  "Journeys"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

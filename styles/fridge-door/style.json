@@ -1,0 +1,20 @@
+{
+ "slug": "fridge-door",
+ "num": "",
+ "en": "Fridge Door",
+ "cn": "冰箱门",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Magnets, drawings, lists and photos on a fridge.",
+ "line_cn": "",
+ "uses": [
+  "Family",
+  "Homes",
+  "Reminders"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

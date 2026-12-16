@@ -1,0 +1,20 @@
+{
+ "slug": "contemporary-dance",
+ "num": "",
+ "en": "Contemporary Dance",
+ "cn": "当代舞",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Barefoot dancers in bare spaces with floor work and expressive motion.",
+ "line_cn": "",
+ "uses": [
+  "Emotion",
+  "Body",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

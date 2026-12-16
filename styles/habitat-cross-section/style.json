@@ -1,0 +1,20 @@
+{
+ "slug": "habitat-cross-section",
+ "num": "",
+ "en": "Habitat Cross-section",
+ "cn": "栖息地剖面",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "A slice through a habitat showing life above and below ground.",
+ "line_cn": "",
+ "uses": [
+  "Ecology",
+  "Soil",
+  "Biodiversity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

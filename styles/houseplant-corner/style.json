@@ -1,0 +1,20 @@
+{
+ "slug": "houseplant-corner",
+ "num": "",
+ "en": "Houseplant Corner",
+ "cn": "室内绿植",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Pots of plants by a window growing over time.",
+ "line_cn": "",
+ "uses": [
+  "Homes",
+  "Care",
+  "Growth"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

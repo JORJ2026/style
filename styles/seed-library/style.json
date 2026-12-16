@@ -1,0 +1,20 @@
+{
+ "slug": "seed-library",
+ "num": "",
+ "en": "Seed Library",
+ "cn": "种子库",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Labelled envelopes and jars of seeds in drawers.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Biodiversity",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

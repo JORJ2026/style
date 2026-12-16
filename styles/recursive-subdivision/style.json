@@ -1,0 +1,20 @@
+{
+ "slug": "recursive-subdivision",
+ "num": "",
+ "en": "Recursive Subdivision",
+ "cn": "递归分割",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Rectangles or triangles splitting again and again into finer pieces.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Organisation",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

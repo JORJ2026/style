@@ -1,0 +1,20 @@
+{
+ "slug": "steampunk",
+ "num": "",
+ "en": "Steampunk",
+ "cn": "蒸汽朋克",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Brass gears, goggles, airships and Victorian machines with steam.",
+ "line_cn": "",
+ "uses": [
+  "Fiction",
+  "Invention",
+  "Adventure"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

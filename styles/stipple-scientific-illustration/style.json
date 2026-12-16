@@ -1,0 +1,20 @@
+{
+ "slug": "stipple-scientific-illustration",
+ "num": "",
+ "en": "Stipple Scientific Illustration",
+ "cn": "点画科学插图",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Specimens shaded entirely with tiny ink dots.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Archaeology",
+  "Illustration"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

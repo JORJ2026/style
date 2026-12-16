@@ -1,0 +1,20 @@
+{
+ "slug": "street-market-stall",
+ "num": "",
+ "en": "Street Market Stall",
+ "cn": "街市摊位",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Piles of produce, handwritten price signs and awnings.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Culture",
+  "Economics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

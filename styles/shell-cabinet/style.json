@@ -1,0 +1,20 @@
+{
+ "slug": "shell-cabinet",
+ "num": "",
+ "en": "Shell Cabinet",
+ "cn": "贝壳收藏柜",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Shells arranged by spiral and size in compartments.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Maths",
+  "Collecting"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

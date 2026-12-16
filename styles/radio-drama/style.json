@@ -1,0 +1,20 @@
+{
+ "slug": "radio-drama",
+ "num": "",
+ "en": "Radio Drama",
+ "cn": "广播剧",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Story told in sound with a studio of foley artists and microphones.",
+ "line_cn": "",
+ "uses": [
+  "Storytelling",
+  "Sound",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

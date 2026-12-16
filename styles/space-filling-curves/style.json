@@ -1,0 +1,20 @@
+{
+ "slug": "space-filling-curves",
+ "num": "",
+ "en": "Space-filling Curves",
+ "cn": "空间填充曲线",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "A single line filling a square through recursive turns.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Computing",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

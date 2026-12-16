@@ -1,0 +1,20 @@
+{
+ "slug": "glove-puppet-show",
+ "num": "",
+ "en": "Glove Puppet Show",
+ "cn": "布袋戏",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Hand puppets with carved heads and embroidered robes on a small ornate stage.",
+ "line_cn": "",
+ "uses": [
+  "Legends",
+  "Festivals",
+  "Comedy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "nests",
+ "num": "",
+ "en": "Nests",
+ "cn": "鸟巢收藏",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Different bird nests from cups to hanging weaves, with materials.",
+ "line_cn": "",
+ "uses": [
+  "Birds",
+  "Architecture",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

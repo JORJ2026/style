@@ -1,0 +1,20 @@
+{
+ "slug": "herbarium-sheet",
+ "num": "",
+ "en": "Herbarium Sheet",
+ "cn": "植物标本台纸",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Pressed dried plants strapped to archival sheets with labels and barcodes.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Collections",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "ventriloquist-act",
+ "num": "",
+ "en": "Ventriloquist Act",
+ "cn": "腹语表演",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "A performer and a cheeky dummy on stage.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Dialogue",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

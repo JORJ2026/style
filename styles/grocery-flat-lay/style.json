@@ -1,0 +1,20 @@
+{
+ "slug": "grocery-flat-lay",
+ "num": "",
+ "en": "Grocery Flat Lay",
+ "cn": "食材平铺",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Overhead table with fresh ingredients arranged neatly and labelled.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Recipes",
+  "Seasons"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

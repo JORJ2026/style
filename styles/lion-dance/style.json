@@ -1,0 +1,20 @@
+{
+ "slug": "lion-dance",
+ "num": "",
+ "en": "Lion Dance",
+ "cn": "舞狮",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Two performers in a lion costume leaping on poles with drums.",
+ "line_cn": "",
+ "uses": [
+  "Festivals",
+  "Teamwork",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "fractal-zoom",
+ "num": "",
+ "en": "Fractal Zoom",
+ "cn": "分形缩放",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Endless zoom into a fractal set revealing self-similar spirals.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Infinity",
+  "Wonder"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

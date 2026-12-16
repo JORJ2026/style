@@ -1,0 +1,20 @@
+{
+ "slug": "frontier-handbills",
+ "num": "",
+ "en": "Frontier Handbills",
+ "cn": "西部传单",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Woodtype handbills nailed to boards, mixed typefaces and stars.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Announcements",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

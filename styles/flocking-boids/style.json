@@ -1,0 +1,20 @@
+{
+ "slug": "flocking-boids",
+ "num": "",
+ "en": "Flocking Boids",
+ "cn": "鸟群算法",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Swarms of agents moving like birds or fish from simple rules.",
+ "line_cn": "",
+ "uses": [
+  "Emergence",
+  "Nature",
+  "Crowds"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

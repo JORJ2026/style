@@ -1,0 +1,20 @@
+{
+ "slug": "giant-parade-puppets",
+ "num": "",
+ "en": "Giant Parade Puppets",
+ "cn": "巨型游行木偶",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Huge puppets carried through streets by teams.",
+ "line_cn": "",
+ "uses": [
+  "Festivals",
+  "Community",
+  "Scale"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

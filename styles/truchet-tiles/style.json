@@ -1,0 +1,20 @@
+{
+ "slug": "truchet-tiles",
+ "num": "",
+ "en": "Truchet Tiles",
+ "cn": "特鲁谢瓷砖",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiles with arcs or diagonals rotated randomly to form flowing mazes.",
+ "line_cn": "",
+ "uses": [
+  "Design",
+  "Patterns",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

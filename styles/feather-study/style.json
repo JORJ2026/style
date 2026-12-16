@@ -1,0 +1,20 @@
+{
+ "slug": "feather-study",
+ "num": "",
+ "en": "Feather Study",
+ "cn": "羽毛研究",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Feathers laid out by type with barbs and vane detail.",
+ "line_cn": "",
+ "uses": [
+  "Birds",
+  "Flight",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

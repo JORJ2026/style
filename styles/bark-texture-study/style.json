@@ -1,0 +1,20 @@
+{
+ "slug": "bark-texture-study",
+ "num": "",
+ "en": "Bark Texture Study",
+ "cn": "树皮纹理研究",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Close studies of tree barks with species labels.",
+ "line_cn": "",
+ "uses": [
+  "Trees",
+  "Identification",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

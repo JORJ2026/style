@@ -1,0 +1,20 @@
+{
+ "slug": "pressed-flowers",
+ "num": "",
+ "en": "Pressed Flowers",
+ "cn": "压花",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Delicate flattened petals and leaves arranged into pictures under glass.",
+ "line_cn": "",
+ "uses": [
+  "Memories",
+  "Crafts",
+  "Seasons"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

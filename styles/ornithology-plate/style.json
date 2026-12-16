@@ -1,0 +1,20 @@
+{
+ "slug": "ornithology-plate",
+ "num": "",
+ "en": "Ornithology Plate",
+ "cn": "鸟类图谱",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Life-size birds in natural poses on branches with engraved detail and hand colour.",
+ "line_cn": "",
+ "uses": [
+  "Birds",
+  "Nature",
+  "Art history"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

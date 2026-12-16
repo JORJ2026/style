@@ -1,0 +1,20 @@
+{
+ "slug": "paper-wall-calendar",
+ "num": "",
+ "en": "Paper Wall Calendar",
+ "cn": "挂历",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A hanging calendar with months flipped and days crossed.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Routines",
+  "Countdowns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

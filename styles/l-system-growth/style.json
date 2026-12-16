@@ -1,0 +1,20 @@
+{
+ "slug": "l-system-growth",
+ "num": "",
+ "en": "L-system Growth",
+ "cn": "L 系统生长",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Branching plants and fractals grown from string rewriting rules.",
+ "line_cn": "",
+ "uses": [
+  "Botany",
+  "Algorithms",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

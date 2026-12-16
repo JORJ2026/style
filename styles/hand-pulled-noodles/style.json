@@ -1,0 +1,20 @@
+{
+ "slug": "hand-pulled-noodles",
+ "num": "",
+ "en": "Hand-pulled Noodles",
+ "cn": "手拉面",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Dough stretched and folded into many strands in seconds.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Skill",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

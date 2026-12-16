@@ -1,0 +1,20 @@
+{
+ "slug": "fifties-diner",
+ "num": "",
+ "en": "Fifties Diner",
+ "cn": "50 年代餐厅",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Chrome stools, checkered floors, jukeboxes and milkshakes.",
+ "line_cn": "",
+ "uses": [
+  "Nostalgia",
+  "Food",
+  "Music"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

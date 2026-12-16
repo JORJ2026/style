@@ -1,0 +1,20 @@
+{
+ "slug": "specimen-jars",
+ "num": "",
+ "en": "Specimen Jars",
+ "cn": "标本浸制瓶",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Glass jars with preserved specimens in liquid on shelves.",
+ "line_cn": "",
+ "uses": [
+  "Museums",
+  "Science",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

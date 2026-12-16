@@ -1,0 +1,20 @@
+{
+ "slug": "synthwave",
+ "num": "",
+ "en": "Synthwave",
+ "cn": "合成波",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Neon grid horizons, sunsets with stripes and chrome lettering.",
+ "line_cn": "",
+ "uses": [
+  "Retro",
+  "Music",
+  "Tech"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

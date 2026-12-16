@@ -1,0 +1,20 @@
+{
+ "slug": "mineral-specimens",
+ "num": "",
+ "en": "Mineral Specimens",
+ "cn": "矿物标本",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Crystals and minerals on stands with labels under lights.",
+ "line_cn": "",
+ "uses": [
+  "Geology",
+  "Museums",
+  "Materials"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

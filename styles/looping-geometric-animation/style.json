@@ -1,0 +1,20 @@
+{
+ "slug": "looping-geometric-animation",
+ "num": "",
+ "en": "Looping Geometric Animation",
+ "cn": "循环几何动画",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Short perfect loops of rotating shapes, cubes and grids.",
+ "line_cn": "",
+ "uses": [
+  "Design",
+  "Intros",
+  "Cycles"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

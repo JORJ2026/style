@@ -1,0 +1,20 @@
+{
+ "slug": "bread-baking",
+ "num": "",
+ "en": "Bread Baking",
+ "cn": "烤面包",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Dough rising, scoring and oven spring with crackling crust.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Patience",
+  "Food"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "maze-generation",
+ "num": "",
+ "en": "Maze Generation",
+ "cn": "迷宫生成",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "A maze carved step by step by an algorithm, then solved.",
+ "line_cn": "",
+ "uses": [
+  "Algorithms",
+  "Puzzles",
+  "Computing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

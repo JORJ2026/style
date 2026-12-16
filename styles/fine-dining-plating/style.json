@@ -1,0 +1,20 @@
+{
+ "slug": "fine-dining-plating",
+ "num": "",
+ "en": "Fine-dining Plating",
+ "cn": "精致摆盘",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Tweezers placing tiny components on large white plates.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Precision",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

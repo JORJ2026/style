@@ -1,0 +1,20 @@
+{
+ "slug": "dieselpunk",
+ "num": "",
+ "en": "Dieselpunk",
+ "cn": "柴油朋克",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Riveted steel, art-deco machines, searchlights and oil.",
+ "line_cn": "",
+ "uses": [
+  "Fiction",
+  "Industry",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

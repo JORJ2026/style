@@ -1,0 +1,20 @@
+{
+ "slug": "sticker-sheet",
+ "num": "",
+ "en": "Sticker Sheet",
+ "cn": "贴纸页",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A sheet of die-cut stickers peeled and placed.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Rewards",
+  "Identity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

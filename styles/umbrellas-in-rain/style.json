@@ -1,0 +1,20 @@
+{
+ "slug": "umbrellas-in-rain",
+ "num": "",
+ "en": "Umbrellas in Rain",
+ "cn": "雨中雨伞",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Overhead views of umbrellas moving through rainy streets.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Weather",
+  "Individuality"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

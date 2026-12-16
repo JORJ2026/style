@@ -1,0 +1,20 @@
+{
+ "slug": "wave-interference",
+ "num": "",
+ "en": "Wave Interference",
+ "cn": "波干涉",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Ripples from sources overlapping into bright and dark bands.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Sound",
+  "Light"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

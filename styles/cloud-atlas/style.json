@@ -1,0 +1,20 @@
+{
+ "slug": "cloud-atlas",
+ "num": "",
+ "en": "Cloud Atlas",
+ "cn": "云图鉴",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Classified cloud types with names and photos or paintings.",
+ "line_cn": "",
+ "uses": [
+  "Weather",
+  "Observation",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

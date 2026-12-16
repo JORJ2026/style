@@ -1,0 +1,20 @@
+{
+ "slug": "stacked-sandwich",
+ "num": "",
+ "en": "Stacked Sandwich",
+ "cn": "叠叠三明治",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Layers stacking into a tall sandwich, each labelled.",
+ "line_cn": "",
+ "uses": [
+  "Explainers",
+  "Food",
+  "Tech"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

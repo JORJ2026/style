@@ -1,0 +1,20 @@
+{
+ "slug": "keys-and-keyrings",
+ "num": "",
+ "en": "Keys and Keyrings",
+ "cn": "钥匙串",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A bunch of keys each linked to a door or memory.",
+ "line_cn": "",
+ "uses": [
+  "Homes",
+  "Memories",
+  "Access"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

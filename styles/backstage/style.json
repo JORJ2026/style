@@ -1,0 +1,20 @@
+{
+ "slug": "backstage",
+ "num": "",
+ "en": "Backstage",
+ "cn": "后台",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Ropes, flats, prop tables and crew in the wings during a show.",
+ "line_cn": "",
+ "uses": [
+  "Teamwork",
+  "Operations",
+  "Theatre"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

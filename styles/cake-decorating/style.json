@@ -1,0 +1,20 @@
+{
+ "slug": "cake-decorating",
+ "num": "",
+ "en": "Cake Decorating",
+ "cn": "蛋糕裱花",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Piping bags creating rosettes and writing on cakes.",
+ "line_cn": "",
+ "uses": [
+  "Celebrations",
+  "Baking",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

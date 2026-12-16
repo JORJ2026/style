@@ -1,0 +1,20 @@
+{
+ "slug": "recycling-sort",
+ "num": "",
+ "en": "Recycling Sort",
+ "cn": "垃圾分类",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Items sorted into coloured bins with icons.",
+ "line_cn": "",
+ "uses": [
+  "Sustainability",
+  "Habits",
+  "Rules"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

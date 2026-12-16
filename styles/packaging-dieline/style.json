@@ -1,0 +1,20 @@
+{
+ "slug": "packaging-dieline",
+ "num": "",
+ "en": "Packaging Dieline",
+ "cn": "包装展开图",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Flat cardboard nets with fold lines that fold up into boxes.",
+ "line_cn": "",
+ "uses": [
+  "Packaging",
+  "Geometry",
+  "Products"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

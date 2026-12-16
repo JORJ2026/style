@@ -1,0 +1,20 @@
+{
+ "slug": "phenology-calendar",
+ "num": "",
+ "en": "Phenology Calendar",
+ "cn": "物候日历",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "A circular calendar of seasonal events like blooming and migration.",
+ "line_cn": "",
+ "uses": [
+  "Climate",
+  "Seasons",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "knolling",
+ "num": "",
+ "en": "Knolling",
+ "cn": "整齐平铺",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Objects laid out at right angles in a neat grid.",
+ "line_cn": "",
+ "uses": [
+  "Organisation",
+  "Kits",
+  "Products"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

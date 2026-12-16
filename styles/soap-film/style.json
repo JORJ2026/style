@@ -1,0 +1,20 @@
+{
+ "slug": "soap-film",
+ "num": "",
+ "en": "Soap Film",
+ "cn": "肥皂膜",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Swirling iridescent colours on a soap bubble film.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Fragility",
+  "Beauty"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

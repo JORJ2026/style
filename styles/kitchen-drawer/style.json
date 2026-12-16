@@ -1,0 +1,20 @@
+{
+ "slug": "kitchen-drawer",
+ "num": "",
+ "en": "Kitchen Drawer",
+ "cn": "厨房抽屉",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A drawer of utensils, each tool introduced.",
+ "line_cn": "",
+ "uses": [
+  "Cooking",
+  "Design",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

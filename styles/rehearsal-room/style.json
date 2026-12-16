@@ -1,0 +1,20 @@
+{
+ "slug": "rehearsal-room",
+ "num": "",
+ "en": "Rehearsal Room",
+ "cn": "排练厅",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Tape marks on the floor, scripts and actors in casual clothes.",
+ "line_cn": "",
+ "uses": [
+  "Practice",
+  "Teams",
+  "Theatre"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

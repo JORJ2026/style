@@ -1,0 +1,20 @@
+{
+ "slug": "wall-drawing-instructions",
+ "num": "",
+ "en": "Wall Drawing Instructions",
+ "cn": "指令墙绘",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Lines drawn on a wall following written instructions.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Algorithms",
+  "Instructions"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

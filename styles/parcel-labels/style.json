@@ -1,0 +1,20 @@
+{
+ "slug": "parcel-labels",
+ "num": "",
+ "en": "Parcel Labels",
+ "cn": "快递面单",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Boxes with shipping labels, barcodes, stamps and tape.",
+ "line_cn": "",
+ "uses": [
+  "Logistics",
+  "Delivery",
+  "Commerce"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

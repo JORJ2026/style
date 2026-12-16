@@ -1,0 +1,20 @@
+{
+ "slug": "circle-packing",
+ "num": "",
+ "en": "Circle Packing",
+ "cn": "圆填充",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Circles of varying sizes filling a shape without overlap.",
+ "line_cn": "",
+ "uses": [
+  "Design",
+  "Efficiency",
+  "Data"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

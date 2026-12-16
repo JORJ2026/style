@@ -1,0 +1,20 @@
+{
+ "slug": "visual-music",
+ "num": "",
+ "en": "Visual Music",
+ "cn": "视觉音乐",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Abstract shapes dancing exactly to music, colour and rhythm entwined.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Art",
+  "Emotion"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

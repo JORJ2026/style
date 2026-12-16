@@ -1,0 +1,20 @@
+{
+ "slug": "figure-skating",
+ "num": "",
+ "en": "Figure Skating",
+ "cn": "花样滑冰",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Skaters gliding and spinning on ice with traced lines.",
+ "line_cn": "",
+ "uses": [
+  "Sport",
+  "Physics",
+  "Grace"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

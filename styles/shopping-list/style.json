@@ -1,0 +1,20 @@
+{
+ "slug": "shopping-list",
+ "num": "",
+ "en": "Shopping List",
+ "cn": "购物清单",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A handwritten list with items ticked as they're found.",
+ "line_cn": "",
+ "uses": [
+  "Planning",
+  "Budgeting",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

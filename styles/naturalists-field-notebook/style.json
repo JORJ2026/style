@@ -1,0 +1,20 @@
+{
+ "slug": "naturalists-field-notebook",
+ "num": "",
+ "en": "Naturalist's Field Notebook",
+ "cn": "博物学家野外笔记",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Pencil sketches, watercolour dabs, notes, weather and specimen bits taped in.",
+ "line_cn": "",
+ "uses": [
+  "Fieldwork",
+  "Observation",
+  "Travel"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "entomology-drawer",
+ "num": "",
+ "en": "Entomology Drawer",
+ "cn": "昆虫标本盒",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of pinned insects with tiny labels in a glass-topped drawer.",
+ "line_cn": "",
+ "uses": [
+  "Biodiversity",
+  "Science",
+  "Museums"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

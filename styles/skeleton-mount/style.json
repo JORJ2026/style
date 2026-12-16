@@ -1,0 +1,20 @@
+{
+ "slug": "skeleton-mount",
+ "num": "",
+ "en": "Skeleton Mount",
+ "cn": "骨架复原",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Bones assembling into a full skeleton in a museum hall.",
+ "line_cn": "",
+ "uses": [
+  "Museums",
+  "Evolution",
+  "Anatomy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

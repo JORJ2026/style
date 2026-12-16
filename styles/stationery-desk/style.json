@@ -1,0 +1,20 @@
+{
+ "slug": "stationery-desk",
+ "num": "",
+ "en": "Stationery Desk",
+ "cn": "文具桌面",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Pens, rulers, clips and notebooks arranged on a desk.",
+ "line_cn": "",
+ "uses": [
+  "School",
+  "Productivity",
+  "Planning"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

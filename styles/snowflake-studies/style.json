@@ -1,0 +1,20 @@
+{
+ "slug": "snowflake-studies",
+ "num": "",
+ "en": "Snowflake Studies",
+ "cn": "雪花研究",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Six-sided ice crystals photographed on black velvet.",
+ "line_cn": "",
+ "uses": [
+  "Winter",
+  "Physics",
+  "Wonder"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

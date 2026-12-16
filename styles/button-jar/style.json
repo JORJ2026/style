@@ -1,0 +1,20 @@
+{
+ "slug": "button-jar",
+ "num": "",
+ "en": "Button Jar",
+ "cn": "纽扣罐",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A glass jar of buttons poured out and sorted.",
+ "line_cn": "",
+ "uses": [
+  "Memories",
+  "Sorting",
+  "Crafts"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

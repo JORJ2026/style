@@ -1,0 +1,20 @@
+{
+ "slug": "pixel-sorting",
+ "num": "",
+ "en": "Pixel Sorting",
+ "cn": "像素排序",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of pixels sorted by brightness, streaking images.",
+ "line_cn": "",
+ "uses": [
+  "Digital art",
+  "Algorithms",
+  "Music"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "convenience-store-shelves",
+ "num": "",
+ "en": "Convenience Store Shelves",
+ "cn": "便利店货架",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Bright aisles of products, price tags and fridges.",
+ "line_cn": "",
+ "uses": [
+  "Retail",
+  "Choice",
+  "Prices"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

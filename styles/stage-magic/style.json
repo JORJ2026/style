@@ -1,0 +1,20 @@
+{
+ "slug": "stage-magic",
+ "num": "",
+ "en": "Stage Magic",
+ "cn": "舞台魔术",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Magician, assistant, cabinet and reveals under dramatic lights.",
+ "line_cn": "",
+ "uses": [
+  "Surprise",
+  "Perception",
+  "Reveals"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

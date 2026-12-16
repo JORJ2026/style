@@ -1,0 +1,20 @@
+{
+ "slug": "spice-bowls",
+ "num": "",
+ "en": "Spice Bowls",
+ "cn": "香料碗",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Small bowls of colourful spices arranged in a grid.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Trade",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

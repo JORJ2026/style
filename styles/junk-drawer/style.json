@@ -1,0 +1,20 @@
+{
+ "slug": "junk-drawer",
+ "num": "",
+ "en": "Junk Drawer",
+ "cn": "杂物抽屉",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A drawer of random things: batteries, string, keys and coupons.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Memory",
+  "Homes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

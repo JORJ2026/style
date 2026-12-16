@@ -1,0 +1,20 @@
+{
+ "slug": "late-night-talk-show",
+ "num": "",
+ "en": "Late-night Talk Show",
+ "cn": "深夜脱口秀",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Desk, city backdrop, house band and guest couch.",
+ "line_cn": "",
+ "uses": [
+  "Interviews",
+  "Humour",
+  "Recaps"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

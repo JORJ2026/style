@@ -1,0 +1,20 @@
+{
+ "slug": "toolbox",
+ "num": "",
+ "en": "Toolbox",
+ "cn": "工具箱",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A toolbox opening to trays of tools.",
+ "line_cn": "",
+ "uses": [
+  "DIY",
+  "Skills",
+  "Problem solving"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

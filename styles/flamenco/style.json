@@ -1,0 +1,20 @@
+{
+ "slug": "flamenco",
+ "num": "",
+ "en": "Flamenco",
+ "cn": "弗拉明戈",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Stamping feet, swirling skirts, clapping and guitar under warm light.",
+ "line_cn": "",
+ "uses": [
+  "Culture",
+  "Rhythm",
+  "Dance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

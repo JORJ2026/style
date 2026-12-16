@@ -1,0 +1,20 @@
+{
+ "slug": "thermal-receipt",
+ "num": "",
+ "en": "Thermal Receipt",
+ "cn": "小票",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A long curling till receipt printing line by line in grey thermal text, totals and dashed rules.",
+ "line_cn": "",
+ "uses": [
+  "Costs",
+  "Economics",
+  "Everyday humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

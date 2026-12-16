@@ -1,0 +1,20 @@
+{
+ "slug": "lost-and-found",
+ "num": "",
+ "en": "Lost and Found",
+ "cn": "失物招领箱",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A box of forgotten items each with a story.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Community",
+  "Memory"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

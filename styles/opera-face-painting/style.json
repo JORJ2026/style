@@ -1,0 +1,20 @@
+{
+ "slug": "opera-face-painting",
+ "num": "",
+ "en": "Opera Face Painting",
+ "cn": "京剧脸谱",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Bold painted masks with colour-coded characters, elaborate headdresses.",
+ "line_cn": "",
+ "uses": [
+  "Culture",
+  "Character",
+  "Symbolism"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

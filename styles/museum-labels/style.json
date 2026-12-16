@@ -1,0 +1,20 @@
+{
+ "slug": "museum-labels",
+ "num": "",
+ "en": "Museum Labels",
+ "cn": "博物馆标签",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Specimens with typed and handwritten labels, catalogue numbers and dates.",
+ "line_cn": "",
+ "uses": [
+  "Museums",
+  "Collections",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

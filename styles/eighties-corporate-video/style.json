@@ -1,0 +1,20 @@
+{
+ "slug": "eighties-corporate-video",
+ "num": "",
+ "en": "80s Corporate Video",
+ "cn": "80 年代企业宣传片",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Video graphics with chrome logos, blue gradients and stock footage.",
+ "line_cn": "",
+ "uses": [
+  "Corporate",
+  "Parody",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

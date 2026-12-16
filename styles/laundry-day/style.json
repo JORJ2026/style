@@ -1,0 +1,20 @@
+{
+ "slug": "laundry-day",
+ "num": "",
+ "en": "Laundry Day",
+ "cn": "洗衣日",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Clothes tumbling, pegs on lines and folded piles.",
+ "line_cn": "",
+ "uses": [
+  "Routines",
+  "Chores",
+  "Sustainability"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

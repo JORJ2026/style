@@ -1,0 +1,20 @@
+{
+ "slug": "studio-cooking-show",
+ "num": "",
+ "en": "Studio Cooking Show",
+ "cn": "厨艺节目",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "A kitchen set, overhead mirror shots and a cheerful host.",
+ "line_cn": "",
+ "uses": [
+  "Cooking",
+  "Recipes",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

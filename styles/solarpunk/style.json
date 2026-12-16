@@ -1,0 +1,20 @@
+{
+ "slug": "solarpunk",
+ "num": "",
+ "en": "Solarpunk",
+ "cn": "太阳朋克",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Green cities, solar panels, gardens on buildings and optimistic tech.",
+ "line_cn": "",
+ "uses": [
+  "Sustainability",
+  "Futures",
+  "Cities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

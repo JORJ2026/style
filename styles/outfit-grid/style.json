@@ -1,0 +1,20 @@
+{
+ "slug": "outfit-grid",
+ "num": "",
+ "en": "Outfit Grid",
+ "cn": "穿搭平铺",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Clothes laid flat as outfits on a floor or bed.",
+ "line_cn": "",
+ "uses": [
+  "Fashion",
+  "Packing",
+  "Style"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "morphing-tessellation",
+ "num": "",
+ "en": "Morphing Tessellation",
+ "cn": "渐变镶嵌",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Interlocking tiles that gradually transform from one shape into another.",
+ "line_cn": "",
+ "uses": [
+  "Patterns",
+  "Change",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

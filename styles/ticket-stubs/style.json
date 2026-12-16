@@ -1,0 +1,20 @@
+{
+ "slug": "ticket-stubs",
+ "num": "",
+ "en": "Ticket Stubs",
+ "cn": "票根",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Torn tickets from trains, cinemas and concerts collected.",
+ "line_cn": "",
+ "uses": [
+  "Memories",
+  "Events",
+  "Journeys"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

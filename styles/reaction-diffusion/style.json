@@ -1,0 +1,20 @@
+{
+ "slug": "reaction-diffusion",
+ "num": "",
+ "en": "Reaction-Diffusion",
+ "cn": "反应扩散",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Spots and stripes self-organising like animal coats and coral.",
+ "line_cn": "",
+ "uses": [
+  "Biology",
+  "Patterns",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

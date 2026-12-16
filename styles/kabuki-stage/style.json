@@ -1,0 +1,20 @@
+{
+ "slug": "kabuki-stage",
+ "num": "",
+ "en": "Kabuki Stage",
+ "cn": "歌舞伎",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Stylised poses, white makeup with red lines and painted backdrops.",
+ "line_cn": "",
+ "uses": [
+  "Drama",
+  "Culture",
+  "Heroes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

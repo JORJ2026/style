@@ -1,0 +1,20 @@
+{
+ "slug": "raymarched-forms",
+ "num": "",
+ "en": "Raymarched Forms",
+ "cn": "光线步进形体",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Smooth impossible shapes blending and morphing in shader space.",
+ "line_cn": "",
+ "uses": [
+  "Tech",
+  "Abstraction",
+  "Intros"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

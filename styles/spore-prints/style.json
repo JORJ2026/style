@@ -1,0 +1,20 @@
+{
+ "slug": "spore-prints",
+ "num": "",
+ "en": "Spore Prints",
+ "cn": "孢子印",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Radial patterns of spores dropped from mushroom caps onto paper.",
+ "line_cn": "",
+ "uses": [
+  "Fungi",
+  "Science",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

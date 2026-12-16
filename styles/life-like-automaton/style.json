@@ -1,0 +1,20 @@
+{
+ "slug": "life-like-automaton",
+ "num": "",
+ "en": "Life-like Automaton",
+ "cn": "生命游戏",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "A 2D grid where cells live and die by neighbour rules, gliders crawling across.",
+ "line_cn": "",
+ "uses": [
+  "Emergence",
+  "Biology",
+  "Computing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

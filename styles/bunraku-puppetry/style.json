@@ -1,0 +1,20 @@
+{
+ "slug": "bunraku-puppetry",
+ "num": "",
+ "en": "Bunraku Puppetry",
+ "cn": "文乐木偶",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Large puppets operated in full view by three black-robed puppeteers.",
+ "line_cn": "",
+ "uses": [
+  "Teamwork",
+  "Culture",
+  "Drama"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

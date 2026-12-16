@@ -1,0 +1,20 @@
+{
+ "slug": "food-web",
+ "num": "",
+ "en": "Food Web",
+ "cn": "食物网",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Species connected by arrows showing who eats whom.",
+ "line_cn": "",
+ "uses": [
+  "Ecology",
+  "Biology",
+  "Balance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "colour-interaction",
+ "num": "",
+ "en": "Colour Interaction",
+ "cn": "色彩互动",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Squares of colour that change appearance depending on neighbours.",
+ "line_cn": "",
+ "uses": [
+  "Colour theory",
+  "Design",
+  "Perception"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

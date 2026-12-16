@@ -1,0 +1,20 @@
+{
+ "slug": "golden-spiral",
+ "num": "",
+ "en": "Golden Spiral",
+ "cn": "黄金螺旋",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Squares and a spiral following the golden ratio.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Design",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

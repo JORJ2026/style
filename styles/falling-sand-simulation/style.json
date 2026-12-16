@@ -1,0 +1,20 @@
+{
+ "slug": "falling-sand-simulation",
+ "num": "",
+ "en": "Falling Sand Simulation",
+ "cn": "落沙模拟",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Pixel particles of sand, water and fire interacting.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Play",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

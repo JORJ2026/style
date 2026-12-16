@@ -1,0 +1,20 @@
+{
+ "slug": "latte-art",
+ "num": "",
+ "en": "Latte Art",
+ "cn": "拿铁拉花",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Milk poured into espresso forming hearts and rosettas.",
+ "line_cn": "",
+ "uses": [
+  "Coffee",
+  "Craft",
+  "Mornings"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "cabinet-of-curiosities",
+ "num": "",
+ "en": "Cabinet of Curiosities",
+ "cn": "珍奇柜",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Crowded shelves of shells, skulls, globes, minerals and oddities.",
+ "line_cn": "",
+ "uses": [
+  "Wonder",
+  "Collections",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

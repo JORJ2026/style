@@ -1,0 +1,20 @@
+{
+ "slug": "arts-and-crafts",
+ "num": "",
+ "en": "Arts and Crafts",
+ "cn": "工艺美术运动",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Hand-printed patterns of vines, birds and fruit with medieval craftsmanship.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Design",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

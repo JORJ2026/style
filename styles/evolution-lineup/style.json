@@ -1,0 +1,20 @@
+{
+ "slug": "evolution-lineup",
+ "num": "",
+ "en": "Evolution Lineup",
+ "cn": "演化序列",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Species shown changing over time in a row with dates.",
+ "line_cn": "",
+ "uses": [
+  "Evolution",
+  "Biology",
+  "Change"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
