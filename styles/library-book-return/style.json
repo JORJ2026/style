@@ -1,0 +1,20 @@
+{
+ "slug": "library-book-return",
+ "num": "",
+ "en": "Library Book Return",
+ "cn": "图书归还",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Books sliding into a return slot and onto a trolley.",
+ "line_cn": "",
+ "uses": [
+  "Libraries",
+  "Reading",
+  "Community"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

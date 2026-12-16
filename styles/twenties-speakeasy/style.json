@@ -1,0 +1,20 @@
+{
+ "slug": "twenties-speakeasy",
+ "num": "",
+ "en": "1920s Speakeasy",
+ "cn": "20 年代地下酒吧",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Hidden doors, jazz bands, beaded dresses and dim lamps.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Nightlife",
+  "Secrets"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

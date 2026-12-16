@@ -1,0 +1,20 @@
+{
+ "slug": "voronoi-shatter",
+ "num": "",
+ "en": "Voronoi Shatter",
+ "cn": "泰森破碎",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Objects fracturing into cell-shaped pieces.",
+ "line_cn": "",
+ "uses": [
+  "Transformation",
+  "Reveals",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

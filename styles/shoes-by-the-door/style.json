@@ -1,0 +1,20 @@
+{
+ "slug": "shoes-by-the-door",
+ "num": "",
+ "en": "Shoes by the Door",
+ "cn": "门口的鞋",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A family's shoes piled by the entrance telling who's home.",
+ "line_cn": "",
+ "uses": [
+  "Family",
+  "Homes",
+  "Routines"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "machine-age",
+ "num": "",
+ "en": "Machine Age",
+ "cn": "机器时代",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Gleaming engines, gears and skyscrapers celebrated in bold graphics.",
+ "line_cn": "",
+ "uses": [
+  "Industry",
+  "History",
+  "Progress"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

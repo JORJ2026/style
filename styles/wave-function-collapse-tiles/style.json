@@ -1,0 +1,20 @@
+{
+ "slug": "wave-function-collapse-tiles",
+ "num": "",
+ "en": "Wave Function Collapse Tiles",
+ "cn": "波函数坍缩瓷砖",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of uncertain tiles resolving one by one into a coherent map from adjacency rules.",
+ "line_cn": "",
+ "uses": [
+  "Games",
+  "Algorithms",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

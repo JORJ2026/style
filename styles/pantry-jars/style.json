@@ -1,0 +1,20 @@
+{
+ "slug": "pantry-jars",
+ "num": "",
+ "en": "Pantry Jars",
+ "cn": "储物罐",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Glass jars of grains, beans and pasta in rows.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Organisation",
+  "Sustainability"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

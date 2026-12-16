@@ -1,0 +1,20 @@
+{
+ "slug": "river-delta-patterns",
+ "num": "",
+ "en": "River Delta Patterns",
+ "cn": "河流三角洲",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Branching channels spreading into the sea from above.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Rivers",
+  "Change"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

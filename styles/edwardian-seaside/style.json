@@ -1,0 +1,20 @@
+{
+ "slug": "edwardian-seaside",
+ "num": "",
+ "en": "Edwardian Seaside",
+ "cn": "爱德华时代海滨",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Piers, bathing machines, striped tents and promenades.",
+ "line_cn": "",
+ "uses": [
+  "Leisure",
+  "History",
+  "Seaside"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

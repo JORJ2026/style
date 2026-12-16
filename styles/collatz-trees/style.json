@@ -1,0 +1,20 @@
+{
+ "slug": "collatz-trees",
+ "num": "",
+ "en": "Collatz Trees",
+ "cn": "考拉兹树",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Branching paths of numbers bending like seaweed.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Mystery",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "ecological-succession",
+ "num": "",
+ "en": "Ecological Succession",
+ "cn": "生态演替",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Bare ground becoming forest over decades.",
+ "line_cn": "",
+ "uses": [
+  "Ecology",
+  "Recovery",
+  "Time"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

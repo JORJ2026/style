@@ -1,0 +1,20 @@
+{
+ "slug": "dark-academia",
+ "num": "",
+ "en": "Dark Academia",
+ "cn": "暗黑学院风",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Old libraries, tweed, candlelight and leather books.",
+ "line_cn": "",
+ "uses": [
+  "Study",
+  "Literature",
+  "Mood"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "ising-model",
+ "num": "",
+ "en": "Ising Model",
+ "cn": "伊辛模型",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Spins flipping into domains as temperature changes.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Consensus",
+  "Systems"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

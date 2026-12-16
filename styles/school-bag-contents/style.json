@@ -1,0 +1,20 @@
+{
+ "slug": "school-bag-contents",
+ "num": "",
+ "en": "School Bag Contents",
+ "cn": "书包里的东西",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A school bag emptied onto a desk showing a student's day.",
+ "line_cn": "",
+ "uses": [
+  "School",
+  "Students",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "mailbox",
+ "num": "",
+ "en": "Mailbox",
+ "cn": "信箱",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A mailbox with letters, bills and parcels arriving.",
+ "line_cn": "",
+ "uses": [
+  "Communication",
+  "Waiting",
+  "Homes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

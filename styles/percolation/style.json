@@ -1,0 +1,20 @@
+{
+ "slug": "percolation",
+ "num": "",
+ "en": "Percolation",
+ "cn": "渗流",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Random open cells connecting until a path spans the grid.",
+ "line_cn": "",
+ "uses": [
+  "Networks",
+  "Thresholds",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

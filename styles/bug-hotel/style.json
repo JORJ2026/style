@@ -1,0 +1,20 @@
+{
+ "slug": "bug-hotel",
+ "num": "",
+ "en": "Bug Hotel",
+ "cn": "昆虫旅馆",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Stacked logs, canes and pine cones housing insects.",
+ "line_cn": "",
+ "uses": [
+  "Gardens",
+  "Biodiversity",
+  "Making"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

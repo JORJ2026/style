@@ -1,0 +1,20 @@
+{
+ "slug": "owl-pellet-dissection",
+ "num": "",
+ "en": "Owl Pellet Dissection",
+ "cn": "猫头鹰食丸",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiny bones sorted from a pellet and matched to a chart.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Food chains",
+  "Owls"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

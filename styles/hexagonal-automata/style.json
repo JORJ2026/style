@@ -1,0 +1,20 @@
+{
+ "slug": "hexagonal-automata",
+ "num": "",
+ "en": "Hexagonal Automata",
+ "cn": "六边形元胞",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Cellular rules on a honeycomb grid forming snowflake-like growth.",
+ "line_cn": "",
+ "uses": [
+  "Emergence",
+  "Crystals",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "sand-grain-microscopy",
+ "num": "",
+ "en": "Sand Grain Microscopy",
+ "cn": "沙粒显微",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Magnified sand revealing shells, crystals and coloured grains.",
+ "line_cn": "",
+ "uses": [
+  "Geology",
+  "Wonder",
+  "Beaches"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

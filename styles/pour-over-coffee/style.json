@@ -1,0 +1,20 @@
+{
+ "slug": "pour-over-coffee",
+ "num": "",
+ "en": "Pour-over Coffee",
+ "cn": "手冲咖啡",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A slow spiral of water over coffee grounds blooming in a paper filter, steam in side light.",
+ "line_cn": "",
+ "uses": [
+  "Mornings",
+  "Coffee",
+  "Process"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

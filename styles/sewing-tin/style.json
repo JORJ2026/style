@@ -1,0 +1,20 @@
+{
+ "slug": "sewing-tin",
+ "num": "",
+ "en": "Sewing Tin",
+ "cn": "针线盒",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A biscuit tin full of threads, buttons and needles.",
+ "line_cn": "",
+ "uses": [
+  "Family",
+  "Repair",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

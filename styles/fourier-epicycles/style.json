@@ -1,0 +1,20 @@
+{
+ "slug": "fourier-epicycles",
+ "num": "",
+ "en": "Fourier Epicycles",
+ "cn": "傅里叶本轮",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Chains of rotating circles drawing a complex shape.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Signals",
+  "Wonder"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "single-line-tsp-art",
+ "num": "",
+ "en": "Single-line TSP Art",
+ "cn": "旅行商单线画",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "An image drawn with one continuous non-crossing line.",
+ "line_cn": "",
+ "uses": [
+  "Algorithms",
+  "Art",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

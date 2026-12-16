@@ -1,0 +1,20 @@
+{
+ "slug": "beehive-frames",
+ "num": "",
+ "en": "Beehive Frames",
+ "cn": "蜂巢框",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Frames of honeycomb with bees, brood and capped honey.",
+ "line_cn": "",
+ "uses": [
+  "Bees",
+  "Teamwork",
+  "Food"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "compost-bin",
+ "num": "",
+ "en": "Compost Bin",
+ "cn": "堆肥箱",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Food scraps turning into soil with worms over time.",
+ "line_cn": "",
+ "uses": [
+  "Gardening",
+  "Cycles",
+  "Sustainability"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

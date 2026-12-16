@@ -1,0 +1,20 @@
+{
+ "slug": "accordion-book",
+ "num": "",
+ "en": "Accordion Book",
+ "cn": "经折装",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Folded concertina books opening into long continuous pictures or texts.",
+ "line_cn": "",
+ "uses": [
+  "Books",
+  "Journeys",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

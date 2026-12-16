@@ -1,0 +1,20 @@
+{
+ "slug": "cable-tangle",
+ "num": "",
+ "en": "Cable Tangle",
+ "cn": "缠绕的线",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Knotted chargers and cables untangling.",
+ "line_cn": "",
+ "uses": [
+  "Tech",
+  "Humour",
+  "Complexity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "koch-snowflake",
+ "num": "",
+ "en": "Koch Snowflake",
+ "cn": "科赫雪花",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "A triangle growing infinitely wiggly edges.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Infinity",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

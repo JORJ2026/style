@@ -1,0 +1,20 @@
+{
+ "slug": "ironing",
+ "num": "",
+ "en": "Ironing",
+ "cn": "熨衣服",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "An iron gliding over a crumpled shirt with steam bursts.",
+ "line_cn": "",
+ "uses": [
+  "Chores",
+  "Preparation",
+  "Satisfaction"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

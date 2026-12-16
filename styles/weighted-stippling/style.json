@@ -1,0 +1,20 @@
+{
+ "slug": "weighted-stippling",
+ "num": "",
+ "en": "Weighted Stippling",
+ "cn": "加权点画",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Images rendered as evenly spaced dots placed by algorithm.",
+ "line_cn": "",
+ "uses": [
+  "Algorithms",
+  "Art",
+  "Images"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

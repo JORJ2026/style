@@ -1,0 +1,20 @@
+{
+ "slug": "hedgerow-life",
+ "num": "",
+ "en": "Hedgerow Life",
+ "cn": "树篱生态",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "A cross-section of a hedge with birds, insects and berries.",
+ "line_cn": "",
+ "uses": [
+  "Biodiversity",
+  "Farmland",
+  "Ecology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

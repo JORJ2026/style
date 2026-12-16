@@ -1,0 +1,20 @@
+{
+ "slug": "pendulum-wave",
+ "num": "",
+ "en": "Pendulum Wave",
+ "cn": "摆波",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Pendulums of different lengths creating travelling wave patterns.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Patterns",
+  "Rhythm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

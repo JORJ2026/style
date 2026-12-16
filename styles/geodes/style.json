@@ -1,0 +1,20 @@
+{
+ "slug": "geodes",
+ "num": "",
+ "en": "Geodes",
+ "cn": "晶洞",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Plain rocks cracked open to reveal crystal-lined hollows.",
+ "line_cn": "",
+ "uses": [
+  "Geology",
+  "Surprise",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

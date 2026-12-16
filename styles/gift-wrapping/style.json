@@ -1,0 +1,20 @@
+{
+ "slug": "gift-wrapping",
+ "num": "",
+ "en": "Gift Wrapping",
+ "cn": "包礼物",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Paper folded around a box, tape and a ribbon bow.",
+ "line_cn": "",
+ "uses": [
+  "Gifts",
+  "Holidays",
+  "Care"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

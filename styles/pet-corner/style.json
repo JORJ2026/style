@@ -1,0 +1,20 @@
+{
+ "slug": "pet-corner",
+ "num": "",
+ "en": "Pet Corner",
+ "cn": "宠物角",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A bowl, bed and toys where a pet lives.",
+ "line_cn": "",
+ "uses": [
+  "Pets",
+  "Care",
+  "Homes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

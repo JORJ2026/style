@@ -1,0 +1,20 @@
+{
+ "slug": "packing-a-backpack",
+ "num": "",
+ "en": "Packing a Backpack",
+ "cn": "打包背包",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Items rolled and fitted into a backpack in order.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "Efficiency",
+  "Preparation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "wetland-reeds",
+ "num": "",
+ "en": "Wetland Reeds",
+ "cn": "湿地芦苇",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Reed beds, herons and still water at dawn.",
+ "line_cn": "",
+ "uses": [
+  "Wetlands",
+  "Ecology",
+  "Calm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

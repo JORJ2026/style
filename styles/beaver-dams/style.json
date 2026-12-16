@@ -1,0 +1,20 @@
+{
+ "slug": "beaver-dams",
+ "num": "",
+ "en": "Beaver Dams",
+ "cn": "河狸水坝",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Animal-built dams and lodges reshaping a valley.",
+ "line_cn": "",
+ "uses": [
+  "Ecology",
+  "Rewilding",
+  "Water"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

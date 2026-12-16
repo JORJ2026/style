@@ -1,0 +1,20 @@
+{
+ "slug": "animal-senses",
+ "num": "",
+ "en": "Animal Senses",
+ "cn": "动物感官",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Views showing how animals see, hear and smell the world.",
+ "line_cn": "",
+ "uses": [
+  "Perception",
+  "Biology",
+  "Empathy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "ammonite-fossils",
+ "num": "",
+ "en": "Ammonite Fossils",
+ "cn": "菊石化石",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Spiral fossils cut and polished showing chambers and iridescent shell.",
+ "line_cn": "",
+ "uses": [
+  "Geology",
+  "Time",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

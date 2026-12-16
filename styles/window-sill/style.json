@@ -1,0 +1,20 @@
+{
+ "slug": "window-sill",
+ "num": "",
+ "en": "Window Sill",
+ "cn": "窗台",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Plants, a cat and objects on a sill as weather changes outside.",
+ "line_cn": "",
+ "uses": [
+  "Homes",
+  "Seasons",
+  "Calm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

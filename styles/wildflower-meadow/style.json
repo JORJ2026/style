@@ -1,0 +1,20 @@
+{
+ "slug": "wildflower-meadow",
+ "num": "",
+ "en": "Wildflower Meadow",
+ "cn": "野花草甸",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Tall grasses and flowers with pollinators in summer light.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Summer",
+  "Rewilding"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

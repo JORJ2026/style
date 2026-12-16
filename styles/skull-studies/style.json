@@ -1,0 +1,20 @@
+{
+ "slug": "skull-studies",
+ "num": "",
+ "en": "Skull Studies",
+ "cn": "头骨研究",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Animal skulls compared side by side with teeth and eye sockets labelled.",
+ "line_cn": "",
+ "uses": [
+  "Biology",
+  "Evolution",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

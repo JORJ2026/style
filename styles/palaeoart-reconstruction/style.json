@@ -1,0 +1,20 @@
+{
+ "slug": "palaeoart-reconstruction",
+ "num": "",
+ "en": "Palaeoart Reconstruction",
+ "cn": "古生物复原画",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Extinct animals painted alive in their landscapes, built up from skeleton to muscle to skin.",
+ "line_cn": "",
+ "uses": [
+  "Palaeontology",
+  "Science",
+  "Museums"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

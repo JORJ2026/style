@@ -1,0 +1,20 @@
+{
+ "slug": "hyperbolic-tiling",
+ "num": "",
+ "en": "Hyperbolic Tiling",
+ "cn": "双曲镶嵌",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiles shrinking toward a disc edge in a curved space.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Art",
+  "Geometry"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

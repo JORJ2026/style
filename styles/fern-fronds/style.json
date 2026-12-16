@@ -1,0 +1,20 @@
+{
+ "slug": "fern-fronds",
+ "num": "",
+ "en": "Fern Fronds",
+ "cn": "蕨类叶片",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Uncurling fiddleheads and fractal fronds.",
+ "line_cn": "",
+ "uses": [
+  "Growth",
+  "Nature",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

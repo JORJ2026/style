@@ -1,0 +1,20 @@
+{
+ "slug": "bezier-curves",
+ "num": "",
+ "en": "Bézier Curves",
+ "cn": "贝塞尔曲线",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Control points and handles bending smooth curves.",
+ "line_cn": "",
+ "uses": [
+  "Design",
+  "Maths",
+  "Type"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

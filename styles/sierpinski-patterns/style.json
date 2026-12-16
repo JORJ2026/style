@@ -1,0 +1,20 @@
+{
+ "slug": "sierpinski-patterns",
+ "num": "",
+ "en": "Sierpinski Patterns",
+ "cn": "谢尔宾斯基图形",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Triangles subdividing into ever smaller holes.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Recursion",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "one-tree-four-seasons",
+ "num": "",
+ "en": "One Tree, Four Seasons",
+ "cn": "一棵树的四季",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "The same tree shown through spring, summer, autumn and winter.",
+ "line_cn": "",
+ "uses": [
+  "Seasons",
+  "Time",
+  "Change"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

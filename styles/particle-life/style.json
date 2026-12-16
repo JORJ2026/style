@@ -1,0 +1,20 @@
+{
+ "slug": "particle-life",
+ "num": "",
+ "en": "Particle Life",
+ "cn": "粒子生命",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Coloured particles attracting and repelling into lifelike clusters.",
+ "line_cn": "",
+ "uses": [
+  "Emergence",
+  "Simulation",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

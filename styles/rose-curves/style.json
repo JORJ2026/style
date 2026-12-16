@@ -1,0 +1,20 @@
+{
+ "slug": "rose-curves",
+ "num": "",
+ "en": "Rose Curves",
+ "cn": "玫瑰曲线",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Polar curves drawing petal shapes as parameters change.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Patterns",
+  "Beauty"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

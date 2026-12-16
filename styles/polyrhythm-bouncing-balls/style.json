@@ -1,0 +1,20 @@
+{
+ "slug": "polyrhythm-bouncing-balls",
+ "num": "",
+ "en": "Polyrhythm Bouncing Balls",
+ "cn": "弹球复节奏",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Balls bouncing at different rates creating rhythmic patterns.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Maths",
+  "Rhythm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

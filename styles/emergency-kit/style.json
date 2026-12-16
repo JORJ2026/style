@@ -1,0 +1,20 @@
+{
+ "slug": "emergency-kit",
+ "num": "",
+ "en": "Emergency Kit",
+ "cn": "应急包",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Torch, water, radio and supplies laid out in a kit.",
+ "line_cn": "",
+ "uses": [
+  "Safety",
+  "Preparedness",
+  "Planning"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "nature-table",
+ "num": "",
+ "en": "Nature Table",
+ "cn": "自然角",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "A classroom table of found leaves, nests, stones and labels.",
+ "line_cn": "",
+ "uses": [
+  "School",
+  "Nature",
+  "Observation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

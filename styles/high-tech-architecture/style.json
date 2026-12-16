@@ -1,0 +1,20 @@
+{
+ "slug": "high-tech-architecture",
+ "num": "",
+ "en": "High-tech Architecture",
+ "cn": "高技派建筑",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Exposed structure, coloured pipes on the outside and glass.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Engineering",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

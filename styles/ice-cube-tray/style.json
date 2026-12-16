@@ -1,0 +1,20 @@
+{
+ "slug": "ice-cube-tray",
+ "num": "",
+ "en": "Ice Cube Tray",
+ "cn": "冰格",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Water freezing into cubes and popping out.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Summer",
+  "Kitchen"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

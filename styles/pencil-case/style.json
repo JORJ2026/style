@@ -1,0 +1,20 @@
+{
+ "slug": "pencil-case",
+ "num": "",
+ "en": "Pencil Case",
+ "cn": "铅笔盒",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A pencil case opening to pens, erasers and a ruler.",
+ "line_cn": "",
+ "uses": [
+  "School",
+  "Tools",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

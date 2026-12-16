@@ -1,0 +1,20 @@
+{
+ "slug": "pond-dipping",
+ "num": "",
+ "en": "Pond Dipping",
+ "cn": "池塘捞生物",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Nets dipped into ponds, creatures sorted in white trays.",
+ "line_cn": "",
+ "uses": [
+  "Ecology",
+  "Kids",
+  "Freshwater"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

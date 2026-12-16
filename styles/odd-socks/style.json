@@ -1,0 +1,20 @@
+{
+ "slug": "odd-socks",
+ "num": "",
+ "en": "Odd Socks",
+ "cn": "单只袜子",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A pile of mismatched socks searching for pairs.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Chores",
+  "Matching"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

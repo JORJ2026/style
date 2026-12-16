@@ -1,0 +1,20 @@
+{
+ "slug": "camouflage-studies",
+ "num": "",
+ "en": "Camouflage Studies",
+ "cn": "伪装研究",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Animals hidden in their habitats, then revealed.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Perception",
+  "Adaptation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

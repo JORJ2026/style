@@ -1,0 +1,20 @@
+{
+ "slug": "animal-coat-patterns",
+ "num": "",
+ "en": "Animal Coat Patterns",
+ "cn": "动物皮毛花纹",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Stripes, spots and rosettes compared and explained.",
+ "line_cn": "",
+ "uses": [
+  "Biology",
+  "Patterns",
+  "Evolution"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

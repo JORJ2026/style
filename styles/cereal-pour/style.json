@@ -1,0 +1,20 @@
+{
+ "slug": "cereal-pour",
+ "num": "",
+ "en": "Cereal Pour",
+ "cn": "倒麦片",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Cereal tumbling into a bowl and milk splashing in slow motion.",
+ "line_cn": "",
+ "uses": [
+  "Mornings",
+  "Physics",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

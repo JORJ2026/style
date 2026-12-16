@@ -1,0 +1,20 @@
+{
+ "slug": "additive-colour-circles",
+ "num": "",
+ "en": "Additive Colour Circles",
+ "cn": "RGB 叠加圆",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Red, green and blue light circles overlapping into white.",
+ "line_cn": "",
+ "uses": [
+  "Colour",
+  "Light",
+  "Screens"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

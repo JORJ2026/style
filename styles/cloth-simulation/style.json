@@ -1,0 +1,20 @@
+{
+ "slug": "cloth-simulation",
+ "num": "",
+ "en": "Cloth Simulation",
+ "cn": "布料模拟",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Fabric falling, draping and fluttering over shapes.",
+ "line_cn": "",
+ "uses": [
+  "Reveals",
+  "Physics",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

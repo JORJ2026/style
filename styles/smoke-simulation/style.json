@@ -1,0 +1,20 @@
+{
+ "slug": "smoke-simulation",
+ "num": "",
+ "en": "Smoke Simulation",
+ "cn": "烟雾模拟",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Curling wisps of smoke rising and swirling.",
+ "line_cn": "",
+ "uses": [
+  "Mood",
+  "Physics",
+  "Transience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

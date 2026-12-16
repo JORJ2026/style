@@ -1,0 +1,20 @@
+{
+ "slug": "desert-life",
+ "num": "",
+ "en": "Desert Life",
+ "cn": "沙漠生命",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Animals adapted to heat moving at dawn and dusk.",
+ "line_cn": "",
+ "uses": [
+  "Deserts",
+  "Adaptation",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

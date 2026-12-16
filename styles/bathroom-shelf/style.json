@@ -1,0 +1,20 @@
+{
+ "slug": "bathroom-shelf",
+ "num": "",
+ "en": "Bathroom Shelf",
+ "cn": "浴室置物架",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Bottles, toothbrushes and jars on a tiled shelf.",
+ "line_cn": "",
+ "uses": [
+  "Homes",
+  "Routines",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

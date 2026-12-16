@@ -1,0 +1,20 @@
+{
+ "slug": "washing-up",
+ "num": "",
+ "en": "Washing Up",
+ "cn": "洗碗",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Suds, plates and hands in a sink with a dish rack filling.",
+ "line_cn": "",
+ "uses": [
+  "Chores",
+  "Routines",
+  "Homes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

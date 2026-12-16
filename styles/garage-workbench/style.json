@@ -1,0 +1,20 @@
+{
+ "slug": "garage-workbench",
+ "num": "",
+ "en": "Garage Workbench",
+ "cn": "车库工作台",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Pegboards, vices and projects in progress.",
+ "line_cn": "",
+ "uses": [
+  "DIY",
+  "Repair",
+  "Making"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

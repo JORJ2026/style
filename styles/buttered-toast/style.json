@@ -1,0 +1,20 @@
+{
+ "slug": "buttered-toast",
+ "num": "",
+ "en": "Buttered Toast",
+ "cn": "黄油吐司",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Toast popping up and butter melting across.",
+ "line_cn": "",
+ "uses": [
+  "Mornings",
+  "Comfort",
+  "Food"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

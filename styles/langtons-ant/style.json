@@ -1,0 +1,20 @@
+{
+ "slug": "langtons-ant",
+ "num": "",
+ "en": "Langton's Ant",
+ "cn": "兰顿蚂蚁",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "A single ant flipping cells, chaos then a highway emerges.",
+ "line_cn": "",
+ "uses": [
+  "Emergence",
+  "Computing",
+  "Surprise"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

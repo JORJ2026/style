@@ -1,0 +1,20 @@
+{
+ "slug": "renaissance-garden",
+ "num": "",
+ "en": "Renaissance Garden",
+ "cn": "文艺复兴园林",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Terraces, fountains, clipped hedges and geometric parterres.",
+ "line_cn": "",
+ "uses": [
+  "Gardens",
+  "History",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

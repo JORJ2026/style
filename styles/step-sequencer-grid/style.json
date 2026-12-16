@@ -1,0 +1,20 @@
+{
+ "slug": "step-sequencer-grid",
+ "num": "",
+ "en": "Step Sequencer Grid",
+ "cn": "步进音序网格",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of lit squares triggering sounds as a playhead sweeps.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Patterns",
+  "Loops"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

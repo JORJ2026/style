@@ -1,0 +1,20 @@
+{
+ "slug": "mathematical-knots",
+ "num": "",
+ "en": "Mathematical Knots",
+ "cn": "数学纽结",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Smooth 3D knotted tubes rotating.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Topology",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

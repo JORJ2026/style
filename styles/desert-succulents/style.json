@@ -1,0 +1,20 @@
+{
+ "slug": "desert-succulents",
+ "num": "",
+ "en": "Desert Succulents",
+ "cn": "沙漠多肉",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Spiky cacti and rosettes storing water under harsh sun.",
+ "line_cn": "",
+ "uses": [
+  "Plants",
+  "Deserts",
+  "Resilience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

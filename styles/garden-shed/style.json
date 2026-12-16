@@ -1,0 +1,20 @@
+{
+ "slug": "garden-shed",
+ "num": "",
+ "en": "Garden Shed",
+ "cn": "园艺工具棚",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Tools hung on walls, pots stacked and seed trays on benches.",
+ "line_cn": "",
+ "uses": [
+  "Gardening",
+  "Seasons",
+  "Homes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

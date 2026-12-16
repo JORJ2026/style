@@ -1,0 +1,20 @@
+{
+ "slug": "jellyfish",
+ "num": "",
+ "en": "Jellyfish",
+ "cn": "水母",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Translucent bells pulsing with trailing tentacles.",
+ "line_cn": "",
+ "uses": [
+  "Oceans",
+  "Calm",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

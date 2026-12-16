@@ -1,0 +1,20 @@
+{
+ "slug": "decorations-box",
+ "num": "",
+ "en": "Decorations Box",
+ "cn": "节日装饰箱",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A box of ornaments unpacked with memories attached.",
+ "line_cn": "",
+ "uses": [
+  "Traditions",
+  "Family",
+  "Memories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

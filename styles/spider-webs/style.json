@@ -1,0 +1,20 @@
+{
+ "slug": "spider-webs",
+ "num": "",
+ "en": "Spider Webs",
+ "cn": "蛛网",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Dew-covered orb webs glinting in morning light.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Engineering",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

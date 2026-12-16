@@ -1,0 +1,20 @@
+{
+ "slug": "camping-gear",
+ "num": "",
+ "en": "Camping Gear",
+ "cn": "露营装备",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Tent, stove, lantern and sleeping bag laid out then set up.",
+ "line_cn": "",
+ "uses": [
+  "Outdoors",
+  "Adventure",
+  "Planning"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

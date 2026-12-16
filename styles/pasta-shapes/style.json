@@ -1,0 +1,20 @@
+{
+ "slug": "pasta-shapes",
+ "num": "",
+ "en": "Pasta Shapes",
+ "cn": "意面形状",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Dried pasta shapes arranged and named in a grid.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Culture",
+  "Classification"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

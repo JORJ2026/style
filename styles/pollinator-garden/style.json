@@ -1,0 +1,20 @@
+{
+ "slug": "pollinator-garden",
+ "num": "",
+ "en": "Pollinator Garden",
+ "cn": "传粉者花园",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Flowers chosen for bees and butterflies with visits shown.",
+ "line_cn": "",
+ "uses": [
+  "Gardening",
+  "Pollination",
+  "Food"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

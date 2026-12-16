@@ -1,0 +1,20 @@
+{
+ "slug": "coral-reef-survey",
+ "num": "",
+ "en": "Coral Reef Survey",
+ "cn": "珊瑚礁调查",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Divers with transect lines and quadrats counting coral and fish.",
+ "line_cn": "",
+ "uses": [
+  "Oceans",
+  "Climate",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

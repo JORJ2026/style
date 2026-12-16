@@ -1,0 +1,20 @@
+{
+ "slug": "posterised-colour",
+ "num": "",
+ "en": "Posterised Colour",
+ "cn": "色彩量化",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Images reduced to a few flat colour levels.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Compression",
+  "Simplification"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

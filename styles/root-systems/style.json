@@ -1,0 +1,20 @@
+{
+ "slug": "root-systems",
+ "num": "",
+ "en": "Root Systems",
+ "cn": "根系",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Root networks revealed below the soil line.",
+ "line_cn": "",
+ "uses": [
+  "Plants",
+  "Foundations",
+  "Ecology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

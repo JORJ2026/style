@@ -1,0 +1,20 @@
+{
+ "slug": "rain-boots",
+ "num": "",
+ "en": "Rain Boots",
+ "cn": "雨靴",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Bright boots splashing in puddles on rainy days.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Rain",
+  "Joy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "genetic-algorithm-evolution",
+ "num": "",
+ "en": "Genetic Algorithm Evolution",
+ "cn": "遗传算法进化",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Creatures or shapes improving generation by generation.",
+ "line_cn": "",
+ "uses": [
+  "AI",
+  "Optimisation",
+  "Evolution"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "gilded-age-mansion",
+ "num": "",
+ "en": "Gilded Age Mansion",
+ "cn": "镀金时代豪宅",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Marble halls, gilded ceilings and grand staircases.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Architecture",
+  "Society"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

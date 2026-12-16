@@ -1,0 +1,20 @@
+{
+ "slug": "moving-boxes",
+ "num": "",
+ "en": "Moving Boxes",
+ "cn": "搬家纸箱",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Labelled cardboard boxes stacked in empty rooms.",
+ "line_cn": "",
+ "uses": [
+  "Change",
+  "Moving",
+  "Beginnings"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "double-pendulum-chaos",
+ "num": "",
+ "en": "Double Pendulum Chaos",
+ "cn": "双摆混沌",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Two linked pendulums swinging unpredictably with traces.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Chaos",
+  "Prediction"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

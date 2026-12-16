@@ -1,0 +1,20 @@
+{
+ "slug": "alarm-clock",
+ "num": "",
+ "en": "Alarm Clock",
+ "cn": "闹钟",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "A ringing clock, a hand reaching to snooze.",
+ "line_cn": "",
+ "uses": [
+  "Mornings",
+  "Habits",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

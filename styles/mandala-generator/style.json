@@ -1,0 +1,20 @@
+{
+ "slug": "mandala-generator",
+ "num": "",
+ "en": "Mandala Generator",
+ "cn": "曼陀罗生成",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Radial symmetric patterns built from mirrored strokes.",
+ "line_cn": "",
+ "uses": [
+  "Design",
+  "Calm",
+  "Symmetry"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

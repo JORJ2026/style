@@ -1,0 +1,20 @@
+{
+ "slug": "refillable-bottles",
+ "num": "",
+ "en": "Refillable Bottles",
+ "cn": "可重复使用水瓶",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Bottles refilled at fountains instead of buying new.",
+ "line_cn": "",
+ "uses": [
+  "Sustainability",
+  "Habits",
+  "Everyday"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

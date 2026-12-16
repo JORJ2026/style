@@ -1,0 +1,20 @@
+{
+ "slug": "carnivorous-plants",
+ "num": "",
+ "en": "Carnivorous Plants",
+ "cn": "食虫植物",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Traps snapping, pitchers and sticky leaves catching insects.",
+ "line_cn": "",
+ "uses": [
+  "Plants",
+  "Adaptation",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

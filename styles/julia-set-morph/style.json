@@ -1,0 +1,20 @@
+{
+ "slug": "julia-set-morph",
+ "num": "",
+ "en": "Julia Set Morph",
+ "cn": "朱利亚集变换",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "Fractal shapes morphing as a single parameter moves.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Chaos",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

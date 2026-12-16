@@ -1,0 +1,20 @@
+{
+ "slug": "bird-feeder-cam",
+ "num": "",
+ "en": "Bird Feeder Cam",
+ "cn": "喂鸟器摄像头",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "A fixed camera on a garden feeder with visiting birds.",
+ "line_cn": "",
+ "uses": [
+  "Birds",
+  "Gardens",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

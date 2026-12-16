@@ -1,0 +1,20 @@
+{
+ "slug": "georgian-townhouse",
+ "num": "",
+ "en": "Georgian Townhouse",
+ "cn": "乔治亚联排屋",
+ "category_en": "Period Design",
+ "category_cn": "年代设计",
+ "film": "",
+ "film_cn": "",
+ "line": "Brick terraces, sash windows, fanlights and iron railings.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "History",
+  "Housing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

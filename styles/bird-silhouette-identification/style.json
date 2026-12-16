@@ -1,0 +1,20 @@
+{
+ "slug": "bird-silhouette-identification",
+ "num": "",
+ "en": "Bird Silhouette Identification",
+ "cn": "鸟类剪影识别",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Black silhouettes of birds in flight and perched for identification.",
+ "line_cn": "",
+ "uses": [
+  "Birds",
+  "Identification",
+  "Outdoors"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

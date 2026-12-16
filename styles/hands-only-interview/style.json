@@ -1,0 +1,20 @@
+{
+ "slug": "hands-only-interview",
+ "num": "",
+ "en": "Hands-only Interview",
+ "cn": "只拍双手的访谈",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "An interview filmed only on the speaker's hands as they work, gesture and rest.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Testimony",
+  "Work"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

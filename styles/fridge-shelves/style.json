@@ -1,0 +1,20 @@
+{
+ "slug": "fridge-shelves",
+ "num": "",
+ "en": "Fridge Shelves",
+ "cn": "冰箱内部",
+ "category_en": "Everyday Matter",
+ "category_cn": "日常物件",
+ "film": "",
+ "film_cn": "",
+ "line": "Inside a fridge with labelled containers and a light.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Planning",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

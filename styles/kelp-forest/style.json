@@ -1,0 +1,20 @@
+{
+ "slug": "kelp-forest",
+ "num": "",
+ "en": "Kelp Forest",
+ "cn": "海藻森林",
+ "category_en": "Natural History",
+ "category_cn": "博物图志",
+ "film": "",
+ "film_cn": "",
+ "line": "Towering golden kelp swaying with light shafts and fish.",
+ "line_cn": "",
+ "uses": [
+  "Oceans",
+  "Ecology",
+  "Calm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

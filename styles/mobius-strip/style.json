@@ -1,0 +1,20 @@
+{
+ "slug": "mobius-strip",
+ "num": "",
+ "en": "Möbius Strip",
+ "cn": "莫比乌斯环",
+ "category_en": "Abstract & Generative",
+ "category_cn": "抽象生成",
+ "film": "",
+ "film_cn": "",
+ "line": "A twisted band with one side, an ant walking forever.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Topology",
+  "Paradox"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
