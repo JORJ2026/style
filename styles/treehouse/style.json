@@ -1,0 +1,20 @@
+{
+ "slug": "treehouse",
+ "num": "",
+ "en": "Treehouse",
+ "cn": "树屋",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Wooden rooms among branches with rope bridges and ladders.",
+ "line_cn": "",
+ "uses": [
+  "Childhood",
+  "Nature",
+  "Adventure"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

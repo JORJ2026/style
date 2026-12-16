@@ -1,0 +1,20 @@
+{
+ "slug": "public-baths",
+ "num": "",
+ "en": "Public Baths",
+ "cn": "公共浴场",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiled pools, steam and arches in bathhouses.",
+ "line_cn": "",
+ "uses": [
+  "Wellbeing",
+  "History",
+  "Community"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

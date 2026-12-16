@@ -1,0 +1,20 @@
+{
+ "slug": "castle-keep",
+ "num": "",
+ "en": "Castle Keep",
+ "cn": "城堡主楼",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Stone towers, battlements and courtyards on a hill.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Heritage",
+  "Tourism"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "railway-station-hall",
+ "num": "",
+ "en": "Railway Station Hall",
+ "cn": "火车站大厅",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Iron and glass sheds over platforms with clocks.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "History",
+  "Cities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

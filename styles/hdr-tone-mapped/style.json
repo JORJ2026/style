@@ -1,0 +1,20 @@
+{
+ "slug": "hdr-tone-mapped",
+ "num": "",
+ "en": "HDR Tone-mapped",
+ "cn": "HDR 色调映射",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Over-detailed images with glowing halos and intense local contrast.",
+ "line_cn": "",
+ "uses": [
+  "Nostalgia",
+  "Parody",
+  "Drama"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

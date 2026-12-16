@@ -1,0 +1,20 @@
+{
+ "slug": "glass-curtain-wall",
+ "num": "",
+ "en": "Glass Curtain Wall",
+ "cn": "玻璃幕墙",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Towers of reflective glass mirroring sky and neighbours.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Business",
+  "Architecture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

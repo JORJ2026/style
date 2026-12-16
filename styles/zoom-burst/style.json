@@ -1,0 +1,20 @@
+{
+ "slug": "zoom-burst",
+ "num": "",
+ "en": "Zoom Burst",
+ "cn": "变焦爆炸",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Streaks radiating from the centre from zooming during exposure.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "Reveals",
+  "Impact"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

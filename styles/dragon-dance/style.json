@@ -1,0 +1,20 @@
+{
+ "slug": "dragon-dance",
+ "num": "",
+ "en": "Dragon Dance",
+ "cn": "舞龙",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "A long dragon carried on poles weaving through streets.",
+ "line_cn": "",
+ "uses": [
+  "Festivals",
+  "Teamwork",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

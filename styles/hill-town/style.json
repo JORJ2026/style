@@ -1,0 +1,20 @@
+{
+ "slug": "hill-town",
+ "num": "",
+ "en": "Hill Town",
+ "cn": "山城",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Houses stacked up steep slopes with stairs and lanes.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "Geography",
+  "Communities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

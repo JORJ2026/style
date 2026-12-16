@@ -1,0 +1,20 @@
+{
+ "slug": "large-format-view-camera",
+ "num": "",
+ "en": "Large-format View Camera",
+ "cn": "大画幅相机",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "A photographer under a dark cloth viewing an upside-down image on ground glass.",
+ "line_cn": "",
+ "uses": [
+  "Landscapes",
+  "Craft",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

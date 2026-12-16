@@ -1,0 +1,20 @@
+{
+ "slug": "parking-garage",
+ "num": "",
+ "en": "Parking Garage",
+ "cn": "停车楼",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Ramps, columns and fluorescent light in concrete decks.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Mobility",
+  "Mood"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

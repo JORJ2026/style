@@ -1,0 +1,20 @@
+{
+ "slug": "sawtooth-factory",
+ "num": "",
+ "en": "Sawtooth Factory",
+ "cn": "锯齿屋顶工厂",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Repeating north-light roofs over long factory floors.",
+ "line_cn": "",
+ "uses": [
+  "Industry",
+  "History",
+  "Light"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

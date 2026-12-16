@@ -1,0 +1,20 @@
+{
+ "slug": "colour-checker-calibration",
+ "num": "",
+ "en": "Colour Checker Calibration",
+ "cn": "色卡校准",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "A colour target held in frame and colours corrected.",
+ "line_cn": "",
+ "uses": [
+  "Colour",
+  "Craft",
+  "Accuracy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "power-station",
+ "num": "",
+ "en": "Power Station",
+ "cn": "发电站",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Massive halls, turbines and chimneys.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "Industry",
+  "Scale"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

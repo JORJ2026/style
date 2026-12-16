@@ -1,0 +1,20 @@
+{
+ "slug": "film-scan-dust-and-scratches",
+ "num": "",
+ "en": "Film Scan Dust and Scratches",
+ "cn": "胶片扫描瑕疵",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Scanned negatives with dust specks, hairs and Newton rings.",
+ "line_cn": "",
+ "uses": [
+  "Archives",
+  "Film",
+  "Care"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

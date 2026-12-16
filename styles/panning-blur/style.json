@@ -1,0 +1,20 @@
+{
+ "slug": "panning-blur",
+ "num": "",
+ "en": "Panning Blur",
+ "cn": "追焦",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "A sharp moving subject against a streaked background.",
+ "line_cn": "",
+ "uses": [
+  "Sport",
+  "Speed",
+  "Movement"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

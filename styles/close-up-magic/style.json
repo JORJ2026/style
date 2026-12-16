@@ -1,0 +1,20 @@
+{
+ "slug": "close-up-magic",
+ "num": "",
+ "en": "Close-up Magic",
+ "cn": "近景魔术",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Cards and coins vanishing at a table under close camera.",
+ "line_cn": "",
+ "uses": [
+  "Perception",
+  "Surprise",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

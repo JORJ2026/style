@@ -1,0 +1,20 @@
+{
+ "slug": "lith-print",
+ "num": "",
+ "en": "Lith Print",
+ "cn": "里斯冲印",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Grainy prints with peachy highlights and deep blacks.",
+ "line_cn": "",
+ "uses": [
+  "Mood",
+  "Craft",
+  "Portraits"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

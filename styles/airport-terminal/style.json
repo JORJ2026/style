@@ -1,0 +1,20 @@
+{
+ "slug": "airport-terminal",
+ "num": "",
+ "en": "Airport Terminal",
+ "cn": "机场航站楼",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Vast halls with curved roofs, departure boards and travellers.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "Journeys",
+  "Architecture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

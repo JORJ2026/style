@@ -1,0 +1,20 @@
+{
+ "slug": "monumental-axis",
+ "num": "",
+ "en": "Monumental Axis",
+ "cn": "纪念性轴线",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Long symmetrical avenues ending in grand buildings.",
+ "line_cn": "",
+ "uses": [
+  "Civic",
+  "Design",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "pagoda",
+ "num": "",
+ "en": "Pagoda",
+ "cn": "宝塔",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiered towers with upturned eaves and bells.",
+ "line_cn": "",
+ "uses": [
+  "Heritage",
+  "Engineering",
+  "Calm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

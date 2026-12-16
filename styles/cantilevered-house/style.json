@@ -1,0 +1,20 @@
+{
+ "slug": "cantilevered-house",
+ "num": "",
+ "en": "Cantilevered House",
+ "cn": "悬挑住宅",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Houses projecting dramatically over cliffs or water.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Architecture",
+  "Views"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

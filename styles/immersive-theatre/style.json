@@ -1,0 +1,20 @@
+{
+ "slug": "immersive-theatre",
+ "num": "",
+ "en": "Immersive Theatre",
+ "cn": "沉浸式戏剧",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Audiences in masks wandering rooms as scenes unfold around them.",
+ "line_cn": "",
+ "uses": [
+  "Experiences",
+  "Mystery",
+  "Theatre"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "shutter-and-aperture",
+ "num": "",
+ "en": "Shutter and Aperture",
+ "cn": "快门与光圈",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Close-ups of aperture blades closing and shutters opening.",
+ "line_cn": "",
+ "uses": [
+  "Photography",
+  "Mechanics",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "classical-indian-dance",
+ "num": "",
+ "en": "Classical Indian Dance",
+ "cn": "印度古典舞",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Precise hand gestures, rhythmic footwork with ankle bells and expressive eyes on a temple-like stage.",
+ "line_cn": "",
+ "uses": [
+  "Culture",
+  "Dance",
+  "Storytelling"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

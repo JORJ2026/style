@@ -1,0 +1,20 @@
+{
+ "slug": "doors-of-a-city",
+ "num": "",
+ "en": "Doors of a City",
+ "cn": "城市之门",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of colourful doors from one city.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Identity",
+  "Diversity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

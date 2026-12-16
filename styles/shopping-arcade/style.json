@@ -1,0 +1,20 @@
+{
+ "slug": "shopping-arcade",
+ "num": "",
+ "en": "Shopping Arcade",
+ "cn": "拱廊商业街",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Glass-roofed passages lined with small shops.",
+ "line_cn": "",
+ "uses": [
+  "Retail",
+  "Cities",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

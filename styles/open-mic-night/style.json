@@ -1,0 +1,20 @@
+{
+ "slug": "open-mic-night",
+ "num": "",
+ "en": "Open Mic Night",
+ "cn": "开放麦",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "A small café stage with a mic stand and nervous performers.",
+ "line_cn": "",
+ "uses": [
+  "Community",
+  "Courage",
+  "Creativity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "green-roof-house",
+ "num": "",
+ "en": "Green Roof House",
+ "cn": "绿色屋顶住宅",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Houses with grass and plants growing on their roofs.",
+ "line_cn": "",
+ "uses": [
+  "Sustainability",
+  "Homes",
+  "Ecology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

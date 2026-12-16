@@ -1,0 +1,20 @@
+{
+ "slug": "open-plan-office",
+ "num": "",
+ "en": "Open-plan Office",
+ "cn": "开放式办公室",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of desks, plants and meeting pods.",
+ "line_cn": "",
+ "uses": [
+  "Work",
+  "Design",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "rooftops",
+ "num": "",
+ "en": "Rooftops",
+ "cn": "屋顶景观",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Seas of roofs, water tanks, aerials and gardens.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Hidden spaces",
+  "Life"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

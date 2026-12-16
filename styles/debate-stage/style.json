@@ -1,0 +1,20 @@
+{
+ "slug": "debate-stage",
+ "num": "",
+ "en": "Debate Stage",
+ "cn": "辩论赛舞台",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Podiums, timers and teams arguing points.",
+ "line_cn": "",
+ "uses": [
+  "Reasoning",
+  "Education",
+  "Debate"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

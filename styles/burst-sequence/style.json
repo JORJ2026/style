@@ -1,0 +1,20 @@
+{
+ "slug": "burst-sequence",
+ "num": "",
+ "en": "Burst Sequence",
+ "cn": "连拍序列",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Rapid frames of a moment shown as a sequence.",
+ "line_cn": "",
+ "uses": [
+  "Sport",
+  "Moments",
+  "Selection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

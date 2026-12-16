@@ -1,0 +1,20 @@
+{
+ "slug": "hotel-lobby",
+ "num": "",
+ "en": "Hotel Lobby",
+ "cn": "酒店大堂",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Grand lobbies with chandeliers, desks and luggage carts.",
+ "line_cn": "",
+ "uses": [
+  "Hospitality",
+  "Travel",
+  "Stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

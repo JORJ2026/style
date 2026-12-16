@@ -1,0 +1,20 @@
+{
+ "slug": "medium-format-square",
+ "num": "",
+ "en": "Medium-format Square",
+ "cn": "中画幅方构图",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Square frames with centred subjects and creamy tones.",
+ "line_cn": "",
+ "uses": [
+  "Portraits",
+  "Composition",
+  "Calm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

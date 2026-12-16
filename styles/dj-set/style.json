@@ -1,0 +1,20 @@
+{
+ "slug": "dj-set",
+ "num": "",
+ "en": "DJ Set",
+ "cn": "DJ 打碟",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Decks, mixer, hands on knobs and a dancing crowd.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Events",
+  "Energy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

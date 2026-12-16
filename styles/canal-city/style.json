@@ -1,0 +1,20 @@
+{
+ "slug": "canal-city",
+ "num": "",
+ "en": "Canal City",
+ "cn": "水城",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Houses rising from canals with bridges and boats.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Water",
+  "Travel"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

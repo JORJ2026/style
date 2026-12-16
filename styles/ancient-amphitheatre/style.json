@@ -1,0 +1,20 @@
+{
+ "slug": "ancient-amphitheatre",
+ "num": "",
+ "en": "Ancient Amphitheatre",
+ "cn": "古代剧场",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Stone tiers curving around an orchestra under the sky.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Acoustics",
+  "Theatre"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

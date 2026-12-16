@@ -1,0 +1,20 @@
+{
+ "slug": "trapeze",
+ "num": "",
+ "en": "Trapeze",
+ "cn": "空中飞人",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Flyers swinging and catching high above a net.",
+ "line_cn": "",
+ "uses": [
+  "Trust",
+  "Timing",
+  "Teamwork"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

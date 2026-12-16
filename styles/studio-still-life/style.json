@@ -1,0 +1,20 @@
+{
+ "slug": "studio-still-life",
+ "num": "",
+ "en": "Studio Still Life",
+ "cn": "静物摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Carefully lit objects on seamless backdrops with sculpted shadows.",
+ "line_cn": "",
+ "uses": [
+  "Objects",
+  "Craft",
+  "Mood"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

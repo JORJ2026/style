@@ -1,0 +1,20 @@
+{
+ "slug": "intentional-camera-movement",
+ "num": "",
+ "en": "Intentional Camera Movement",
+ "cn": "刻意晃动摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Painterly streaks from moving the camera during exposure.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Dreams",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

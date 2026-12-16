@@ -1,0 +1,20 @@
+{
+ "slug": "houseboat",
+ "num": "",
+ "en": "Houseboat",
+ "cn": "船屋",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Floating homes moored along canals with plants on decks.",
+ "line_cn": "",
+ "uses": [
+  "Living",
+  "Water",
+  "Cities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

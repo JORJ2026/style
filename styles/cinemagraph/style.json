@@ -1,0 +1,20 @@
+{
+ "slug": "cinemagraph",
+ "num": "",
+ "en": "Cinemagraph",
+ "cn": "动态照片",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "A still photo with one small element looping in motion.",
+ "line_cn": "",
+ "uses": [
+  "Ads",
+  "Calm",
+  "Focus"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

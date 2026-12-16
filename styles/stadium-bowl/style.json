@@ -1,0 +1,20 @@
+{
+ "slug": "stadium-bowl",
+ "num": "",
+ "en": "Stadium Bowl",
+ "cn": "体育场",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "A vast bowl of seats around a pitch, roof cantilevers.",
+ "line_cn": "",
+ "uses": [
+  "Sport",
+  "Events",
+  "Architecture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

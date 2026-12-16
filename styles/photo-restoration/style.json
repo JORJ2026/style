@@ -1,0 +1,20 @@
+{
+ "slug": "photo-restoration",
+ "num": "",
+ "en": "Photo Restoration",
+ "cn": "老照片修复",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Damaged old photos repaired step by step.",
+ "line_cn": "",
+ "uses": [
+  "Family",
+  "History",
+  "Care"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

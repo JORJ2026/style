@@ -1,0 +1,20 @@
+{
+ "slug": "ballroom-dancing",
+ "num": "",
+ "en": "Ballroom Dancing",
+ "cn": "交际舞",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Couples gliding in gowns and tails across a polished floor.",
+ "line_cn": "",
+ "uses": [
+  "Partnership",
+  "Grace",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

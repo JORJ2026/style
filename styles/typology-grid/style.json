@@ -1,0 +1,20 @@
+{
+ "slug": "typology-grid",
+ "num": "",
+ "en": "Typology Grid",
+ "cn": "类型学网格",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Grids of the same kind of object photographed identically.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Collections",
+  "Comparison"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

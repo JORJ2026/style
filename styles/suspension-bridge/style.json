@@ -1,0 +1,20 @@
+{
+ "slug": "suspension-bridge",
+ "num": "",
+ "en": "Suspension Bridge",
+ "cn": "悬索桥",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Cables sweeping between towers over water.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Cities",
+  "Connections"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

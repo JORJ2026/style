@@ -1,0 +1,20 @@
+{
+ "slug": "forced-perspective",
+ "num": "",
+ "en": "Forced Perspective",
+ "cn": "强迫透视",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Tricks where near and far objects interact, holding up towers.",
+ "line_cn": "",
+ "uses": [
+  "Perception",
+  "Travel",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

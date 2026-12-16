@@ -1,0 +1,20 @@
+{
+ "slug": "suburban-cul-de-sac",
+ "num": "",
+ "en": "Suburban Cul-de-sac",
+ "cn": "郊区死胡同",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Curving streets of similar houses, lawns and driveways from above.",
+ "line_cn": "",
+ "uses": [
+  "Planning",
+  "Daily life",
+  "Suburbs"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

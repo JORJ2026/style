@@ -1,0 +1,20 @@
+{
+ "slug": "warehouse-loft",
+ "num": "",
+ "en": "Warehouse Loft",
+ "cn": "仓库改造 Loft",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Brick walls, steel beams and big windows converted to homes.",
+ "line_cn": "",
+ "uses": [
+  "Reuse",
+  "Cities",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

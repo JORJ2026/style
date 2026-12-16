@@ -1,0 +1,20 @@
+{
+ "slug": "white-cube-gallery",
+ "num": "",
+ "en": "White Cube Gallery",
+ "cn": "白盒子画廊",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Bare white rooms with a few artworks and polished floors.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Minimalism",
+  "Focus"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

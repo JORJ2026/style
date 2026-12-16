@@ -1,0 +1,20 @@
+{
+ "slug": "piano-recital",
+ "num": "",
+ "en": "Piano Recital",
+ "cn": "钢琴独奏会",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "A grand piano alone on a stage, hands in close-up.",
+ "line_cn": "",
+ "uses": [
+  "Mastery",
+  "Practice",
+  "Music"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

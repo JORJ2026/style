@@ -1,0 +1,20 @@
+{
+ "slug": "aqueduct",
+ "num": "",
+ "en": "Aqueduct",
+ "cn": "水道桥",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Arches marching across a valley carrying water.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Engineering",
+  "Water"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

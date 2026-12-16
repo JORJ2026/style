@@ -1,0 +1,20 @@
+{
+ "slug": "environmental-portraits",
+ "num": "",
+ "en": "Environmental Portraits",
+ "cn": "环境肖像",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "People photographed in their workplaces with tools around them.",
+ "line_cn": "",
+ "uses": [
+  "Professions",
+  "Communities",
+  "Identity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

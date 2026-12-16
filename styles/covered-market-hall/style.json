@@ -1,0 +1,20 @@
+{
+ "slug": "covered-market-hall",
+ "num": "",
+ "en": "Covered Market Hall",
+ "cn": "室内菜市场",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Stalls under a big roof with produce, butchers and chatter.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Community",
+  "Cities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "geodesic-dome",
+ "num": "",
+ "en": "Geodesic Dome",
+ "cn": "网格穹顶",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Spheres of triangles forming domes.",
+ "line_cn": "",
+ "uses": [
+  "Geometry",
+  "Engineering",
+  "Futures"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "barns",
+ "num": "",
+ "en": "Barns",
+ "cn": "谷仓",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Red timber barns with lofts and light through slats.",
+ "line_cn": "",
+ "uses": [
+  "Farms",
+  "Heritage",
+  "Seasons"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

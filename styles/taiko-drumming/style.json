@@ -1,0 +1,20 @@
+{
+ "slug": "taiko-drumming",
+ "num": "",
+ "en": "Taiko Drumming",
+ "cn": "太鼓",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Powerful drummers striking huge drums in synchronised choreography.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "Teamwork",
+  "Rhythm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

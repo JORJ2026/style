@@ -1,0 +1,20 @@
+{
+ "slug": "jazz-club-set",
+ "num": "",
+ "en": "Jazz Club Set",
+ "cn": "爵士俱乐部",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "A small stage, smoke-free haze, candles and a combo.",
+ "line_cn": "",
+ "uses": [
+  "Improvisation",
+  "Teamwork",
+  "Music"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

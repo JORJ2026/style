@@ -1,0 +1,20 @@
+{
+ "slug": "uv-flower-photography",
+ "num": "",
+ "en": "UV Flower Photography",
+ "cn": "紫外花卉摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Flowers glowing with hidden patterns visible to bees.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Perception",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

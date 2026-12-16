@@ -1,0 +1,20 @@
+{
+ "slug": "tightrope-walking",
+ "num": "",
+ "en": "Tightrope Walking",
+ "cn": "走钢丝",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "A walker with a balance pole high above a gap.",
+ "line_cn": "",
+ "uses": [
+  "Balance",
+  "Focus",
+  "Risk"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

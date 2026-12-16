@@ -1,0 +1,20 @@
+{
+ "slug": "grain-elevators",
+ "num": "",
+ "en": "Grain Elevators",
+ "cn": "谷物筒仓",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Tall concrete silos rising from prairies.",
+ "line_cn": "",
+ "uses": [
+  "Agriculture",
+  "Industry",
+  "Landscapes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

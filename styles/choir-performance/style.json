@@ -1,0 +1,20 @@
+{
+ "slug": "choir-performance",
+ "num": "",
+ "en": "Choir Performance",
+ "cn": "合唱团演出",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of singers in matching robes with a conductor.",
+ "line_cn": "",
+ "uses": [
+  "Community",
+  "Harmony",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

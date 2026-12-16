@@ -1,0 +1,20 @@
+{
+ "slug": "windmills",
+ "num": "",
+ "en": "Windmills",
+ "cn": "风车",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Traditional mills with turning sails over flat land.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "History",
+  "Landscapes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

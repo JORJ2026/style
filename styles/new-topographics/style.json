@@ -1,0 +1,20 @@
+{
+ "slug": "new-topographics",
+ "num": "",
+ "en": "New Topographics",
+ "cn": "新地形摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Flat, neutral photographs of suburbs, car parks and industrial edges.",
+ "line_cn": "",
+ "uses": [
+  "Landscapes",
+  "Suburbia",
+  "Development"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

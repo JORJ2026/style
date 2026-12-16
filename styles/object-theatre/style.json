@@ -1,0 +1,20 @@
+{
+ "slug": "object-theatre",
+ "num": "",
+ "en": "Object Theatre",
+ "cn": "物件剧场",
+ "category_en": "Stage & Performance",
+ "category_cn": "舞台表演",
+ "film": "",
+ "film_cn": "",
+ "line": "Everyday objects manipulated on a tabletop as characters.",
+ "line_cn": "",
+ "uses": [
+  "Imagination",
+  "Humour",
+  "Stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

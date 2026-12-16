@@ -1,0 +1,20 @@
+{
+ "slug": "bracketing-exposures",
+ "num": "",
+ "en": "Bracketing Exposures",
+ "cn": "包围曝光",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Three exposures dark, normal and bright combined.",
+ "line_cn": "",
+ "uses": [
+  "Photography",
+  "Balance",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

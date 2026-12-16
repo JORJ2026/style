@@ -1,0 +1,20 @@
+{
+ "slug": "empty-swimming-pools",
+ "num": "",
+ "en": "Empty Swimming Pools",
+ "cn": "空泳池",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Drained pools with tiled lines and ladders in strange light.",
+ "line_cn": "",
+ "uses": [
+  "Mood",
+  "Seasons",
+  "Absence"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
