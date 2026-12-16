@@ -1,0 +1,20 @@
+{
+ "slug": "pleating-fabric",
+ "num": "",
+ "en": "Pleating Fabric",
+ "cn": "百褶工艺",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Fabric pressed into crisp pleats in paper moulds.",
+ "line_cn": "",
+ "uses": [
+  "Fashion",
+  "Structure",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

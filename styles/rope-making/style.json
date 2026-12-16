@@ -1,0 +1,20 @@
+{
+ "slug": "rope-making",
+ "num": "",
+ "en": "Rope Making",
+ "cn": "制绳",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Strands twisted together into rope on a ropewalk.",
+ "line_cn": "",
+ "uses": [
+  "Teamwork",
+  "Craft",
+  "Maritime"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

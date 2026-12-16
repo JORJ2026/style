@@ -1,0 +1,20 @@
+{
+ "slug": "weathering-steel",
+ "num": "",
+ "en": "Weathering Steel",
+ "cn": "耐候钢",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Rusty orange steel plates forming sculptures and facades.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Materials",
+  "Time"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

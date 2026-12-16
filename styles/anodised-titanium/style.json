@@ -1,0 +1,20 @@
+{
+ "slug": "anodised-titanium",
+ "num": "",
+ "en": "Anodised Titanium",
+ "cn": "阳极氧化钛",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Metal with rainbow colours from oxide thickness.",
+ "line_cn": "",
+ "uses": [
+  "Materials",
+  "Science",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

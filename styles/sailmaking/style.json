@@ -1,0 +1,20 @@
+{
+ "slug": "sailmaking",
+ "num": "",
+ "en": "Sailmaking",
+ "cn": "制帆",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Canvas panels cut on a loft floor and stitched into sails.",
+ "line_cn": "",
+ "uses": [
+  "Sailing",
+  "Craft",
+  "Wind"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

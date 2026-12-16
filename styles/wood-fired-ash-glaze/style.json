@@ -1,0 +1,20 @@
+{
+ "slug": "wood-fired-ash-glaze",
+ "num": "",
+ "en": "Wood-fired Ash Glaze",
+ "cn": "柴烧落灰釉",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Pots with flashing and drips where ash melted in a wood kiln.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Fire",
+  "Chance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

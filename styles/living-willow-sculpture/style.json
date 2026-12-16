@@ -1,0 +1,20 @@
+{
+ "slug": "living-willow-sculpture",
+ "num": "",
+ "en": "Living Willow Sculpture",
+ "cn": "活柳雕塑",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Willow rods woven into domes and tunnels that keep growing.",
+ "line_cn": "",
+ "uses": [
+  "Gardens",
+  "Play",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "pewter-casting",
+ "num": "",
+ "en": "Pewter Casting",
+ "cn": "锡镴铸造",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Molten pewter poured into moulds for tankards and figures.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "History",
+  "Making"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

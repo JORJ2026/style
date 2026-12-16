@@ -1,0 +1,20 @@
+{
+ "slug": "chocolate-sculpture",
+ "num": "",
+ "en": "Chocolate Sculpture",
+ "cn": "巧克力雕塑",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Tempered chocolate formed into glossy showpieces.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Craft",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

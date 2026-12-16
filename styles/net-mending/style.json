@@ -1,0 +1,20 @@
+{
+ "slug": "net-mending",
+ "num": "",
+ "en": "Net Mending",
+ "cn": "补网",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Fishermen mending nets with shuttles on quays.",
+ "line_cn": "",
+ "uses": [
+  "Repair",
+  "Community",
+  "Fishing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

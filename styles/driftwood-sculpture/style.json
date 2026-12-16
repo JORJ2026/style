@@ -1,0 +1,20 @@
+{
+ "slug": "driftwood-sculpture",
+ "num": "",
+ "en": "Driftwood Sculpture",
+ "cn": "浮木雕塑",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Animals made from bleached sea-worn wood pieces.",
+ "line_cn": "",
+ "uses": [
+  "Oceans",
+  "Reuse",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

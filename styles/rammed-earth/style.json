@@ -1,0 +1,20 @@
+{
+ "slug": "rammed-earth",
+ "num": "",
+ "en": "Rammed Earth",
+ "cn": "夯土",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Layered earth walls with visible strata.",
+ "line_cn": "",
+ "uses": [
+  "Sustainability",
+  "Architecture",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "foam-carving",
+ "num": "",
+ "en": "Foam Carving",
+ "cn": "泡沫雕刻",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Large foam blocks carved with hot wires and rasps into props.",
+ "line_cn": "",
+ "uses": [
+  "Props",
+  "Stage",
+  "Making"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

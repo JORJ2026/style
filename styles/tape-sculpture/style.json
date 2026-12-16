@@ -1,0 +1,20 @@
+{
+ "slug": "tape-sculpture",
+ "num": "",
+ "en": "Tape Sculpture",
+ "cn": "胶带雕塑",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Figures formed by wrapping packing tape around objects or people.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Absence",
+  "Imagination"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

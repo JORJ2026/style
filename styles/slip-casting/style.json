@@ -1,0 +1,20 @@
+{
+ "slug": "slip-casting",
+ "num": "",
+ "en": "Slip Casting",
+ "cn": "注浆成型",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Liquid clay poured into plaster moulds, drained and released.",
+ "line_cn": "",
+ "uses": [
+  "Manufacturing",
+  "Ceramics",
+  "Process"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

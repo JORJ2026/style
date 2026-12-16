@@ -1,0 +1,20 @@
+{
+ "slug": "alabaster",
+ "num": "",
+ "en": "Alabaster",
+ "cn": "雪花石膏",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Soft translucent stone glowing with internal light.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Light",
+  "Calm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

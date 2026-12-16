@@ -1,0 +1,20 @@
+{
+ "slug": "sand-casting-metal",
+ "num": "",
+ "en": "Sand Casting Metal",
+ "cn": "砂型铸造",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Patterns pressed in sand, molten aluminium poured and shaken out.",
+ "line_cn": "",
+ "uses": [
+  "Manufacturing",
+  "Making",
+  "Process"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

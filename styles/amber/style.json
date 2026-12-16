@@ -1,0 +1,20 @@
+{
+ "slug": "amber",
+ "num": "",
+ "en": "Amber",
+ "cn": "琥珀",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Golden fossil resin with trapped insects and bubbles.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Time",
+  "Preservation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

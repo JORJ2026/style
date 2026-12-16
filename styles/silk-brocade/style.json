@@ -1,0 +1,20 @@
+{
+ "slug": "silk-brocade",
+ "num": "",
+ "en": "Silk Brocade",
+ "cn": "云锦",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Metallic threads woven into lavish patterns on silk.",
+ "line_cn": "",
+ "uses": [
+  "Heritage",
+  "Luxury",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

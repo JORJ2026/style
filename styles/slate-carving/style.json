@@ -1,0 +1,20 @@
+{
+ "slug": "slate-carving",
+ "num": "",
+ "en": "Slate Carving",
+ "cn": "石板雕刻",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Fine lettering cut into dark slate plaques.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Memorials",
+  "Signs"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

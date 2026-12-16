@@ -1,0 +1,20 @@
+{
+ "slug": "terrazzo",
+ "num": "",
+ "en": "Terrazzo",
+ "cn": "水磨石",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Chips of stone and glass set in polished cement.",
+ "line_cn": "",
+ "uses": [
+  "Design",
+  "Floors",
+  "Materials"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

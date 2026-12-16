@@ -1,0 +1,20 @@
+{
+ "slug": "christmas-pyramids",
+ "num": "",
+ "en": "Christmas Pyramids",
+ "cn": "圣诞木塔",
+ "category_en": "World Folk Arts",
+ "category_cn": "世界民间艺术",
+ "film": "",
+ "film_cn": "",
+ "line": "Wooden tiers turned by candle heat with figures circling.",
+ "line_cn": "",
+ "uses": [
+  "Holidays",
+  "Physics",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

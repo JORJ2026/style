@@ -1,0 +1,20 @@
+{
+ "slug": "smocking",
+ "num": "",
+ "en": "Smocking",
+ "cn": "缩褶绣",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Gathered fabric stitched into honeycomb pleats.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Fashion",
+  "Texture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

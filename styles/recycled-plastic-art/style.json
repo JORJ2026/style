@@ -1,0 +1,20 @@
+{
+ "slug": "recycled-plastic-art",
+ "num": "",
+ "en": "Recycled Plastic Art",
+ "cn": "回收塑料艺术",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Sculptures made from collected bottles, caps and nets.",
+ "line_cn": "",
+ "uses": [
+  "Environment",
+  "Oceans",
+  "Recycling"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

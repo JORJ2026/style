@@ -1,0 +1,20 @@
+{
+ "slug": "crystalline-glaze",
+ "num": "",
+ "en": "Crystalline Glaze",
+ "cn": "结晶釉",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Large crystal flowers grown in glaze on porcelain.",
+ "line_cn": "",
+ "uses": [
+  "Chemistry",
+  "Ceramics",
+  "Beauty"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

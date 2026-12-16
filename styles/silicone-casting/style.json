@@ -1,0 +1,20 @@
+{
+ "slug": "silicone-casting",
+ "num": "",
+ "en": "Silicone Casting",
+ "cn": "硅胶翻模",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Moulds poured around objects and peeled to copy them.",
+ "line_cn": "",
+ "uses": [
+  "Making",
+  "Prototyping",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

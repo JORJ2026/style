@@ -1,0 +1,20 @@
+{
+ "slug": "embroidered-patches",
+ "num": "",
+ "en": "Embroidered Patches",
+ "cn": "刺绣徽章",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Satin-stitched badges with merrowed edges sewn onto jackets.",
+ "line_cn": "",
+ "uses": [
+  "Identity",
+  "Clubs",
+  "Achievements"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

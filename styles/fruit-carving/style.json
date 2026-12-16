@@ -1,0 +1,20 @@
+{
+ "slug": "fruit-carving",
+ "num": "",
+ "en": "Fruit Carving",
+ "cn": "果蔬雕刻",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Watermelons and vegetables carved into flowers.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Celebrations",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

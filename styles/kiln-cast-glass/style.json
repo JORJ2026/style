@@ -1,0 +1,20 @@
+{
+ "slug": "kiln-cast-glass",
+ "num": "",
+ "en": "Kiln-cast Glass",
+ "cn": "窑铸玻璃",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Thick translucent glass blocks with trapped bubbles and soft frosted surfaces.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Materials",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

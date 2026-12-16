@@ -1,0 +1,20 @@
+{
+ "slug": "damask-weave",
+ "num": "",
+ "en": "Damask Weave",
+ "cn": "锦缎提花",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Reversible patterns woven in one colour, visible by sheen.",
+ "line_cn": "",
+ "uses": [
+  "Luxury",
+  "Textiles",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

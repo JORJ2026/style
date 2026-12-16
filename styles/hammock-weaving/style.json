@@ -1,0 +1,20 @@
+{
+ "slug": "hammock-weaving",
+ "num": "",
+ "en": "Hammock Weaving",
+ "cn": "吊床编织",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Bright cords woven on a frame into a hammock.",
+ "line_cn": "",
+ "uses": [
+  "Rest",
+  "Craft",
+  "Summer"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

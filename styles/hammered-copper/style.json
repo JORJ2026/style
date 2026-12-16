@@ -1,0 +1,20 @@
+{
+ "slug": "hammered-copper",
+ "num": "",
+ "en": "Hammered Copper",
+ "cn": "锤纹铜器",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Copper sheet raised into bowls with hammer facets.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Materials",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

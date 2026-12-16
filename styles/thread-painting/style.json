@@ -1,0 +1,20 @@
+{
+ "slug": "thread-painting",
+ "num": "",
+ "en": "Thread Painting",
+ "cn": "线描刺绣画",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Long and short stitches blending like paint into realistic portraits.",
+ "line_cn": "",
+ "uses": [
+  "Portraits",
+  "Nature",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

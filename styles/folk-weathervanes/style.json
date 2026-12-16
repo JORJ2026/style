@@ -1,0 +1,20 @@
+{
+ "slug": "folk-weathervanes",
+ "num": "",
+ "en": "Folk Weathervanes",
+ "cn": "民间风向标",
+ "category_en": "World Folk Arts",
+ "category_cn": "世界民间艺术",
+ "film": "",
+ "film_cn": "",
+ "line": "Copper roosters and ships turning on rooftops.",
+ "line_cn": "",
+ "uses": [
+  "Farms",
+  "Weather",
+  "Tradition"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "blackwork",
+ "num": "",
+ "en": "Blackwork",
+ "cn": "黑线刺绣",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Geometric black thread patterns filling shapes on white linen.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "History",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
