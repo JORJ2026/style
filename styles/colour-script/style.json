@@ -1,0 +1,20 @@
+{
+ "slug": "colour-script",
+ "num": "",
+ "en": "Colour Script",
+ "cn": "色彩剧本",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of small paintings showing a story's colour moods across scenes.",
+ "line_cn": "",
+ "uses": [
+  "Film craft",
+  "Emotion",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "visual-recipe-sketch",
+ "num": "",
+ "en": "Visual Recipe Sketch",
+ "cn": "图解食谱速写",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Ingredients and steps drawn in pen and watercolour on one page.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Recipes",
+  "Process"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

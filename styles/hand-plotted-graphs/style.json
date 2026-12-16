@@ -1,0 +1,20 @@
+{
+ "slug": "hand-plotted-graphs",
+ "num": "",
+ "en": "Hand-plotted Graphs",
+ "cn": "手绘函数图像",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Curves plotted on graph paper from a table of values.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Physics",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "sports-season-documentary",
+ "num": "",
+ "en": "Sports Season Documentary",
+ "cn": "赛季纪录片",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Locker rooms, training, matches and interviews across a season.",
+ "line_cn": "",
+ "uses": [
+  "Sport",
+  "Teams",
+  "Perseverance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

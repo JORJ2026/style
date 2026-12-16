@@ -1,0 +1,20 @@
+{
+ "slug": "wood-turning",
+ "num": "",
+ "en": "Wood Turning",
+ "cn": "车木",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Wood spinning on a lathe while gouges shape bowls and spindles.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Making",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

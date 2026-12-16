@@ -1,0 +1,20 @@
+{
+ "slug": "diary-comic",
+ "num": "",
+ "en": "Diary Comic",
+ "cn": "日记漫画",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Simple daily comics in a notebook, one small event per strip, drawn quickly.",
+ "line_cn": "",
+ "uses": [
+  "Personal stories",
+  "Travel",
+  "Daily life"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

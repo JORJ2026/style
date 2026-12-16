@@ -1,0 +1,20 @@
+{
+ "slug": "cave-painting",
+ "num": "",
+ "en": "Cave Painting",
+ "cn": "洞穴壁画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Ochre animals and handprints on rough rock lit by flickering fire.",
+ "line_cn": "",
+ "uses": [
+  "Prehistory",
+  "History",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

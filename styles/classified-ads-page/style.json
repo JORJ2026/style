@@ -1,0 +1,20 @@
+{
+ "slug": "classified-ads-page",
+ "num": "",
+ "en": "Classified Ads Page",
+ "cn": "分类广告页",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Dense columns of tiny ads with headings.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Humour",
+  "Stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

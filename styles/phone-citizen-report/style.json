@@ -1,0 +1,20 @@
+{
+ "slug": "phone-citizen-report",
+ "num": "",
+ "en": "Phone-shot Citizen Report",
+ "cn": "手机市民报道",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Vertical phone footage with timestamps and on-screen text.",
+ "line_cn": "",
+ "uses": [
+  "Local news",
+  "Community",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

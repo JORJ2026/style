@@ -1,0 +1,20 @@
+{
+ "slug": "annotated-footage",
+ "num": "",
+ "en": "Annotated Footage",
+ "cn": "标注实拍",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Real footage with drawn arrows, circles and labels explaining what is happening.",
+ "line_cn": "",
+ "uses": [
+  "Explainers",
+  "Nature",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

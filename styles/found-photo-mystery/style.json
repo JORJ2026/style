@@ -1,0 +1,20 @@
+{
+ "slug": "found-photo-mystery",
+ "num": "",
+ "en": "Found Photo Mystery",
+ "cn": "旧照片寻人",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "An anonymous old photo investigated clue by clue.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Mystery",
+  "Archives"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

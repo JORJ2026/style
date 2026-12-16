@@ -1,0 +1,20 @@
+{
+ "slug": "wheelwright",
+ "num": "",
+ "en": "Wheelwright",
+ "cn": "车轮匠",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Spokes, hub and rim fitted, iron tyre shrunk on with fire and water.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "History",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

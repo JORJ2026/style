@@ -1,0 +1,20 @@
+{
+ "slug": "walk-and-talk-interview",
+ "num": "",
+ "en": "Walk-and-talk Interview",
+ "cn": "边走边谈",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "An interviewer and subject walking through a meaningful place while talking.",
+ "line_cn": "",
+ "uses": [
+  "Places",
+  "Memories",
+  "Interviews"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

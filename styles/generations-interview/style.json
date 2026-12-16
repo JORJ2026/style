@@ -1,0 +1,20 @@
+{
+ "slug": "generations-interview",
+ "num": "",
+ "en": "Generations Interview",
+ "cn": "两代人对话",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "An older and younger person answering the same questions side by side.",
+ "line_cn": "",
+ "uses": [
+  "Family",
+  "Change",
+  "Values"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

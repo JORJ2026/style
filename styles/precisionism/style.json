@@ -1,0 +1,20 @@
+{
+ "slug": "precisionism",
+ "num": "",
+ "en": "Precisionism",
+ "cn": "精确主义",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Clean geometric industrial scenes: factories, silos and bridges with smooth surfaces.",
+ "line_cn": "",
+ "uses": [
+  "Industry",
+  "Infrastructure",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

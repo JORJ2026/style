@@ -1,0 +1,20 @@
+{
+ "slug": "thatched-roofs",
+ "num": "",
+ "en": "Thatched Roofs",
+ "cn": "茅草屋顶",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Bundles of reed laid and beaten into thick roofs.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Heritage",
+  "Sustainability"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "fruit-crate-label",
+ "num": "",
+ "en": "Fruit Crate Label",
+ "cn": "水果箱标签",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Bold lithographed labels with orchards and fruit.",
+ "line_cn": "",
+ "uses": [
+  "Agriculture",
+  "Trade",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "crowdsourced-montage",
+ "num": "",
+ "en": "Crowdsourced Montage",
+ "cn": "众包影像拼接",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Many people's phone clips of the same moment assembled.",
+ "line_cn": "",
+ "uses": [
+  "Communities",
+  "Events",
+  "Global"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

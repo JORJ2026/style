@@ -1,0 +1,20 @@
+{
+ "slug": "paste-paper",
+ "num": "",
+ "en": "Paste Paper",
+ "cn": "糊染纸",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Coloured paste combed and stamped into patterns on paper.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Patterns",
+  "Books"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

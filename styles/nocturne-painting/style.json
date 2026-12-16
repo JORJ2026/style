@@ -1,0 +1,20 @@
+{
+ "slug": "nocturne-painting",
+ "num": "",
+ "en": "Nocturne",
+ "cn": "夜曲画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Misty night harbours in blue-grey with faint lights and fireworks.",
+ "line_cn": "",
+ "uses": [
+  "Night",
+  "Music",
+  "Reflection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

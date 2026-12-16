@@ -1,0 +1,20 @@
+{
+ "slug": "futurist-motion",
+ "num": "",
+ "en": "Futurist Motion",
+ "cn": "未来主义动感",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Repeated limbs and force lines showing speed and machines.",
+ "line_cn": "",
+ "uses": [
+  "Speed",
+  "Machines",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "ethnographic-film",
+ "num": "",
+ "en": "Ethnographic Film",
+ "cn": "民族志影片",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Long observational takes of daily practices with minimal narration and subtitled speech.",
+ "line_cn": "",
+ "uses": [
+  "Culture",
+  "Anthropology",
+  "Communities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "one-take-tour",
+ "num": "",
+ "en": "One-take Tour",
+ "cn": "一镜到底参观",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A guided tour of a place in a single continuous shot.",
+ "line_cn": "",
+ "uses": [
+  "Tours",
+  "Buildings",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

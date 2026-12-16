@@ -1,0 +1,20 @@
+{
+ "slug": "wooden-boat-building",
+ "num": "",
+ "en": "Wooden Boat Building",
+ "cn": "木船建造",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Frames, planks steamed and fastened, then launched.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Maritime",
+  "Teamwork"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

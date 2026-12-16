@@ -1,0 +1,20 @@
+{
+ "slug": "drawing-guessing-game",
+ "num": "",
+ "en": "Drawing Guessing Game",
+ "cn": "你画我猜",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A quick drawing evolving while guesses pop up beside it.",
+ "line_cn": "",
+ "uses": [
+  "Games",
+  "Teamwork",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

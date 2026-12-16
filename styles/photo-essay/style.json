@@ -1,0 +1,20 @@
+{
+ "slug": "photo-essay",
+ "num": "",
+ "en": "Photo Essay",
+ "cn": "图片故事",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A sequence of still photographs with captions telling a story.",
+ "line_cn": "",
+ "uses": [
+  "Journalism",
+  "Stories",
+  "Communities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

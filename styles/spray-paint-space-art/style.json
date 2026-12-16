@@ -1,0 +1,20 @@
+{
+ "slug": "spray-paint-space-art",
+ "num": "",
+ "en": "Spray-paint Space Art",
+ "cn": "喷漆太空画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Street-performer spray paintings of planets and stars made with lids and stencils.",
+ "line_cn": "",
+ "uses": [
+  "Space",
+  "Street",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

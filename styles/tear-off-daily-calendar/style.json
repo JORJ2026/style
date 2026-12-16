@@ -1,0 +1,20 @@
+{
+ "slug": "tear-off-daily-calendar",
+ "num": "",
+ "en": "Tear-off Daily Calendar",
+ "cn": "撕页日历",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "A block calendar torn day by day with big numbers.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Countdowns",
+  "Routines"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

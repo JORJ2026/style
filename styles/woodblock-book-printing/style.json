@@ -1,0 +1,20 @@
+{
+ "slug": "woodblock-book-printing",
+ "num": "",
+ "en": "Woodblock Book Printing",
+ "cn": "雕版印书",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Carved page blocks inked and printed into stitched books.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Books",
+  "Printing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

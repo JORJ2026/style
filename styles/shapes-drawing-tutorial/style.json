@@ -1,0 +1,20 @@
+{
+ "slug": "shapes-drawing-tutorial",
+ "num": "",
+ "en": "Draw-it-with-shapes Tutorial",
+ "cn": "几何形画画教程",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Circles, ovals and lines building a cute animal step by step.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Drawing",
+  "Mascots"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

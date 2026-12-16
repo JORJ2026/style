@@ -1,0 +1,20 @@
+{
+ "slug": "fold-out-brochure",
+ "num": "",
+ "en": "Fold-out Brochure",
+ "cn": "折页导览册",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Tri-fold leaflets unfolding panel by panel.",
+ "line_cn": "",
+ "uses": [
+  "Tourism",
+  "Guides",
+  "Services"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

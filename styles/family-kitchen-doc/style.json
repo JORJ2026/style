@@ -1,0 +1,20 @@
+{
+ "slug": "family-kitchen-doc",
+ "num": "",
+ "en": "Family Kitchen Doc",
+ "cn": "家庭厨房纪录",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A family cooking a heritage dish with stories told at the stove.",
+ "line_cn": "",
+ "uses": [
+  "Family",
+  "Food",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

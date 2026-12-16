@@ -1,0 +1,20 @@
+{
+ "slug": "brayer-roll-textures",
+ "num": "",
+ "en": "Brayer Roll Textures",
+ "cn": "滚筒肌理",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Layered rolled ink textures with edges and overlaps.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Backgrounds",
+  "Layers"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

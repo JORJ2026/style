@@ -1,0 +1,20 @@
+{
+ "slug": "bell-casting",
+ "num": "",
+ "en": "Bell Casting",
+ "cn": "铸钟",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Moulds dug into earth, bronze poured, bells tuned by shaving.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Sound",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

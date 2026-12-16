@@ -1,0 +1,20 @@
+{
+ "slug": "graphic-recording-wall",
+ "num": "",
+ "en": "Live Graphic Recording Wall",
+ "cn": "现场图像记录墙",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A huge paper wall filled live during a conference with headings, icons and speech bubbles in bold markers.",
+ "line_cn": "",
+ "uses": [
+  "Events",
+  "Strategy",
+  "Workshops"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

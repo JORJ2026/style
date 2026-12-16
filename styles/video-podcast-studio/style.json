@@ -1,0 +1,20 @@
+{
+ "slug": "video-podcast-studio",
+ "num": "",
+ "en": "Video Podcast Studio",
+ "cn": "播客录影棚",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Two hosts with big mics in a studio, multi-cam cuts.",
+ "line_cn": "",
+ "uses": [
+  "Podcasts",
+  "Interviews",
+  "Talk"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

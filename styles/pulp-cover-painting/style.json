@@ -1,0 +1,20 @@
+{
+ "slug": "pulp-cover-painting",
+ "num": "",
+ "en": "Pulp Cover Painting",
+ "cn": "低俗小说封面油画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Lurid painted covers with dramatic poses, bold titles and cheap paper.",
+ "line_cn": "",
+ "uses": [
+  "Fiction",
+  "Parody",
+  "Adventure"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

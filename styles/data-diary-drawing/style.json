@@ -1,0 +1,20 @@
+{
+ "slug": "data-diary-drawing",
+ "num": "",
+ "en": "Data Diary Drawing",
+ "cn": "手绘数据日记",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Personal data drawn by hand as symbols on postcards.",
+ "line_cn": "",
+ "uses": [
+  "Habits",
+  "Data",
+  "Friendship"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

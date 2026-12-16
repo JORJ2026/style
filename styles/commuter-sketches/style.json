@@ -1,0 +1,20 @@
+{
+ "slug": "commuter-sketches",
+ "num": "",
+ "en": "Commuter Sketches",
+ "cn": "通勤人物速写",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Quick pen sketches of passengers on trains and buses.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Observation",
+  "Daily life"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "nihonga-painting",
+ "num": "",
+ "en": "Nihonga",
+ "cn": "日本画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Mineral pigments on paper with soft flat areas, gold leaf and seasonal subjects.",
+ "line_cn": "",
+ "uses": [
+  "Seasons",
+  "Nature",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

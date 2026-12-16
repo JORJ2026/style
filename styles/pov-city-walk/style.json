@@ -1,0 +1,20 @@
+{
+ "slug": "pov-city-walk",
+ "num": "",
+ "en": "POV City Walk",
+ "cn": "第一人称城市漫步",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Stabilised first-person walk through streets at eye height.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Travel",
+  "Ambient"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

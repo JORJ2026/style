@@ -1,0 +1,20 @@
+{
+ "slug": "expedition-log",
+ "num": "",
+ "en": "Expedition Log",
+ "cn": "探险日志",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Day-numbered entries from a remote journey with maps and weather.",
+ "line_cn": "",
+ "uses": [
+  "Adventure",
+  "Research",
+  "Challenges"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

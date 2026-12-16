@@ -1,0 +1,20 @@
+{
+ "slug": "night-shift-documentary",
+ "num": "",
+ "en": "Night Shift Documentary",
+ "cn": "夜班纪录",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "People working through the night under artificial light.",
+ "line_cn": "",
+ "uses": [
+  "Work",
+  "Cities",
+  "Communities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

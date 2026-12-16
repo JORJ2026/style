@@ -1,0 +1,20 @@
+{
+ "slug": "tally-marks",
+ "num": "",
+ "en": "Tally Marks",
+ "cn": "计数划记",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of tally marks in fives on walls or paper.",
+ "line_cn": "",
+ "uses": [
+  "Counting",
+  "Time",
+  "Persistence"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "linotype-hot-metal",
+ "num": "",
+ "en": "Linotype Hot Metal",
+ "cn": "莱诺铸排",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Keyboard operators casting lines of lead type, matrices dropping.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Printing",
+  "Technology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

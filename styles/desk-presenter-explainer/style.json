@@ -1,0 +1,20 @@
+{
+ "slug": "desk-presenter-explainer",
+ "num": "",
+ "en": "Desk Presenter Explainer",
+ "cn": "主播台讲解",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A presenter at a desk with a screen beside them showing graphics.",
+ "line_cn": "",
+ "uses": [
+  "Explainers",
+  "Briefings",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

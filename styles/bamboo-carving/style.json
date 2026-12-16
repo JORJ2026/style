@@ -1,0 +1,20 @@
+{
+ "slug": "bamboo-carving",
+ "num": "",
+ "en": "Bamboo Carving",
+ "cn": "竹刻",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Scenes carved into bamboo brush pots in layered relief.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Culture",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

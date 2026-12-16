@@ -1,0 +1,20 @@
+{
+ "slug": "temari-balls",
+ "num": "",
+ "en": "Temari Balls",
+ "cn": "手鞠球",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Threads wrapped into geometric patterns on balls.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Geometry",
+  "Gifts"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

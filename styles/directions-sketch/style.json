@@ -1,0 +1,20 @@
+{
+ "slug": "directions-sketch",
+ "num": "",
+ "en": "Directions Sketch",
+ "cn": "手绘路线指引",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A quick hand-drawn map with arrows, landmarks and turn notes.",
+ "line_cn": "",
+ "uses": [
+  "Directions",
+  "Onboarding",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

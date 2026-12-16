@@ -1,0 +1,20 @@
+{
+ "slug": "reaction-picture-in-picture",
+ "num": "",
+ "en": "Reaction Picture-in-picture",
+ "cn": "画中画反应",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A presenter's face in a corner reacting to a clip.",
+ "line_cn": "",
+ "uses": [
+  "Analysis",
+  "Reviews",
+  "Teaching"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

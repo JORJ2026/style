@@ -1,0 +1,20 @@
+{
+ "slug": "countdown-listicle",
+ "num": "",
+ "en": "Countdown Listicle",
+ "cn": "排行榜倒数",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A numbered countdown from ten to one with clips and big numbers.",
+ "line_cn": "",
+ "uses": [
+  "Lists",
+  "Fun facts",
+  "Social"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

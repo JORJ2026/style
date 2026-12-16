@@ -1,0 +1,20 @@
+{
+ "slug": "palm-notes",
+ "num": "",
+ "en": "Palm Notes",
+ "cn": "手心笔记",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Notes and reminders written in pen on the palm of a hand.",
+ "line_cn": "",
+ "uses": [
+  "Memory",
+  "Humour",
+  "Reminders"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

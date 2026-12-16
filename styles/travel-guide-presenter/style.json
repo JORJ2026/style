@@ -1,0 +1,20 @@
+{
+ "slug": "travel-guide-presenter",
+ "num": "",
+ "en": "Travel Guide Presenter",
+ "cn": "旅行主持纪录",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A host walking through places talking to camera with maps and tips.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "Culture",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

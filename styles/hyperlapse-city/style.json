@@ -1,0 +1,20 @@
+{
+ "slug": "hyperlapse-city",
+ "num": "",
+ "en": "Hyperlapse City",
+ "cn": "移动延时城市",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Moving time-lapse sweeping through streets, crowds blurring.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Tourism",
+  "Energy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "animated-archive-photos",
+ "num": "",
+ "en": "Animated Archive Photos",
+ "cn": "2.5D 照片动画",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Old photographs cut into layers and moved with parallax.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Biography",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

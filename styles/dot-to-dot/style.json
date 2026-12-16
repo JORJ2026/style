@@ -1,0 +1,20 @@
+{
+ "slug": "dot-to-dot",
+ "num": "",
+ "en": "Dot-to-dot",
+ "cn": "连点成画",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Numbered dots joined in order to reveal a picture.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Sequences",
+  "Surprises"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

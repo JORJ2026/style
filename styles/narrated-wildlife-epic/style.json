@@ -1,0 +1,20 @@
+{
+ "slug": "narrated-wildlife-epic",
+ "num": "",
+ "en": "Narrated Wildlife Epic",
+ "cn": "旁白式野生动物大片",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Sweeping nature footage, dramatic narration and orchestral score.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Animals",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

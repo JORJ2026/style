@@ -1,0 +1,20 @@
+{
+ "slug": "hand-drawn-timeline-scroll",
+ "num": "",
+ "en": "Hand-drawn Timeline Scroll",
+ "cn": "手绘时间长卷",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A long paper scroll with a hand-drawn timeline and doodled events.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Projects",
+  "Biography"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

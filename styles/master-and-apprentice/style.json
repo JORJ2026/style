@@ -1,0 +1,20 @@
+{
+ "slug": "master-and-apprentice",
+ "num": "",
+ "en": "Master and Apprentice",
+ "cn": "师徒传承纪录",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Two generations working side by side, hands teaching hands.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Mentorship",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

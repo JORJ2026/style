@@ -1,0 +1,20 @@
+{
+ "slug": "painted-film-poster",
+ "num": "",
+ "en": "Painted Film Poster",
+ "cn": "手绘电影海报",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Hand-painted posters with heroic faces, montage and painted titles.",
+ "line_cn": "",
+ "uses": [
+  "Promos",
+  "Events",
+  "Parody"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

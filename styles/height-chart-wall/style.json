@@ -1,0 +1,20 @@
+{
+ "slug": "height-chart-wall",
+ "num": "",
+ "en": "Height Chart Wall",
+ "cn": "身高刻度墙",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Pencil marks and dates on a door frame showing children growing.",
+ "line_cn": "",
+ "uses": [
+  "Family",
+  "Growth",
+  "Time"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

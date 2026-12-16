@@ -1,0 +1,20 @@
+{
+ "slug": "build-time-lapse-doc",
+ "num": "",
+ "en": "Build Time-lapse Documentary",
+ "cn": "建造延时纪录",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Months of building compressed into minutes from a fixed camera with date stamps.",
+ "line_cn": "",
+ "uses": [
+  "Construction",
+  "Projects",
+  "Progress"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

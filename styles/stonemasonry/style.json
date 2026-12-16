@@ -1,0 +1,20 @@
+{
+ "slug": "stonemasonry",
+ "num": "",
+ "en": "Stonemasonry",
+ "cn": "石匠工艺",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Masons cutting and dressing blocks for arches and walls.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Craft",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

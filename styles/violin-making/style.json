@@ -1,0 +1,20 @@
+{
+ "slug": "violin-making",
+ "num": "",
+ "en": "Violin Making",
+ "cn": "制琴",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Carving arched spruce tops, bending ribs and varnishing in a workshop.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Music",
+  "Precision"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

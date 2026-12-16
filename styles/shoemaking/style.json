@@ -1,0 +1,20 @@
+{
+ "slug": "shoemaking",
+ "num": "",
+ "en": "Shoemaking",
+ "cn": "制鞋",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Leather cut, lasted and stitched into shoes by hand.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Fashion",
+  "Durability"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

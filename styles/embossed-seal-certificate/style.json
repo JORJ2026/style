@@ -1,0 +1,20 @@
+{
+ "slug": "embossed-seal-certificate",
+ "num": "",
+ "en": "Embossed Seal Certificate",
+ "cn": "钢印证书",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Certificates with raised seals, signatures and borders.",
+ "line_cn": "",
+ "uses": [
+  "Achievements",
+  "Milestones",
+  "Records"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

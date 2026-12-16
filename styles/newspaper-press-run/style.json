@@ -1,0 +1,20 @@
+{
+ "slug": "newspaper-press-run",
+ "num": "",
+ "en": "Newspaper Press Run",
+ "cn": "报纸印刷机",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Giant rollers, paper webs racing, papers folding and stacking at night.",
+ "line_cn": "",
+ "uses": [
+  "News",
+  "Industry",
+  "Deadlines"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

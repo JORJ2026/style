@@ -1,0 +1,20 @@
+{
+ "slug": "printed-menu",
+ "num": "",
+ "en": "Printed Menu",
+ "cn": "印刷菜单",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Restaurant menus with sections, dotted leaders and prices.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Restaurants",
+  "Choices"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

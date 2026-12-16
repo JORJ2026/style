@@ -1,0 +1,20 @@
+{
+ "slug": "object-biography",
+ "num": "",
+ "en": "Object Biography",
+ "cn": "物件传记",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "One object's life story from making to today.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Objects",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

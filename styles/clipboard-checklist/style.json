@@ -1,0 +1,20 @@
+{
+ "slug": "clipboard-checklist",
+ "num": "",
+ "en": "Clipboard Checklist",
+ "cn": "夹板清单",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A checklist on a clipboard ticked off item by item.",
+ "line_cn": "",
+ "uses": [
+  "Procedures",
+  "Inspections",
+  "Preparation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

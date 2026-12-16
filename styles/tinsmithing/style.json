@@ -1,0 +1,20 @@
+{
+ "slug": "tinsmithing",
+ "num": "",
+ "en": "Tinsmithing",
+ "cn": "锡匠",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Tin sheets cut, folded and soldered into lanterns and cups.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Light",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

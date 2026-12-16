@@ -1,0 +1,20 @@
+{
+ "slug": "fact-check-overlay",
+ "num": "",
+ "en": "Fact-check Overlay",
+ "cn": "事实核查标注",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A clip paused with on-screen labels rating claims and showing sources.",
+ "line_cn": "",
+ "uses": [
+  "Media literacy",
+  "Fact-checking",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

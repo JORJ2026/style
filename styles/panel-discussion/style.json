@@ -1,0 +1,20 @@
+{
+ "slug": "panel-discussion",
+ "num": "",
+ "en": "Panel Discussion",
+ "cn": "圆桌讨论",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Experts seated in a semicircle with name cards and a moderator.",
+ "line_cn": "",
+ "uses": [
+  "Conferences",
+  "Debates",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

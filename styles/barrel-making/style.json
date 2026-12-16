@@ -1,0 +1,20 @@
+{
+ "slug": "barrel-making",
+ "num": "",
+ "en": "Barrel Making",
+ "cn": "制桶",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Staves raised in hoops, steamed and bent into barrels.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "History",
+  "Food"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

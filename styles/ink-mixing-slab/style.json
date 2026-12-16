@@ -1,0 +1,20 @@
+{
+ "slug": "ink-mixing-slab",
+ "num": "",
+ "en": "Ink Mixing Slab",
+ "cn": "调墨台",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Ink knifed and rolled on glass slabs to mix colours.",
+ "line_cn": "",
+ "uses": [
+  "Colour",
+  "Process",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

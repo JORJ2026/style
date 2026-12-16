@@ -1,0 +1,20 @@
+{
+ "slug": "braille-embossing",
+ "num": "",
+ "en": "Braille Embossing",
+ "cn": "盲文压印",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Raised dot patterns embossed in paper, read by fingertips.",
+ "line_cn": "",
+ "uses": [
+  "Accessibility",
+  "Communication",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
