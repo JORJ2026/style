@@ -1,0 +1,20 @@
+{
+ "slug": "indoor-floor-map",
+ "num": "",
+ "en": "Indoor Floor Map",
+ "cn": "室内地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Floor plans of malls and museums with levels and you-are-here.",
+ "line_cn": "",
+ "uses": [
+  "Venues",
+  "Navigation",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

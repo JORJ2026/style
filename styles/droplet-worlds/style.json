@@ -1,0 +1,20 @@
+{
+ "slug": "droplet-worlds",
+ "num": "",
+ "en": "Droplet Worlds",
+ "cn": "水滴里的世界",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Scenes reflected and refracted inside water droplets on leaves.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Perspective",
+  "Wonder"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

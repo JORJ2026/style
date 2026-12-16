@@ -1,0 +1,20 @@
+{
+ "slug": "bullet-graph",
+ "num": "",
+ "en": "Bullet Graph",
+ "cn": "子弹图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A bar against bands with a target marker.",
+ "line_cn": "",
+ "uses": [
+  "Goals",
+  "KPIs",
+  "Progress"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

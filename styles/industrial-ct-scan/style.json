@@ -1,0 +1,20 @@
+{
+ "slug": "industrial-ct-scan",
+ "num": "",
+ "en": "Industrial CT Scan",
+ "cn": "工业 CT 扫描",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Slices through objects revealing internal structure in greyscale.",
+ "line_cn": "",
+ "uses": [
+  "Manufacturing",
+  "Archaeology",
+  "Inspection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

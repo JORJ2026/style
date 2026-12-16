@@ -1,0 +1,20 @@
+{
+ "slug": "paper-airplanes",
+ "num": "",
+ "en": "Paper Airplanes",
+ "cn": "纸飞机",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Folded planes gliding across rooms and skies.",
+ "line_cn": "",
+ "uses": [
+  "Ideas",
+  "Physics",
+  "Play"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

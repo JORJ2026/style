@@ -1,0 +1,20 @@
+{
+ "slug": "soil-core-sample",
+ "num": "",
+ "en": "Soil Core Sample",
+ "cn": "土壤柱样",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A cylinder of soil showing layers, roots and colours.",
+ "line_cn": "",
+ "uses": [
+  "Soil",
+  "Farming",
+  "Ecology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

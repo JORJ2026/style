@@ -1,0 +1,20 @@
+{
+ "slug": "glacier-time-lapse",
+ "num": "",
+ "en": "Glacier Time-lapse",
+ "cn": "冰川延时",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Fixed cameras showing ice retreating over years.",
+ "line_cn": "",
+ "uses": [
+  "Climate",
+  "Science",
+  "Change"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

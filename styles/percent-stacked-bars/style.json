@@ -1,0 +1,20 @@
+{
+ "slug": "percent-stacked-bars",
+ "num": "",
+ "en": "100% Stacked Bars",
+ "cn": "百分比堆叠条",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Bars all to 100% split into segments.",
+ "line_cn": "",
+ "uses": [
+  "Surveys",
+  "Shares",
+  "Composition"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

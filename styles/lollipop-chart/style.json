@@ -1,0 +1,20 @@
+{
+ "slug": "lollipop-chart",
+ "num": "",
+ "en": "Lollipop Chart",
+ "cn": "棒棒糖图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Thin stems with dots at the ends.",
+ "line_cn": "",
+ "uses": [
+  "Rankings",
+  "Comparisons",
+  "Social"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

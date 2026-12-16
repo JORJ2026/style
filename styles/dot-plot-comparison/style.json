@@ -1,0 +1,20 @@
+{
+ "slug": "dot-plot-comparison",
+ "num": "",
+ "en": "Dot Plot Comparison",
+ "cn": "点图对比",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of categories with dots on a shared axis, sorted, light gridlines.",
+ "line_cn": "",
+ "uses": [
+  "Comparisons",
+  "Surveys",
+  "Rankings"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

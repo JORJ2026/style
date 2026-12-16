@@ -1,0 +1,20 @@
+{
+ "slug": "puppet-stop-motion",
+ "num": "",
+ "en": "Puppet Stop-motion",
+ "cn": "木偶定格动画",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Armatured puppets with fabric clothes and glass eyes in hand-built sets.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Craft",
+  "Emotion"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

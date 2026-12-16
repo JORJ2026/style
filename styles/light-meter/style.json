@@ -1,0 +1,20 @@
+{
+ "slug": "light-meter",
+ "num": "",
+ "en": "Light Meter",
+ "cn": "测光表",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A meter held to a face reading exposure values.",
+ "line_cn": "",
+ "uses": [
+  "Photography",
+  "Light",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

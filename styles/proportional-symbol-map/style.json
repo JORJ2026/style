@@ -1,0 +1,20 @@
+{
+ "slug": "proportional-symbol-map",
+ "num": "",
+ "en": "Proportional Symbol Map",
+ "cn": "比例符号地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Circles sized by value placed on locations.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Cities",
+  "Counts"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

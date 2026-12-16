@@ -1,0 +1,20 @@
+{
+ "slug": "observatory-dome",
+ "num": "",
+ "en": "Observatory Dome",
+ "cn": "天文台穹顶",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A dome opening at dusk and a telescope turning to the sky.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Science",
+  "Night"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

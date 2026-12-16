@@ -1,0 +1,20 @@
+{
+ "slug": "magnetic-compass",
+ "num": "",
+ "en": "Magnetic Compass",
+ "cn": "磁罗盘",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A compass needle settling north over a map.",
+ "line_cn": "",
+ "uses": [
+  "Navigation",
+  "Physics",
+  "Outdoors"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

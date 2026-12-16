@@ -1,0 +1,20 @@
+{
+ "slug": "speed-radar-gun",
+ "num": "",
+ "en": "Speed Radar Gun",
+ "cn": "测速雷达枪",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A speed reading on a handheld radar aimed at a ball or car.",
+ "line_cn": "",
+ "uses": [
+  "Sport",
+  "Physics",
+  "Safety"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

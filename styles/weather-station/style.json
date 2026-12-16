@@ -1,0 +1,20 @@
+{
+ "slug": "weather-station",
+ "num": "",
+ "en": "Weather Station",
+ "cn": "气象站",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A mast with spinning anemometer, vane and rain gauge, readouts beside it.",
+ "line_cn": "",
+ "uses": [
+  "Weather",
+  "Science",
+  "Climate"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

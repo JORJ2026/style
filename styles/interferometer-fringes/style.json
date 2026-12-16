@@ -1,0 +1,20 @@
+{
+ "slug": "interferometer-fringes",
+ "num": "",
+ "en": "Interferometer Fringes",
+ "cn": "干涉条纹",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Light and dark bands shifting as mirrors move by tiny distances.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Precision",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

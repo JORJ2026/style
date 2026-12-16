@@ -1,0 +1,20 @@
+{
+ "slug": "quadrant-chart",
+ "num": "",
+ "en": "Quadrant Chart",
+ "cn": "四象限图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Items placed on a two-axis grid with labelled quadrants.",
+ "line_cn": "",
+ "uses": [
+  "Strategy",
+  "Priorities",
+  "Business"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

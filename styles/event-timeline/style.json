@@ -1,0 +1,20 @@
+{
+ "slug": "event-timeline",
+ "num": "",
+ "en": "Event Timeline",
+ "cn": "事件时间线",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A horizontal line with labelled events, eras as bands.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Biography",
+  "Projects"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

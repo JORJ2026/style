@@ -1,0 +1,20 @@
+{
+ "slug": "burr-puzzle",
+ "num": "",
+ "en": "Burr Puzzle",
+ "cn": "鲁班锁",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Interlocking wooden sticks forming a knot that comes apart.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Craft",
+  "Structure"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

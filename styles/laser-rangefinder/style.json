@@ -1,0 +1,20 @@
+{
+ "slug": "laser-rangefinder",
+ "num": "",
+ "en": "Laser Rangefinder",
+ "cn": "激光测距仪",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A red dot on a wall and a distance readout.",
+ "line_cn": "",
+ "uses": [
+  "DIY",
+  "Measurement",
+  "Surveying"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

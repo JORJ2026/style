@@ -1,0 +1,20 @@
+{
+ "slug": "cyberpunk-diorama",
+ "num": "",
+ "en": "Cyberpunk Diorama",
+ "cn": "赛博朋克微缩",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A tiny neon street with signs, rain and steam in a box.",
+ "line_cn": "",
+ "uses": [
+  "Futures",
+  "Cities",
+  "Tech"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

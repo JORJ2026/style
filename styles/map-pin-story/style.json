@@ -1,0 +1,20 @@
+{
+ "slug": "map-pin-story",
+ "num": "",
+ "en": "Map Pin Story",
+ "cn": "地图图钉故事",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Pins dropping on a map, each opening a story card.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "Stories",
+  "Community"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

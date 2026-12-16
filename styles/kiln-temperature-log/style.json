@@ -1,0 +1,20 @@
+{
+ "slug": "kiln-temperature-log",
+ "num": "",
+ "en": "Kiln Temperature Log",
+ "cn": "窑温记录",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A kiln's firing curve plotted beside glowing cones.",
+ "line_cn": "",
+ "uses": [
+  "Ceramics",
+  "Process",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

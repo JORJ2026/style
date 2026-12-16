@@ -1,0 +1,20 @@
+{
+ "slug": "box-plot",
+ "num": "",
+ "en": "Box Plot",
+ "cn": "箱线图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Boxes, whiskers and outliers summarising distributions.",
+ "line_cn": "",
+ "uses": [
+  "Statistics",
+  "Quality",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

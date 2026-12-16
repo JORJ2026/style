@@ -1,0 +1,20 @@
+{
+ "slug": "glass-marbles",
+ "num": "",
+ "en": "Glass Marbles",
+ "cn": "玻璃弹珠",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Swirled glass marbles rolling and colliding with refractions.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Play",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

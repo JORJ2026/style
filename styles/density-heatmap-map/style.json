@@ -1,0 +1,20 @@
+{
+ "slug": "density-heatmap-map",
+ "num": "",
+ "en": "Density Heatmap Map",
+ "cn": "密度热力地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Glowing hot spots over a map where events cluster.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Demand",
+  "Activity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

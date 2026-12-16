@@ -1,0 +1,20 @@
+{
+ "slug": "magnetic-tiles",
+ "num": "",
+ "en": "Magnetic Tiles",
+ "cn": "磁力片",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Translucent coloured tiles snapping into shapes.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Geometry",
+  "Building"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

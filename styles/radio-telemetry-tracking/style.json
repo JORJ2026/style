@@ -1,0 +1,20 @@
+{
+ "slug": "radio-telemetry-tracking",
+ "num": "",
+ "en": "Radio Telemetry Tracking",
+ "cn": "无线电遥测追踪",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Antennas and beeps leading researchers to collared animals.",
+ "line_cn": "",
+ "uses": [
+  "Wildlife",
+  "Fieldwork",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

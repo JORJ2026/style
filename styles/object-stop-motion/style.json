@@ -1,0 +1,20 @@
+{
+ "slug": "object-stop-motion",
+ "num": "",
+ "en": "Object Stop-motion",
+ "cn": "物件定格动画",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Everyday objects moving by themselves frame by frame.",
+ "line_cn": "",
+ "uses": [
+  "Products",
+  "Humour",
+  "Tidying"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

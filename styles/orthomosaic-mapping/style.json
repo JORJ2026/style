@@ -1,0 +1,20 @@
+{
+ "slug": "orthomosaic-mapping",
+ "num": "",
+ "en": "Orthomosaic Mapping",
+ "cn": "正射影像拼接",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Drone photos stitched into a flat map with overlap grids.",
+ "line_cn": "",
+ "uses": [
+  "Surveying",
+  "Farming",
+  "Construction"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

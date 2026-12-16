@@ -1,0 +1,20 @@
+{
+ "slug": "diverging-bars",
+ "num": "",
+ "en": "Diverging Bars",
+ "cn": "发散条形图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Bars extending left and right from a centre line.",
+ "line_cn": "",
+ "uses": [
+  "Surveys",
+  "Change",
+  "Opinions"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

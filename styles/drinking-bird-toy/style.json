@@ -1,0 +1,20 @@
+{
+ "slug": "drinking-bird-toy",
+ "num": "",
+ "en": "Drinking Bird Toy",
+ "cn": "饮水鸟",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A glass bird dipping its beak in water, endlessly.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Persistence",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

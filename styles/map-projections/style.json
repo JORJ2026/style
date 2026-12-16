@@ -1,0 +1,20 @@
+{
+ "slug": "map-projections",
+ "num": "",
+ "en": "Map Projections",
+ "cn": "地图投影对比",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "The same world shown in different projections morphing between them.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Perception",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

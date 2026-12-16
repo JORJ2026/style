@@ -1,0 +1,20 @@
+{
+ "slug": "sextant-navigation",
+ "num": "",
+ "en": "Sextant Navigation",
+ "cn": "六分仪导航",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A navigator measuring the sun's angle from a ship's deck.",
+ "line_cn": "",
+ "uses": [
+  "Navigation",
+  "History",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

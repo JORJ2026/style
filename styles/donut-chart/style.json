@@ -1,0 +1,20 @@
+{
+ "slug": "donut-chart",
+ "num": "",
+ "en": "Donut Chart",
+ "cn": "环形图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A ring split into parts with a big number in the centre.",
+ "line_cn": "",
+ "uses": [
+  "Shares",
+  "Budgets",
+  "Reports"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "line-chart-race",
+ "num": "",
+ "en": "Line Chart Race",
+ "cn": "折线竞赛",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Lines extending over time with labels riding their ends.",
+ "line_cn": "",
+ "uses": [
+  "Trends",
+  "History",
+  "Comparisons"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "exoplanet-light-curve",
+ "num": "",
+ "en": "Exoplanet Transit Light Curve",
+ "cn": "系外行星凌星光变",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A star's brightness dipping as a planet passes, plotted over time.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Discovery",
+  "Data"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

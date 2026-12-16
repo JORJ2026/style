@@ -1,0 +1,20 @@
+{
+ "slug": "wooden-puzzle-box",
+ "num": "",
+ "en": "Wooden Puzzle Box",
+ "cn": "木质机关盒",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Boxes opened through sliding hidden panels.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Craft",
+  "Secrets"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

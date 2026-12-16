@@ -1,0 +1,20 @@
+{
+ "slug": "quadrat-survey",
+ "num": "",
+ "en": "Quadrat Survey",
+ "cn": "样方调查",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A square frame on grass with species counted inside.",
+ "line_cn": "",
+ "uses": [
+  "Ecology",
+  "Biodiversity",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

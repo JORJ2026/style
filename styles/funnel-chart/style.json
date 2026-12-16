@@ -1,0 +1,20 @@
+{
+ "slug": "funnel-chart",
+ "num": "",
+ "en": "Funnel Chart",
+ "cn": "漏斗图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Stages narrowing from top to bottom with counts.",
+ "line_cn": "",
+ "uses": [
+  "Business",
+  "Processes",
+  "Marketing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

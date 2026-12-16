@@ -1,0 +1,20 @@
+{
+ "slug": "stacked-area-chart",
+ "num": "",
+ "en": "Stacked Area Chart",
+ "cn": "堆叠面积图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Layers stacked over time showing parts of a total.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "Trends",
+  "Composition"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

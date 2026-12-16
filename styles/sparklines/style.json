@@ -1,0 +1,20 @@
+{
+ "slug": "sparklines",
+ "num": "",
+ "en": "Sparklines",
+ "cn": "迷你走势图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiny word-sized line charts beside numbers in tables.",
+ "line_cn": "",
+ "uses": [
+  "Reports",
+  "Tables",
+  "Dashboards"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

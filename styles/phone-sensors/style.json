@@ -1,0 +1,20 @@
+{
+ "slug": "phone-sensors",
+ "num": "",
+ "en": "Phone Sensors",
+ "cn": "手机传感器",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A phone revealing its accelerometer, gyroscope and compass as live graphs.",
+ "line_cn": "",
+ "uses": [
+  "Technology",
+  "Physics",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "planisphere",
+ "num": "",
+ "en": "Planisphere",
+ "cn": "活动星图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A rotating star wheel showing the sky for a date and time.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Seasons",
+  "Hobbies"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "prism-map",
+ "num": "",
+ "en": "Prism Map",
+ "cn": "棱柱地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Regions extruded upward by value in 3D.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Economy",
+  "Population"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

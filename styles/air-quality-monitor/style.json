@@ -1,0 +1,20 @@
+{
+ "slug": "air-quality-monitor",
+ "num": "",
+ "en": "Air Quality Monitor",
+ "cn": "空气质量监测",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A sensor box with a colour-coded index and particle counts.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Environment",
+  "Health awareness"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

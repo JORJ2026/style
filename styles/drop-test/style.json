@@ -1,0 +1,20 @@
+{
+ "slug": "drop-test",
+ "num": "",
+ "en": "Drop Test",
+ "cn": "跌落测试",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Products dropped from heights onto hard floors in slow motion.",
+ "line_cn": "",
+ "uses": [
+  "Durability",
+  "Packaging",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

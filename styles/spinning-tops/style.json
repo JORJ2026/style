@@ -1,0 +1,20 @@
+{
+ "slug": "spinning-tops",
+ "num": "",
+ "en": "Spinning Tops",
+ "cn": "陀螺",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Tops spinning, wobbling and falling on wooden floors.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Play",
+  "Balance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

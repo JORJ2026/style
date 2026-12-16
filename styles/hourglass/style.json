@@ -1,0 +1,20 @@
+{
+ "slug": "hourglass",
+ "num": "",
+ "en": "Hourglass",
+ "cn": "沙漏",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Sand pouring through a glass neck as time runs out.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Deadlines",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

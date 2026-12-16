@@ -1,0 +1,20 @@
+{
+ "slug": "locator-inset-maps",
+ "num": "",
+ "en": "Locator Inset Maps",
+ "cn": "地图插图放大",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A main map with an inset showing where it sits and a zoomed detail.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "News",
+  "Context"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "barograph",
+ "num": "",
+ "en": "Barograph",
+ "cn": "气压记录仪",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A pen tracing air pressure on a rotating drum.",
+ "line_cn": "",
+ "uses": [
+  "Weather",
+  "Sailing",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

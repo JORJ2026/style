@@ -1,0 +1,20 @@
+{
+ "slug": "mosaic-plot",
+ "num": "",
+ "en": "Mosaic Plot",
+ "cn": "马赛克图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Rectangles whose widths and heights show two-way proportions.",
+ "line_cn": "",
+ "uses": [
+  "Markets",
+  "Surveys",
+  "Statistics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

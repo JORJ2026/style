@@ -1,0 +1,20 @@
+{
+ "slug": "crystal-ball",
+ "num": "",
+ "en": "Crystal Ball",
+ "cn": "水晶球",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A clear sphere showing the world upside down inside.",
+ "line_cn": "",
+ "uses": [
+  "Optics",
+  "Perspective",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

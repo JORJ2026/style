@@ -1,0 +1,20 @@
+{
+ "slug": "flood-extent-map",
+ "num": "",
+ "en": "Flood Extent Map",
+ "cn": "淹没范围地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Water layers spreading across terrain at different levels.",
+ "line_cn": "",
+ "uses": [
+  "Climate",
+  "Planning",
+  "Safety"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

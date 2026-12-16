@@ -1,0 +1,20 @@
+{
+ "slug": "ocean-buoy-data",
+ "num": "",
+ "en": "Ocean Buoy Data",
+ "cn": "海洋浮标数据",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A bobbing buoy and its feed of wave height and temperature.",
+ "line_cn": "",
+ "uses": [
+  "Oceans",
+  "Weather",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

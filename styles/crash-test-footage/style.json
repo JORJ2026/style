@@ -1,0 +1,20 @@
+{
+ "slug": "crash-test-footage",
+ "num": "",
+ "en": "Crash Test Footage",
+ "cn": "碰撞测试",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "High-speed footage of test dummies and cars with markers.",
+ "line_cn": "",
+ "uses": [
+  "Safety",
+  "Engineering",
+  "Physics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

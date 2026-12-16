@@ -1,0 +1,20 @@
+{
+ "slug": "dna-sequencing-traces",
+ "num": "",
+ "en": "DNA Sequencing Traces",
+ "cn": "DNA 测序图谱",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Coloured peaks of base calls scrolling with letters.",
+ "line_cn": "",
+ "uses": [
+  "Genetics",
+  "Science",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

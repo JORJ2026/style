@@ -1,0 +1,20 @@
+{
+ "slug": "gps-trail-map",
+ "num": "",
+ "en": "GPS Trail Map",
+ "cn": "GPS 轨迹地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A track line of a run or hike drawn over a map with stats.",
+ "line_cn": "",
+ "uses": [
+  "Fitness",
+  "Journeys",
+  "Habits"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

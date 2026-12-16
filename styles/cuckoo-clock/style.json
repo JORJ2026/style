@@ -1,0 +1,20 @@
+{
+ "slug": "cuckoo-clock",
+ "num": "",
+ "en": "Cuckoo Clock",
+ "cn": "布谷鸟钟",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Carved clocks with weights, pendulum and a bird popping out.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Craft",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

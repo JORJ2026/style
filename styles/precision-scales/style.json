@@ -1,0 +1,20 @@
+{
+ "slug": "precision-scales",
+ "num": "",
+ "en": "Precision Scales",
+ "cn": "精密天平",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Analytical balances with glass doors and digits settling.",
+ "line_cn": "",
+ "uses": [
+  "Chemistry",
+  "Precision",
+  "Measurement"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

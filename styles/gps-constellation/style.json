@@ -1,0 +1,20 @@
+{
+ "slug": "gps-constellation",
+ "num": "",
+ "en": "GPS Constellation",
+ "cn": "GPS 卫星定位",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Satellites orbiting Earth sending signals that triangulate a dot.",
+ "line_cn": "",
+ "uses": [
+  "Technology",
+  "Space",
+  "Maps"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

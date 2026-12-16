@@ -1,0 +1,20 @@
+{
+ "slug": "photogrammetry-objects",
+ "num": "",
+ "en": "Photogrammetry Objects",
+ "cn": "摄影测量物体",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Scanned real objects as 3D meshes with photo textures and holes.",
+ "line_cn": "",
+ "uses": [
+  "Museums",
+  "3D",
+  "Archives"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

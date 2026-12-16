@@ -1,0 +1,20 @@
+{
+ "slug": "weather-satellite-loop",
+ "num": "",
+ "en": "Weather Satellite Loop",
+ "cn": "气象卫星云图",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Cloud imagery from orbit looping over continents.",
+ "line_cn": "",
+ "uses": [
+  "Weather",
+  "Climate",
+  "Earth"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "spike-map",
+ "num": "",
+ "en": "Spike Map",
+ "cn": "尖刺地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Thin spikes rising from map points by value.",
+ "line_cn": "",
+ "uses": [
+  "Population",
+  "Events",
+  "Geography"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

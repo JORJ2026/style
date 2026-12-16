@@ -1,0 +1,20 @@
+{
+ "slug": "beeswarm",
+ "num": "",
+ "en": "Beeswarm",
+ "cn": "蜂群图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Dots packed along an axis without overlap.",
+ "line_cn": "",
+ "uses": [
+  "Statistics",
+  "People",
+  "Comparisons"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

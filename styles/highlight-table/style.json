@@ -1,0 +1,20 @@
+{
+ "slug": "highlight-table",
+ "num": "",
+ "en": "Highlight Table",
+ "cn": "高亮表格",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A table of numbers with cell shading by value.",
+ "line_cn": "",
+ "uses": [
+  "Reports",
+  "Comparisons",
+  "Data"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

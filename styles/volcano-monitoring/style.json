@@ -1,0 +1,20 @@
+{
+ "slug": "volcano-monitoring",
+ "num": "",
+ "en": "Volcano Monitoring",
+ "cn": "火山监测",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Seismometers, gas sensors and webcams around a volcano.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Safety",
+  "Geology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

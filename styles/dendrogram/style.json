@@ -1,0 +1,20 @@
+{
+ "slug": "dendrogram",
+ "num": "",
+ "en": "Dendrogram",
+ "cn": "树状聚类图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A branching tree joining items by similarity.",
+ "line_cn": "",
+ "uses": [
+  "Data science",
+  "Biology",
+  "Classification"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

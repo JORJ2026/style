@@ -1,0 +1,20 @@
+{
+ "slug": "sound-level-meter",
+ "num": "",
+ "en": "Sound Level Meter",
+ "cn": "声级计",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A handheld meter showing decibels at a concert, street and library.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Sound",
+  "Awareness"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

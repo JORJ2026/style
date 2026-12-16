@@ -1,0 +1,20 @@
+{
+ "slug": "spirit-level",
+ "num": "",
+ "en": "Spirit Level",
+ "cn": "水平仪",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A bubble settling between lines on a shelf.",
+ "line_cn": "",
+ "uses": [
+  "DIY",
+  "Balance",
+  "Fairness"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

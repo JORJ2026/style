@@ -1,0 +1,20 @@
+{
+ "slug": "bat-detector",
+ "num": "",
+ "en": "Bat Detector",
+ "cn": "蝙蝠探测器",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A device turning ultrasonic calls into clicks with a spectrogram.",
+ "line_cn": "",
+ "uses": [
+  "Ecology",
+  "Night",
+  "Sound"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

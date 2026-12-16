@@ -1,0 +1,20 @@
+{
+ "slug": "tide-gauge-record",
+ "num": "",
+ "en": "Tide Gauge Record",
+ "cn": "潮位记录",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A harbour gauge and its long curve of rising and falling water.",
+ "line_cn": "",
+ "uses": [
+  "Climate",
+  "Coasts",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

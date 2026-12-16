@@ -1,0 +1,20 @@
+{
+ "slug": "sugar-cube-city",
+ "num": "",
+ "en": "Sugar Cube City",
+ "cn": "方糖城市",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Buildings made of sugar cubes, melting in coffee rain.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Food",
+  "Impermanence"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

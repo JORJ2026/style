@@ -1,0 +1,20 @@
+{
+ "slug": "bird-banding",
+ "num": "",
+ "en": "Bird Banding",
+ "cn": "鸟类环志",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Researchers fitting tiny rings to birds and recording data.",
+ "line_cn": "",
+ "uses": [
+  "Conservation",
+  "Science",
+  "Birds"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

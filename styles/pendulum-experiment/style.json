@@ -1,0 +1,20 @@
+{
+ "slug": "pendulum-experiment",
+ "num": "",
+ "en": "Pendulum Experiment",
+ "cn": "单摆实验",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A bob swinging with a timer and length measurements.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Time",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

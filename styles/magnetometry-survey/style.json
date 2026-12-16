@@ -1,0 +1,20 @@
+{
+ "slug": "magnetometry-survey",
+ "num": "",
+ "en": "Magnetometry Survey",
+ "cn": "磁力勘测",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Grey-scale grids revealing buried walls and ditches in fields.",
+ "line_cn": "",
+ "uses": [
+  "Archaeology",
+  "History",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

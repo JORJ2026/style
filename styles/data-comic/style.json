@@ -1,0 +1,20 @@
+{
+ "slug": "data-comic",
+ "num": "",
+ "en": "Data Comic",
+ "cn": "数据漫画",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Comic panels with characters explaining charts.",
+ "line_cn": "",
+ "uses": [
+  "Data literacy",
+  "Explainers",
+  "Reports"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

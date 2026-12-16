@@ -1,0 +1,20 @@
+{
+ "slug": "metal-detector",
+ "num": "",
+ "en": "Metal Detector",
+ "cn": "金属探测器",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A detector sweeping a beach, beeps rising over a buried find.",
+ "line_cn": "",
+ "uses": [
+  "Hobbies",
+  "Archaeology",
+  "Beaches"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

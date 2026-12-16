@@ -1,0 +1,20 @@
+{
+ "slug": "multimeter",
+ "num": "",
+ "en": "Multimeter",
+ "cn": "万用表",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Probes on a circuit and a reading on a dial meter.",
+ "line_cn": "",
+ "uses": [
+  "Electronics",
+  "Making",
+  "Troubleshooting"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

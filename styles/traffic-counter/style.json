@@ -1,0 +1,20 @@
+{
+ "slug": "traffic-counter",
+ "num": "",
+ "en": "Traffic Counter",
+ "cn": "交通计数器",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Rubber tubes across a road counting vehicles with a tally box.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Planning",
+  "Data"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
