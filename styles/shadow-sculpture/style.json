@@ -1,0 +1,20 @@
+{
+ "slug": "shadow-sculpture",
+ "num": "",
+ "en": "Shadow Sculpture",
+ "cn": "投影雕塑",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Piles of junk that cast perfect silhouettes of people or animals.",
+ "line_cn": "",
+ "uses": [
+  "Perspective",
+  "Art",
+  "Recycling"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

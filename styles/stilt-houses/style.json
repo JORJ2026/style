@@ -1,0 +1,20 @@
+{
+ "slug": "stilt-houses",
+ "num": "",
+ "en": "Stilt Houses",
+ "cn": "吊脚楼",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Wooden houses raised on stilts over water or slopes.",
+ "line_cn": "",
+ "uses": [
+  "Adaptation",
+  "Climate",
+  "Tradition"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

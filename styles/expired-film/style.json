@@ -1,0 +1,20 @@
+{
+ "slug": "expired-film",
+ "num": "",
+ "en": "Expired Film",
+ "cn": "过期胶片",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Unpredictable colour casts, fog and grain from old film.",
+ "line_cn": "",
+ "uses": [
+  "Memory",
+  "Chance",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

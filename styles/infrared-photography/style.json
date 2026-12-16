@@ -1,0 +1,20 @@
+{
+ "slug": "infrared-photography",
+ "num": "",
+ "en": "Infrared Photography",
+ "cn": "红外摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "White foliage, dark skies and dreamy glow in false-colour landscapes.",
+ "line_cn": "",
+ "uses": [
+  "Landscapes",
+  "Science",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

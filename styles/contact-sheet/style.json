@@ -1,0 +1,20 @@
+{
+ "slug": "contact-sheet",
+ "num": "",
+ "en": "Contact Sheet",
+ "cn": "印样小样",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of film frames with grease pencil marks circling the chosen shot.",
+ "line_cn": "",
+ "uses": [
+  "Photography",
+  "Editing",
+  "Decisions"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

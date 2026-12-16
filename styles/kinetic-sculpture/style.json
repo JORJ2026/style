@@ -1,0 +1,20 @@
+{
+ "slug": "kinetic-sculpture",
+ "num": "",
+ "en": "Kinetic Sculpture",
+ "cn": "动态雕塑",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Moving sculptures driven by wind or motors, waves of rods and wheels.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Art",
+  "Energy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

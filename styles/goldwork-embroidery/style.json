@@ -1,0 +1,20 @@
+{
+ "slug": "goldwork-embroidery",
+ "num": "",
+ "en": "Goldwork Embroidery",
+ "cn": "金线刺绣",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Metal threads couched onto fabric forming glittering emblems.",
+ "line_cn": "",
+ "uses": [
+  "Ceremony",
+  "Heritage",
+  "Emblems"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

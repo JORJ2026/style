@@ -1,0 +1,20 @@
+{
+ "slug": "topiary",
+ "num": "",
+ "en": "Topiary",
+ "cn": "修剪造型植物",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Hedges clipped into animals and geometric forms.",
+ "line_cn": "",
+ "uses": [
+  "Gardens",
+  "Patience",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

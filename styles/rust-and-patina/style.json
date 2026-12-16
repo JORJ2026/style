@@ -1,0 +1,20 @@
+{
+ "slug": "rust-and-patina",
+ "num": "",
+ "en": "Rust & Patina",
+ "cn": "锈蚀与铜绿",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Metal surfaces aging with rust blooms and green patina.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Chemistry",
+  "Decay"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

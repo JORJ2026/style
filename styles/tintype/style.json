@@ -1,0 +1,20 @@
+{
+ "slug": "tintype",
+ "num": "",
+ "en": "Tintype",
+ "cn": "锡版摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Dark metal plates with creamy tones, soft edges and swirled collodion marks.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Portraits",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "courtyard-house",
+ "num": "",
+ "en": "Courtyard House",
+ "cn": "四合院",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Rooms around a central courtyard with grey tiles, red doors and trees.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Family",
+  "Cities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

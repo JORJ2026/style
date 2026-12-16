@@ -1,0 +1,20 @@
+{
+ "slug": "slit-scan",
+ "num": "",
+ "en": "Slit-scan",
+ "cn": "狭缝扫描",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Images stretched in time so moving things warp and smear.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Art",
+  "Perception"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

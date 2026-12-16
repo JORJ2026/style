@@ -1,0 +1,20 @@
+{
+ "slug": "photo-mosaic",
+ "num": "",
+ "en": "Photo Mosaic",
+ "cn": "照片马赛克",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Thousands of small photos forming a larger image.",
+ "line_cn": "",
+ "uses": [
+  "Community",
+  "Identity",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

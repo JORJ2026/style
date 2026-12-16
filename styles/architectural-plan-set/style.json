@@ -1,0 +1,20 @@
+{
+ "slug": "architectural-plan-set",
+ "num": "",
+ "en": "Architectural Plan Set",
+ "cn": "建筑图纸",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Plans, sections and elevations with hatches, grids and room labels.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Design",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

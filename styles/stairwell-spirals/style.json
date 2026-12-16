@@ -1,0 +1,20 @@
+{
+ "slug": "stairwell-spirals",
+ "num": "",
+ "en": "Stairwell Spirals",
+ "cn": "旋转楼梯",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Spiral staircases seen from below or above, endless curves.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Progress",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

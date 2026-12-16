@@ -1,0 +1,20 @@
+{
+ "slug": "gem-faceting",
+ "num": "",
+ "en": "Gem Faceting",
+ "cn": "宝石切磨",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Gemstones cut into facets with sparkling light.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Value",
+  "Precision"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

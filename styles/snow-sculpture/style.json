@@ -1,0 +1,20 @@
+{
+ "slug": "snow-sculpture",
+ "num": "",
+ "en": "Snow Sculpture",
+ "cn": "雪雕",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Massive packed-snow sculptures carved with shovels and scrapers.",
+ "line_cn": "",
+ "uses": [
+  "Winter",
+  "Festivals",
+  "Teamwork"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

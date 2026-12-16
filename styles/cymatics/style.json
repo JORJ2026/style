@@ -1,0 +1,20 @@
+{
+ "slug": "cymatics",
+ "num": "",
+ "en": "Cymatics",
+ "cn": "声振图形",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Sand or water forming patterns from sound vibration.",
+ "line_cn": "",
+ "uses": [
+  "Sound",
+  "Music",
+  "Physics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

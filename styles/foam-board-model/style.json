@@ -1,0 +1,20 @@
+{
+ "slug": "foam-board-model",
+ "num": "",
+ "en": "Foam-board Model",
+ "cn": "泡沫板建筑模型",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "White foam-board and balsa architectural models with cut edges, tiny trees and scale figures.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Planning",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

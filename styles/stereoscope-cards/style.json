@@ -1,0 +1,20 @@
+{
+ "slug": "stereoscope-cards",
+ "num": "",
+ "en": "Stereoscope Cards",
+ "cn": "立体视镜卡",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Paired photos on curved cards viewed for 3D depth.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Perception",
+  "Travel"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

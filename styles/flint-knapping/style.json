@@ -1,0 +1,20 @@
+{
+ "slug": "flint-knapping",
+ "num": "",
+ "en": "Flint Knapping",
+ "cn": "燧石打制",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Stone flakes struck off to make blades and points.",
+ "line_cn": "",
+ "uses": [
+  "Prehistory",
+  "Tools",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

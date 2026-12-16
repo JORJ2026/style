@@ -1,0 +1,20 @@
+{
+ "slug": "photo-booth-strip",
+ "num": "",
+ "en": "Photo Booth Strip",
+ "cn": "大头贴照相条",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Four frames on a strip with poses changing each flash.",
+ "line_cn": "",
+ "uses": [
+  "Friendship",
+  "Events",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

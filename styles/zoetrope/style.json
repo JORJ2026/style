@@ -1,0 +1,20 @@
+{
+ "slug": "zoetrope",
+ "num": "",
+ "en": "Zoetrope",
+ "cn": "西洋镜走马盘",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Spinning drum with slits showing a looping animation.",
+ "line_cn": "",
+ "uses": [
+  "Animation history",
+  "Loops",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

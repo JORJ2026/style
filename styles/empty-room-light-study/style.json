@@ -1,0 +1,20 @@
+{
+ "slug": "empty-room-light-study",
+ "num": "",
+ "en": "Light Study in Empty Rooms",
+ "cn": "空房间光影",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Empty rooms where only sunlight moves across walls and floors.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Calm",
+  "Reflection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

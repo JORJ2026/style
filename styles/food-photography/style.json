@@ -1,0 +1,20 @@
+{
+ "slug": "food-photography",
+ "num": "",
+ "en": "Food Photography",
+ "cn": "美食摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Styled dishes with steam, drips and shallow focus.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Restaurants",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "skyscraper-construction",
+ "num": "",
+ "en": "Skyscraper Construction",
+ "cn": "摩天楼施工",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Steel frames rising, cranes swinging, floors stacking.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Cities",
+  "Growth"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "batik",
+ "num": "",
+ "en": "Batik",
+ "cn": "蜡染",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Wax-resist cloth with crackle lines and layered dyes.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Heritage",
+  "Layers"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

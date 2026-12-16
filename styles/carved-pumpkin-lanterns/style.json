@@ -1,0 +1,20 @@
+{
+ "slug": "carved-pumpkin-lanterns",
+ "num": "",
+ "en": "Carved Pumpkin Lanterns",
+ "cn": "南瓜雕刻",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Pumpkins carved with faces and patterns, glowing from inside.",
+ "line_cn": "",
+ "uses": [
+  "Seasons",
+  "Harvest",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

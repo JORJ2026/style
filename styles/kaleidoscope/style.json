@@ -1,0 +1,20 @@
+{
+ "slug": "kaleidoscope",
+ "num": "",
+ "en": "Kaleidoscope",
+ "cn": "万花筒",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Mirrored fragments rotating into symmetrical patterns.",
+ "line_cn": "",
+ "uses": [
+  "Play",
+  "Change",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

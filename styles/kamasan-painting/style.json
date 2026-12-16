@@ -1,0 +1,20 @@
+{
+ "slug": "kamasan-painting",
+ "num": "",
+ "en": "Kamasan Painting",
+ "cn": "卡玛桑绘画",
+ "category_en": "World Folk Arts",
+ "category_cn": "世界民间艺术",
+ "film": "",
+ "film_cn": "",
+ "line": "Flat narrative paintings with figures in profile, ornate flames and clouds.",
+ "line_cn": "",
+ "uses": [
+  "Epics",
+  "History",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

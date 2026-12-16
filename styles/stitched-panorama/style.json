@@ -1,0 +1,20 @@
+{
+ "slug": "stitched-panorama",
+ "num": "",
+ "en": "Stitched Panorama",
+ "cn": "拼接全景",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Wide panoramas with slight stitching seams and repeated people.",
+ "line_cn": "",
+ "uses": [
+  "Places",
+  "Scale",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

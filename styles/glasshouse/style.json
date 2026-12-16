@@ -1,0 +1,20 @@
+{
+ "slug": "glasshouse",
+ "num": "",
+ "en": "Glasshouse",
+ "cn": "玻璃温室",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Iron and glass houses full of palms and humid light.",
+ "line_cn": "",
+ "uses": [
+  "Botany",
+  "Climate",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

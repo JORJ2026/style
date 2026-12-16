@@ -1,0 +1,20 @@
+{
+ "slug": "architectural-watercolour",
+ "num": "",
+ "en": "Architectural Watercolour",
+ "cn": "建筑水彩渲染",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Washes over precise linework showing buildings in soft light.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Heritage",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

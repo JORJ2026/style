@@ -1,0 +1,20 @@
+{
+ "slug": "silk-painting",
+ "num": "",
+ "en": "Silk Painting",
+ "cn": "丝绸手绘",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Dye painted on stretched silk with gutta outlines and soft bleeds.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Flowers",
+  "Boundaries"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

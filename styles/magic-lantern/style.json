@@ -1,0 +1,20 @@
+{
+ "slug": "magic-lantern",
+ "num": "",
+ "en": "Magic Lantern",
+ "cn": "魔术幻灯",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Hand-painted glass slides projected with mechanical effects.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Entertainment",
+  "Stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

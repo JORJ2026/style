@@ -1,0 +1,20 @@
+{
+ "slug": "yarn-painting",
+ "num": "",
+ "en": "Yarn Painting",
+ "cn": "毛线画",
+ "category_en": "World Folk Arts",
+ "category_cn": "世界民间艺术",
+ "film": "",
+ "film_cn": "",
+ "line": "Images made by pressing coloured yarn into wax on boards in tight spirals.",
+ "line_cn": "",
+ "uses": [
+  "Culture",
+  "Nature",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

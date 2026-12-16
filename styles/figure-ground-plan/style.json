@@ -1,0 +1,20 @@
+{
+ "slug": "figure-ground-plan",
+ "num": "",
+ "en": "Figure-ground Plan",
+ "cn": "图底关系图",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Black buildings on white streets showing urban fabric.",
+ "line_cn": "",
+ "uses": [
+  "Urbanism",
+  "Cities",
+  "Density"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

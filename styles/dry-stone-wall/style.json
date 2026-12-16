@@ -1,0 +1,20 @@
+{
+ "slug": "dry-stone-wall",
+ "num": "",
+ "en": "Dry-stone Wall",
+ "cn": "干砌石墙",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Stones fitted together without mortar into walls across hills.",
+ "line_cn": "",
+ "uses": [
+  "Landscape",
+  "Craft",
+  "Resilience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

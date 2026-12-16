@@ -1,0 +1,20 @@
+{
+ "slug": "coin-relief",
+ "num": "",
+ "en": "Coin Relief",
+ "cn": "钱币浮雕",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Low relief portraits and emblems on coins with reeded edges.",
+ "line_cn": "",
+ "uses": [
+  "Money",
+  "History",
+  "Chance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

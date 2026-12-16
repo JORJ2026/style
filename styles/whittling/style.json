@@ -1,0 +1,20 @@
+{
+ "slug": "whittling",
+ "num": "",
+ "en": "Whittling",
+ "cn": "削木",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "A knife carving curls from a block into a small figure.",
+ "line_cn": "",
+ "uses": [
+  "Outdoors",
+  "Craft",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

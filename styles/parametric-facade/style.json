@@ -1,0 +1,20 @@
+{
+ "slug": "parametric-facade",
+ "num": "",
+ "en": "Parametric Facade",
+ "cn": "参数化立面",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Facades of repeating panels that vary by algorithm, creating waves.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Algorithms",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

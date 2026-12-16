@@ -1,0 +1,20 @@
+{
+ "slug": "solarisation",
+ "num": "",
+ "en": "Solarisation",
+ "cn": "中途曝光",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Partially reversed tones with dark outlines around bright shapes.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Dreams",
+  "Transformation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

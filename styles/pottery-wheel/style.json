@@ -1,0 +1,20 @@
+{
+ "slug": "pottery-wheel",
+ "num": "",
+ "en": "Pottery Wheel",
+ "cn": "拉坯",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Wet clay rising and opening under hands on a spinning wheel.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Patience",
+  "Mindfulness"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

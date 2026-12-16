@@ -1,0 +1,20 @@
+{
+ "slug": "wire-sculpture",
+ "num": "",
+ "en": "Wire Sculpture",
+ "cn": "线材雕塑",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Single-line wire figures that read as drawings in space and cast shadow drawings.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Perspective",
+  "Minimalism"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

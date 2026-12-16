@@ -1,0 +1,20 @@
+{
+ "slug": "architectural-visualisation",
+ "num": "",
+ "en": "Architectural Visualisation",
+ "cn": "建筑效果图",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Photoreal renders with people, trees and golden-hour light.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "Real estate",
+  "Planning"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

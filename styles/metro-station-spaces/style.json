@@ -1,0 +1,20 @@
+{
+ "slug": "metro-station-spaces",
+ "num": "",
+ "en": "Metro Station Spaces",
+ "cn": "地铁站空间",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Sculpted station halls, escalators and lighting.",
+ "line_cn": "",
+ "uses": [
+  "Transport",
+  "Architecture",
+  "Cities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

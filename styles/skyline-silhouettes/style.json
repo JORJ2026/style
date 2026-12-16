@@ -1,0 +1,20 @@
+{
+ "slug": "skyline-silhouettes",
+ "num": "",
+ "en": "Skyline Silhouettes",
+ "cn": "天际线剪影",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "City skylines as layered silhouettes against changing skies.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Growth",
+  "Identity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

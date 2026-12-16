@@ -1,0 +1,20 @@
+{
+ "slug": "film-negatives",
+ "num": "",
+ "en": "Film Negatives",
+ "cn": "胶片底片",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Orange-base colour negatives and inverted tones held to light.",
+ "line_cn": "",
+ "uses": [
+  "Photography",
+  "Memory",
+  "Opposites"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

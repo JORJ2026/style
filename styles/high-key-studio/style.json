@@ -1,0 +1,20 @@
+{
+ "slug": "high-key-studio",
+ "num": "",
+ "en": "High-key Studio",
+ "cn": "高调棚拍",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Bright white backgrounds with soft shadowless light.",
+ "line_cn": "",
+ "uses": [
+  "Fashion",
+  "Products",
+  "Portraits"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

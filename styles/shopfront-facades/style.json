@@ -1,0 +1,20 @@
+{
+ "slug": "shopfront-facades",
+ "num": "",
+ "en": "Shopfront Facades",
+ "cn": "街铺门面",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Flat-on illustrated shopfronts with signs, awnings and windows.",
+ "line_cn": "",
+ "uses": [
+  "Local business",
+  "Neighbourhoods",
+  "Cities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

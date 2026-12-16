@@ -1,0 +1,20 @@
+{
+ "slug": "ferrofluid",
+ "num": "",
+ "en": "Ferrofluid",
+ "cn": "磁流体",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Black liquid spiking into hedgehog shapes under magnets.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Magnetism",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "truck-art",
+ "num": "",
+ "en": "Truck Art",
+ "cn": "卡车彩绘",
+ "category_en": "World Folk Arts",
+ "category_cn": "世界民间艺术",
+ "film": "",
+ "film_cn": "",
+ "line": "Trucks covered in floral motifs, mirrors, chains and poetry.",
+ "line_cn": "",
+ "uses": [
+  "Transport",
+  "Craft",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "red-cyan-anaglyph",
+ "num": "",
+ "en": "Red-cyan Anaglyph",
+ "cn": "红蓝立体",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Images with red and cyan offsets for 3D glasses.",
+ "line_cn": "",
+ "uses": [
+  "Retro",
+  "3D",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

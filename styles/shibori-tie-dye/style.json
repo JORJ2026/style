@@ -1,0 +1,20 @@
+{
+ "slug": "shibori-tie-dye",
+ "num": "",
+ "en": "Shibori Tie-dye",
+ "cn": "绞染",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Indigo cloth with resist patterns from folding, binding and stitching.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Surprise",
+  "Transformation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

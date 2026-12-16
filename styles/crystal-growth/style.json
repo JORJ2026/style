@@ -1,0 +1,20 @@
+{
+ "slug": "crystal-growth",
+ "num": "",
+ "en": "Crystal Growth",
+ "cn": "晶体生长",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Crystals growing from solution in time-lapse.",
+ "line_cn": "",
+ "uses": [
+  "Chemistry",
+  "Growth",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

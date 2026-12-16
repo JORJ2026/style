@@ -1,0 +1,20 @@
+{
+ "slug": "land-art",
+ "num": "",
+ "en": "Land Art",
+ "cn": "大地艺术",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Large patterns made in landscapes with stones, leaves and ice.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Seasons",
+  "Impermanence"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

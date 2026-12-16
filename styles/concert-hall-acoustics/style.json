@@ -1,0 +1,20 @@
+{
+ "slug": "concert-hall-acoustics",
+ "num": "",
+ "en": "Concert Hall Acoustics",
+ "cn": "音乐厅声学",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Halls with diffuser panels and sound rays bouncing.",
+ "line_cn": "",
+ "uses": [
+  "Acoustics",
+  "Music",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

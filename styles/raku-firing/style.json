@@ -1,0 +1,20 @@
+{
+ "slug": "raku-firing",
+ "num": "",
+ "en": "Raku Firing",
+ "cn": "乐烧",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Pots pulled glowing from a kiln into sawdust, crackled glaze and smoky blacks.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Chance",
+  "Fire"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

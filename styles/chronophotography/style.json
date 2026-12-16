@@ -1,0 +1,20 @@
+{
+ "slug": "chronophotography",
+ "num": "",
+ "en": "Chronophotography",
+ "cn": "连续摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Sequences of a moving figure against a grid, frame by frame.",
+ "line_cn": "",
+ "uses": [
+  "Motion",
+  "Sport",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

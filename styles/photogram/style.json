@@ -1,0 +1,20 @@
+{
+ "slug": "photogram",
+ "num": "",
+ "en": "Photogram",
+ "cn": "物影摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Objects placed on photo paper leaving white silhouettes on black.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Objects",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

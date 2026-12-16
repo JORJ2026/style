@@ -1,0 +1,20 @@
+{
+ "slug": "glassblowing",
+ "num": "",
+ "en": "Glassblowing",
+ "cn": "吹制玻璃",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "A glowing gather of glass on a pipe, turned and blown into vessels.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Heat",
+  "Fragility"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

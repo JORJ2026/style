@@ -1,0 +1,20 @@
+{
+ "slug": "impossible-architecture",
+ "num": "",
+ "en": "Impossible Architecture",
+ "cn": "不可能建筑",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Stairs that loop forever and spaces that defy geometry.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Perception",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

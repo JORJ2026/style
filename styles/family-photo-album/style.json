@@ -1,0 +1,20 @@
+{
+ "slug": "family-photo-album",
+ "num": "",
+ "en": "Family Photo Album",
+ "cn": "家庭相册",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Photos in corners on album pages with handwritten captions.",
+ "line_cn": "",
+ "uses": [
+  "Family",
+  "Memories",
+  "Anniversaries"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

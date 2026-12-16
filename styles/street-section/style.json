@@ -1,0 +1,20 @@
+{
+ "slug": "street-section",
+ "num": "",
+ "en": "Street Section",
+ "cn": "街道断面",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Cut views of streets showing lanes, sidewalks, trees and people.",
+ "line_cn": "",
+ "uses": [
+  "Urban planning",
+  "Streets",
+  "Safety"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

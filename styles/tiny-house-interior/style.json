@@ -1,0 +1,20 @@
+{
+ "slug": "tiny-house-interior",
+ "num": "",
+ "en": "Tiny House Interior",
+ "cn": "小屋室内",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Compact homes with transforming furniture and clever storage.",
+ "line_cn": "",
+ "uses": [
+  "Housing",
+  "Design",
+  "Minimalism"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

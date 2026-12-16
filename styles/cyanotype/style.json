@@ -1,0 +1,20 @@
+{
+ "slug": "cyanotype",
+ "num": "",
+ "en": "Cyanotype",
+ "cn": "蓝晒",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Prussian blue prints with white silhouettes of plants and objects.",
+ "line_cn": "",
+ "uses": [
+  "Botany",
+  "Craft",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "toy-camera",
+ "num": "",
+ "en": "Toy Camera",
+ "cn": "玩具相机",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Plastic lens photos with heavy vignettes, light leaks and saturated colour.",
+ "line_cn": "",
+ "uses": [
+  "Youth",
+  "Travel",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

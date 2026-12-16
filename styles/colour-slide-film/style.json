@@ -1,0 +1,20 @@
+{
+ "slug": "colour-slide-film",
+ "num": "",
+ "en": "Colour Slide Film",
+ "cn": "彩色幻灯片",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Saturated slides in plastic mounts held to a light box.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "History",
+  "Photography"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

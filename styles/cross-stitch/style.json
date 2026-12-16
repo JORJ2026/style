@@ -1,0 +1,20 @@
+{
+ "slug": "cross-stitch",
+ "num": "",
+ "en": "Cross-stitch",
+ "cn": "十字绣",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Images built of tiny X stitches on an even-weave grid of fabric, back-stitched outlines.",
+ "line_cn": "",
+ "uses": [
+  "Crafts",
+  "Homes",
+  "Gentle explainers"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

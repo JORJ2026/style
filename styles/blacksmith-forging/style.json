@@ -1,0 +1,20 @@
+{
+ "slug": "blacksmith-forging",
+ "num": "",
+ "en": "Blacksmith Forging",
+ "cn": "锻铁",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Glowing iron hammered on an anvil, sparks and quench steam.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Resilience",
+  "Tools"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

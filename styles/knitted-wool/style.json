@@ -1,0 +1,20 @@
+{
+ "slug": "knitted-wool",
+ "num": "",
+ "en": "Knitted Wool",
+ "cn": "针织毛线",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Everything made of knitted stitches: V-shaped loops forming flat scenes.",
+ "line_cn": "",
+ "uses": [
+  "Winter",
+  "Comfort",
+  "Crafts"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

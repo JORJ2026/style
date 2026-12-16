@@ -1,0 +1,20 @@
+{
+ "slug": "sewing-pattern",
+ "num": "",
+ "en": "Sewing Pattern",
+ "cn": "裁剪纸样",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Tissue paper pattern pieces with markings laid on fabric.",
+ "line_cn": "",
+ "uses": [
+  "Fashion",
+  "Making",
+  "Planning"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

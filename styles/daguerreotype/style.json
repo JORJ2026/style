@@ -1,0 +1,20 @@
+{
+ "slug": "daguerreotype",
+ "num": "",
+ "en": "Daguerreotype",
+ "cn": "银版摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Mirror-like silver plates showing ghostly detailed portraits that flip from positive to negative as they tilt, in velvet-lined cases.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Ancestors",
+  "Photography"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

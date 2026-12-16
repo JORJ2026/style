@@ -1,0 +1,20 @@
+{
+ "slug": "brutalist-architecture",
+ "num": "",
+ "en": "Brutalist Architecture",
+ "cn": "粗野主义建筑",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Massive raw concrete forms, deep shadows and repetitive window grids.",
+ "line_cn": "",
+ "uses": [
+  "Architecture",
+  "History",
+  "Civic"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

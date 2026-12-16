@@ -1,0 +1,20 @@
+{
+ "slug": "garden-plan",
+ "num": "",
+ "en": "Garden Plan",
+ "cn": "园林平面",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Top-down garden designs with planting circles and paths.",
+ "line_cn": "",
+ "uses": [
+  "Gardening",
+  "Design",
+  "Ecology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

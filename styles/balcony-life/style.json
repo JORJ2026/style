@@ -1,0 +1,20 @@
+{
+ "slug": "balcony-life",
+ "num": "",
+ "en": "Balcony Life",
+ "cn": "阳台生活",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Balconies full of plants, laundry and people at different hours.",
+ "line_cn": "",
+ "uses": [
+  "Community",
+  "Cities",
+  "Daily life"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

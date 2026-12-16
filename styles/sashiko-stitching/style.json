@@ -1,0 +1,20 @@
+{
+ "slug": "sashiko-stitching",
+ "num": "",
+ "en": "Sashiko Stitching",
+ "cn": "刺子绣",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "White running stitches in geometric patterns on indigo cloth.",
+ "line_cn": "",
+ "uses": [
+  "Repair",
+  "Geometry",
+  "Mindfulness"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

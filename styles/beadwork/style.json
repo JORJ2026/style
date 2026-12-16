@@ -1,0 +1,20 @@
+{
+ "slug": "beadwork",
+ "num": "",
+ "en": "Beadwork",
+ "cn": "串珠",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiny glass beads strung or stitched into patterns and pictures.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Culture",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

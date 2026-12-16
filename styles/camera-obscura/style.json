@@ -1,0 +1,20 @@
+{
+ "slug": "camera-obscura",
+ "num": "",
+ "en": "Camera Obscura",
+ "cn": "暗箱",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "An upside-down image projected on a wall of a darkened room.",
+ "line_cn": "",
+ "uses": [
+  "Optics",
+  "History",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

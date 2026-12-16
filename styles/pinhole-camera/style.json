@@ -1,0 +1,20 @@
+{
+ "slug": "pinhole-camera",
+ "num": "",
+ "en": "Pinhole Camera",
+ "cn": "针孔摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Soft, infinitely deep images with vignetting and long exposures.",
+ "line_cn": "",
+ "uses": [
+  "Optics",
+  "Time",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

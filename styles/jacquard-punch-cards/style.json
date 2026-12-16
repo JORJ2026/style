@@ -1,0 +1,20 @@
+{
+ "slug": "jacquard-punch-cards",
+ "num": "",
+ "en": "Jacquard Punch Cards",
+ "cn": "提花打孔卡",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Chains of punched cards controlling a loom to weave patterns.",
+ "line_cn": "",
+ "uses": [
+  "Computing history",
+  "Automation",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

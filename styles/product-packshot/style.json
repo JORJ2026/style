@@ -1,0 +1,20 @@
+{
+ "slug": "product-packshot",
+ "num": "",
+ "en": "Product Packshot",
+ "cn": "产品白底图",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Clean product photos on white with reflections and shadows.",
+ "line_cn": "",
+ "uses": [
+  "Products",
+  "Ecommerce",
+  "Catalogues"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

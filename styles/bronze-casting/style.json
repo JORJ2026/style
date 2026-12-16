@@ -1,0 +1,20 @@
+{
+ "slug": "bronze-casting",
+ "num": "",
+ "en": "Bronze Casting",
+ "cn": "青铜铸造",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Molten metal poured into moulds, then broken out to reveal a dark patinated form.",
+ "line_cn": "",
+ "uses": [
+  "Manufacturing",
+  "Art",
+  "Transformation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

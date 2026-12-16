@@ -1,0 +1,20 @@
+{
+ "slug": "holography",
+ "num": "",
+ "en": "Holography",
+ "cn": "全息照相",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Rainbow-shifting holograms with depth that changes with viewing angle.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Security",
+  "Light"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

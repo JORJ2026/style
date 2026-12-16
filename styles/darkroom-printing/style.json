@@ -1,0 +1,20 @@
+{
+ "slug": "darkroom-printing",
+ "num": "",
+ "en": "Darkroom Printing",
+ "cn": "暗房冲印",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Red safelight, trays and prints appearing in developer.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Patience",
+  "Reveal"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "grand-library",
+ "num": "",
+ "en": "Grand Library",
+ "cn": "宏伟图书馆",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Tall shelves, galleries, ladders and reading lamps.",
+ "line_cn": "",
+ "uses": [
+  "Knowledge",
+  "Research",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "plaza-life",
+ "num": "",
+ "en": "Plaza Life",
+ "cn": "广场生活",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Overhead views of people using a square, sitting, walking and meeting.",
+ "line_cn": "",
+ "uses": [
+  "Public space",
+  "Behaviour",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

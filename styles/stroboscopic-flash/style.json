@@ -1,0 +1,20 @@
+{
+ "slug": "stroboscopic-flash",
+ "num": "",
+ "en": "Stroboscopic Flash",
+ "cn": "频闪多重曝光",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Many positions of a moving object in a single frame.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Sport",
+  "Motion"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

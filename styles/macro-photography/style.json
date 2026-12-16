@@ -1,0 +1,20 @@
+{
+ "slug": "macro-photography",
+ "num": "",
+ "en": "Macro Photography",
+ "cn": "微距摄影",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Extreme close-ups of insects, droplets and textures with razor-thin focus.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Detail",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

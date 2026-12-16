@@ -1,0 +1,20 @@
+{
+ "slug": "cameo-carving",
+ "num": "",
+ "en": "Cameo Carving",
+ "cn": "浮雕贝雕",
+ "category_en": "Sculpture & Material",
+ "category_cn": "雕塑材质",
+ "film": "",
+ "film_cn": "",
+ "line": "Layered shell carved so white figures stand on a coloured ground.",
+ "line_cn": "",
+ "uses": [
+  "Portraits",
+  "Heritage",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

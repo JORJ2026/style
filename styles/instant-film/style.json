@@ -1,0 +1,20 @@
+{
+ "slug": "instant-film",
+ "num": "",
+ "en": "Instant Film",
+ "cn": "即时成像",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Square prints with white borders developing from grey to colour.",
+ "line_cn": "",
+ "uses": [
+  "Memories",
+  "Events",
+  "Friendship"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

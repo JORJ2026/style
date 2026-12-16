@@ -1,0 +1,20 @@
+{
+ "slug": "tower-block-facades",
+ "num": "",
+ "en": "Tower Block Facades",
+ "cn": "塔楼立面",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Repeating windows and balconies seen flat-on as a grid of lives.",
+ "line_cn": "",
+ "uses": [
+  "Housing",
+  "Cities",
+  "Community"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

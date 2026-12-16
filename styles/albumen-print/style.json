@@ -1,0 +1,20 @@
+{
+ "slug": "albumen-print",
+ "num": "",
+ "en": "Albumen Print",
+ "cn": "蛋白印相",
+ "category_en": "Photography & Optics",
+ "category_cn": "摄影光学",
+ "film": "",
+ "film_cn": "",
+ "line": "Warm brown prints with fine detail, faded highlights and mounted on card.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Archives",
+  "Travel"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

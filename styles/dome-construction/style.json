@@ -1,0 +1,20 @@
+{
+ "slug": "dome-construction",
+ "num": "",
+ "en": "Dome Construction",
+ "cn": "穹顶建造",
+ "category_en": "Architecture & Space",
+ "category_cn": "建筑空间",
+ "film": "",
+ "film_cn": "",
+ "line": "Domes rising with ribs and herringbone bricks without full scaffolding.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "History",
+  "Innovation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

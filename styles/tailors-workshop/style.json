@@ -1,0 +1,20 @@
+{
+ "slug": "tailors-workshop",
+ "num": "",
+ "en": "Tailor's Workshop",
+ "cn": "裁缝工作台",
+ "category_en": "Textile & Fibre",
+ "category_cn": "织物纤维",
+ "film": "",
+ "film_cn": "",
+ "line": "Chalk lines, tape measures, pins and a dress form.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Fashion",
+  "Customisation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
