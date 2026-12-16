@@ -1,0 +1,20 @@
+{
+ "slug": "corkboard-clue-wall",
+ "num": "",
+ "en": "Corkboard Clue Wall",
+ "cn": "线索墙",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Photos, notes and clippings pinned to cork with red string linking them, the camera hopping between pins.",
+ "line_cn": "",
+ "uses": [
+  "Investigations",
+  "Mysteries",
+  "Systems explainers"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

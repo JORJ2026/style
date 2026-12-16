@@ -1,0 +1,20 @@
+{
+ "slug": "paint-on-glass",
+ "num": "",
+ "en": "Paint-on-Glass Animation",
+ "cn": "玻璃油彩动画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Oil paint moved frame by frame on glass, every frame a repainted picture with trailing smears.",
+ "line_cn": "",
+ "uses": [
+  "Art films",
+  "Poetry",
+  "Emotional stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

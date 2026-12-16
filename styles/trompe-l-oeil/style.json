@@ -1,0 +1,20 @@
+{
+ "slug": "trompe-l-oeil",
+ "num": "",
+ "en": "Trompe-l'œil",
+ "cn": "错视画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Painted illusions so real they fool the eye: fake windows, shelves, letters pinned on a board.",
+ "line_cn": "",
+ "uses": [
+  "Perception",
+  "Science of vision",
+  "Puzzles"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "audiogram",
+ "num": "",
+ "en": "Audiogram",
+ "cn": "音频波形视频",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A podcast or speech turned into a film: a live waveform, the speaker's name, a word-by-word transcript and one image.",
+ "line_cn": "",
+ "uses": [
+  "Podcasts",
+  "Talks",
+  "Interviews"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

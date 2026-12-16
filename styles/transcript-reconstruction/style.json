@@ -1,0 +1,20 @@
+{
+ "slug": "transcript-reconstruction",
+ "num": "",
+ "en": "Transcript Reconstruction",
+ "cn": "文字实录重现",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "The words of a record (minutes, transcripts, call logs) appear line by line as typed text, with speaker tags and timestamps, over near-black.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Accountability",
+  "Archives"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

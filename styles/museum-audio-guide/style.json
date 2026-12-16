@@ -1,0 +1,20 @@
+{
+ "slug": "museum-audio-guide",
+ "num": "",
+ "en": "Museum Audio Guide",
+ "cn": "博物馆导览",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "An object in a gallery, a number badge, and a calm guide voice moving the camera to the details.",
+ "line_cn": "",
+ "uses": [
+  "Museums",
+  "Education",
+  "Collections"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

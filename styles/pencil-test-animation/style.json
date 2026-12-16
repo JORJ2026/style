@@ -1,0 +1,20 @@
+{
+ "slug": "pencil-test-animation",
+ "num": "",
+ "en": "Pencil Rough Animation",
+ "cn": "铅笔原画动画",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Rough pencil animation on punched paper with blue construction lines, timing charts and frame numbers.",
+ "line_cn": "",
+ "uses": [
+  "Animation",
+  "Craft",
+  "Physics of motion"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

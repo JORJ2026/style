@@ -1,0 +1,20 @@
+{
+ "slug": "treasure-map-sketch",
+ "num": "",
+ "en": "Hand-drawn Treasure Map",
+ "cn": "手绘藏宝图",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A hand-drawn map on rough paper: dotted path, compass rose, landmarks and an X.",
+ "line_cn": "",
+ "uses": [
+  "Adventures",
+  "Roadmaps",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

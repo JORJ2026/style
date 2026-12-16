@@ -1,0 +1,20 @@
+{
+ "slug": "talking-head-mosaic",
+ "num": "",
+ "en": "Talking-head Mosaic",
+ "cn": "多人访谈拼墙",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of many short interviews that light up one at a time, answering the same question.",
+ "line_cn": "",
+ "uses": [
+  "Community voices",
+  "Surveys",
+  "Celebrations"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

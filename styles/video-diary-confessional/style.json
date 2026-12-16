@@ -1,0 +1,20 @@
+{
+ "slug": "video-diary-confessional",
+ "num": "",
+ "en": "Video Diary Confessional",
+ "cn": "视频日记独白",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A person speaking alone to a fixed camera in a private space, date stamps between entries.",
+ "line_cn": "",
+ "uses": [
+  "Personal stories",
+  "Progress diaries",
+  "Reflection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

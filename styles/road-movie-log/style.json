@@ -1,0 +1,20 @@
+{
+ "slug": "road-movie-log",
+ "num": "",
+ "en": "Road Movie Log",
+ "cn": "公路日志",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A journey of stops, each with a mile marker title card and handheld moments at the roadside.",
+ "line_cn": "",
+ "uses": [
+  "Journeys",
+  "Personal stories",
+  "Fieldwork"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "compass-construction",
+ "num": "",
+ "en": "Compass Construction",
+ "cn": "尺规作图",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Geometry constructed with compass and straightedge: arcs, intersections and perfect shapes.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Architecture",
+  "Logic"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

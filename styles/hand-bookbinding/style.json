@@ -1,0 +1,20 @@
+{
+ "slug": "hand-bookbinding",
+ "num": "",
+ "en": "Hand Bookbinding",
+ "cn": "手工装帧",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Folded signatures sewn, glued and pressed into a book; leather spine and marbled endpapers.",
+ "line_cn": "",
+ "uses": [
+  "Books",
+  "Craft",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "audio-forensics",
+ "num": "",
+ "en": "Audio Forensics",
+ "cn": "音频取证",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A recording analysed on screen: waveform, spectrogram, loops and labelled moments.",
+ "line_cn": "",
+ "uses": [
+  "Audio science",
+  "Investigations",
+  "Music analysis"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

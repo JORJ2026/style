@@ -1,0 +1,20 @@
+{
+ "slug": "origami-folding",
+ "num": "",
+ "en": "Origami Folding",
+ "cn": "折纸",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "One square of paper folded into a figure with crisp creases, shading on each facet.",
+ "line_cn": "",
+ "uses": [
+  "Geometry",
+  "Craft",
+  "Transformations"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

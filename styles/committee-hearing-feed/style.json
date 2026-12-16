@@ -1,0 +1,20 @@
+{
+ "slug": "committee-hearing-feed",
+ "num": "",
+ "en": "Committee Hearing Feed",
+ "cn": "听证直播",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A fixed-camera feed of a formal hearing with a crawl, speaker name plates and a clock.",
+ "line_cn": "",
+ "uses": [
+  "Civic process",
+  "Accountability",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

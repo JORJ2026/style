@@ -1,0 +1,20 @@
+{
+ "slug": "action-drip-painting",
+ "num": "",
+ "en": "Action Drip Painting",
+ "cn": "行动滴画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Lines of paint flung and dripped across a floor canvas in tangled layers.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Energy",
+  "Music"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

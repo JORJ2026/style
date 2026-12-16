@@ -1,0 +1,20 @@
+{
+ "slug": "pencil-maze",
+ "num": "",
+ "en": "Pencil Maze Puzzle",
+ "cn": "铅笔迷宫",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A printed maze solved by a pencil line, dead ends and backtracking visible.",
+ "line_cn": "",
+ "uses": [
+  "Problem solving",
+  "Algorithms",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

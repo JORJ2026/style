@@ -1,0 +1,20 @@
+{
+ "slug": "behind-the-scenes-featurette",
+ "num": "",
+ "en": "Behind-the-scenes Featurette",
+ "cn": "幕后花絮",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Crew at work, setups, interview snippets with makers, and a final glimpse of the result.",
+ "line_cn": "",
+ "uses": [
+  "Making-of",
+  "Teams",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

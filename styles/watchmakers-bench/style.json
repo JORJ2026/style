@@ -1,0 +1,20 @@
+{
+ "slug": "watchmakers-bench",
+ "num": "",
+ "en": "Watchmaker's Bench",
+ "cn": "钟表匠工作台",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiny gears and springs laid on a bench under a loupe, tweezers assembling a movement.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Time",
+  "Precision"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

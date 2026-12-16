@@ -1,0 +1,20 @@
+{
+ "slug": "courtroom-sketch-report",
+ "num": "",
+ "en": "Courtroom Sketch Report",
+ "cn": "法庭速写报道",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Pastel and conté sketches drawn fast at the scene, intercut with exterior shots and quoted transcript lines.",
+ "line_cn": "",
+ "uses": [
+  "Public hearings",
+  "Civic process",
+  "Reportage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

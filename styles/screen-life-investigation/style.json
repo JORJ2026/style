@@ -1,0 +1,20 @@
+{
+ "slug": "screen-life-investigation",
+ "num": "",
+ "en": "Screen-life Investigation",
+ "cn": "屏幕生活调查",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A whole story told on one computer desktop: browser tabs, search results, notes and maps opened in real time by an investigator.",
+ "line_cn": "",
+ "uses": [
+  "Open-source research",
+  "Fact-checks",
+  "Mysteries"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

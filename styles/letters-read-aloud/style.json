@@ -1,0 +1,20 @@
+{
+ "slug": "letters-read-aloud",
+ "num": "",
+ "en": "Letters Read Aloud",
+ "cn": "书信朗读",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Handwritten letters filmed close, a voice reading them, the handwriting highlighted line by line as it is read.",
+ "line_cn": "",
+ "uses": [
+  "Biography",
+  "History",
+  "Personal stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

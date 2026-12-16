@@ -1,0 +1,20 @@
+{
+ "slug": "silverpoint",
+ "num": "",
+ "en": "Silverpoint",
+ "cn": "银尖笔",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Extremely fine grey lines that tarnish warm over time on prepared paper.",
+ "line_cn": "",
+ "uses": [
+  "Portraits",
+  "Precision",
+  "Time"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

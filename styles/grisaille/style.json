@@ -1,0 +1,20 @@
+{
+ "slug": "grisaille",
+ "num": "",
+ "en": "Grisaille",
+ "cn": "灰色单色画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Paintings entirely in shades of grey that look like carved stone.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Monuments",
+  "Ceremony"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

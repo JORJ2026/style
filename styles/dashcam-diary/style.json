@@ -1,0 +1,20 @@
+{
+ "slug": "dashcam-diary",
+ "num": "",
+ "en": "Dashcam Diary",
+ "cn": "行车记录日记",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Footage from a fixed car camera: wide-angle distortion, a timestamp and speed overlay, the road ahead.",
+ "line_cn": "",
+ "uses": [
+  "Journeys",
+  "Routines",
+  "Personal stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

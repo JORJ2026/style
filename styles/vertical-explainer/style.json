@@ -1,0 +1,20 @@
+{
+ "slug": "vertical-explainer",
+ "num": "",
+ "en": "Vertical Social Explainer",
+ "cn": "竖屏快讲",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A 9:16 frame with a presenter cut-out, big bouncing captions, stickers and quick zoom cuts every few seconds.",
+ "line_cn": "",
+ "uses": [
+  "Social media",
+  "Quick explainers",
+  "Announcements"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "sticky-note-pixel-wall",
+ "num": "",
+ "en": "Sticky-note Pixel Wall",
+ "cn": "便利贴像素墙",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Sticky notes on a window or wall used as pixels to make a giant image, rearranged to animate.",
+ "line_cn": "",
+ "uses": [
+  "Office fun",
+  "Teamwork",
+  "Pixel art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

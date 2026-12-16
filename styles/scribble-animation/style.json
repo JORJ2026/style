@@ -1,0 +1,20 @@
+{
+ "slug": "scribble-animation",
+ "num": "",
+ "en": "Scribble Animation",
+ "cn": "乱线动画",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Characters and objects made of chaotic, constantly redrawn scribbles that boil.",
+ "line_cn": "",
+ "uses": [
+  "Energetic explainers",
+  "Music",
+  "Emotion"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

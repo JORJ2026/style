@@ -1,0 +1,20 @@
+{
+ "slug": "live-blog-feed",
+ "num": "",
+ "en": "Live Blog Feed",
+ "cn": "实时博客流",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "An event told as a scrolling column of timestamped updates with embedded images and quotes.",
+ "line_cn": "",
+ "uses": [
+  "Live events",
+  "Timelines",
+  "Coverage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

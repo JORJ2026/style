@@ -1,0 +1,20 @@
+{
+ "slug": "mockumentary",
+ "num": "",
+ "en": "Mockumentary",
+ "cn": "伪纪录片",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Documentary grammar applied to a comic or fictional subject: interviews, awkward pauses and glances to camera.",
+ "line_cn": "",
+ "uses": [
+  "Comedy",
+  "Training",
+  "Internal culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

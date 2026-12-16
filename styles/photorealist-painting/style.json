@@ -1,0 +1,20 @@
+{
+ "slug": "photorealist-painting",
+ "num": "",
+ "en": "Photorealist Painting",
+ "cn": "照相写实主义绘画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Painted reflections of shop windows, chrome and neon so detailed they look like photos, until you look closer.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Urban scenes",
+  "Perception"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

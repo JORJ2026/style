@@ -1,0 +1,20 @@
+{
+ "slug": "lightboard-lecture",
+ "num": "",
+ "en": "Lightboard Lecture",
+ "cn": "透明光板讲课",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A presenter behind a glass pane writing glowing neon marker that faces the viewer, dark room behind.",
+ "line_cn": "",
+ "uses": [
+  "Lectures",
+  "Online courses",
+  "Technical talks"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

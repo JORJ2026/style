@@ -1,0 +1,20 @@
+{
+ "slug": "sound-portrait",
+ "num": "",
+ "en": "Sound Portrait",
+ "cn": "声音肖像",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A place or person told mostly through sound, with a few sparse images and waveform-like text annotations.",
+ "line_cn": "",
+ "uses": [
+  "Place portraits",
+  "Radio-style films",
+  "Accessibility"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

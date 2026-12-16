@@ -1,0 +1,20 @@
+{
+ "slug": "azulejo-tiles",
+ "num": "",
+ "en": "Azulejo Tiles",
+ "cn": "葡式瓷砖",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Glazed painted tiles covering walls with blue scenes and patterns.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Travel",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

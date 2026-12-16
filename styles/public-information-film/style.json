@@ -1,0 +1,20 @@
+{
+ "slug": "public-information-film",
+ "num": "",
+ "en": "Public Information Film",
+ "cn": "公共信息短片",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A plain, slightly ominous public-service short: simple scenes, a calm authoritative voice and a slogan at the end.",
+ "line_cn": "",
+ "uses": [
+  "Public guidance",
+  "Training",
+  "Safety"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "pyrography",
+ "num": "",
+ "en": "Pyrography",
+ "cn": "烙画",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Images burned into wood with a hot tip, browns from light scorch to dark char.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Outdoors",
+  "Stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

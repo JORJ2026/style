@@ -1,0 +1,20 @@
+{
+ "slug": "gesture-drawing",
+ "num": "",
+ "en": "Gesture Drawing Class",
+ "cn": "速写动态练习",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Fast loose figure sketches capturing movement in seconds, timer counting down between poses.",
+ "line_cn": "",
+ "uses": [
+  "Art classes",
+  "Sport",
+  "Dance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

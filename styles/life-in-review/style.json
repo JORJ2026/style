@@ -1,0 +1,20 @@
+{
+ "slug": "life-in-review",
+ "num": "",
+ "en": "Life in Review",
+ "cn": "人物回顾",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A person's life told from birth to legacy through photos, dates and key works in calm chronological order.",
+ "line_cn": "",
+ "uses": [
+  "Biography",
+  "Tributes",
+  "Anniversaries"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

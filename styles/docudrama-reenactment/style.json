@@ -1,0 +1,20 @@
+{
+ "slug": "docudrama-reenactment",
+ "num": "",
+ "en": "Docudrama Reenactment",
+ "cn": "情景再现",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Staged recreations of real events, softly lit, faces half-shown, intercut with documents and a narrator.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Science history",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

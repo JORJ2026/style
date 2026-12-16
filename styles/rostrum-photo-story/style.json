@@ -1,0 +1,20 @@
+{
+ "slug": "rostrum-photo-story",
+ "num": "",
+ "en": "Rostrum Photo Story",
+ "cn": "定格摄影台",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Still photographs filmed under a rostrum camera: slow moves across prints, visible print edges, a dark table between photos.",
+ "line_cn": "",
+ "uses": [
+  "Biography",
+  "Local history",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "postcard-travelogue",
+ "num": "",
+ "en": "Postcard Travelogue",
+ "cn": "明信片游记",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A trip told through postcards: picture side, then flipped to show the handwritten message and the stamp.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "History",
+  "Personal journeys"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

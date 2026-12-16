@@ -1,0 +1,20 @@
+{
+ "slug": "slow-tv",
+ "num": "",
+ "en": "Slow TV",
+ "cn": "慢电视",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "One long real-time journey or process with almost no cuts, a small clock and a few unobtrusive captions.",
+ "line_cn": "",
+ "uses": [
+  "Ambient films",
+  "Journeys",
+  "Processes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

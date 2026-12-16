@@ -1,0 +1,20 @@
+{
+ "slug": "market-ticker-report",
+ "num": "",
+ "en": "Market Ticker Report",
+ "cn": "行情快报",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A finance desk: ticker crawl, candlestick charts, a presenter box and arrows up and down.",
+ "line_cn": "",
+ "uses": [
+  "Economics",
+  "Prices",
+  "Commodities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

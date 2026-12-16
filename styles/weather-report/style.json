@@ -1,0 +1,20 @@
+{
+ "slug": "weather-report",
+ "num": "",
+ "en": "Weather Report",
+ "cn": "天气预报",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A presenter beside a map with animated fronts, temperature badges and icons, a 5-day strip at the end.",
+ "line_cn": "",
+ "uses": [
+  "Explainers",
+  "Forecasts",
+  "Playful reports"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

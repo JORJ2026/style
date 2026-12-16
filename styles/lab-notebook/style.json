@@ -1,0 +1,20 @@
+{
+ "slug": "lab-notebook",
+ "num": "",
+ "en": "Lab Notebook",
+ "cn": "实验记录本",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A bound research notebook with dated entries, tables, sketches of apparatus and taped-in printouts.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Research",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

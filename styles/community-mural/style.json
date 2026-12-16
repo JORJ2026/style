@@ -1,0 +1,20 @@
+{
+ "slug": "community-mural",
+ "num": "",
+ "en": "Community Mural",
+ "cn": "社区壁画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "A large outdoor wall painting with many figures and symbols telling a neighbourhood's story, painted with house paint.",
+ "line_cn": "",
+ "uses": [
+  "Communities",
+  "Schools",
+  "Celebrations"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

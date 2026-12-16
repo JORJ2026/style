@@ -1,0 +1,20 @@
+{
+ "slug": "trailer-cut",
+ "num": "",
+ "en": "Trailer Cut",
+ "cn": "预告片剪辑",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Short shots, booming title cards, a rising score, a deep-voiced question and a final title slam.",
+ "line_cn": "",
+ "uses": [
+  "Launches",
+  "Events",
+  "Teasers"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

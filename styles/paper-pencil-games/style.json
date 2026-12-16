@@ -1,0 +1,20 @@
+{
+ "slug": "paper-pencil-games",
+ "num": "",
+ "en": "Paper Game Doodles",
+ "cn": "纸笔游戏",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "Simple paper games played in a notebook: dots and boxes, noughts and crosses, hangman blanks.",
+ "line_cn": "",
+ "uses": [
+  "Games",
+  "Strategy",
+  "Childhood"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

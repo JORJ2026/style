@@ -1,0 +1,20 @@
+{
+ "slug": "painted-rotoscope",
+ "num": "",
+ "en": "Painted Rotoscope",
+ "cn": "手绘转描",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Real movement traced and repainted, frame by frame, with wobbling painterly outlines.",
+ "line_cn": "",
+ "uses": [
+  "Music films",
+  "Documentaries",
+  "Dance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

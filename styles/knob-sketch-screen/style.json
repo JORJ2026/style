@@ -1,0 +1,20 @@
+{
+ "slug": "knob-sketch-screen",
+ "num": "",
+ "en": "Knob Sketch Screen",
+ "cn": "旋钮画板",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A toy screen where one continuous line is drawn by two knobs, only horizontal and vertical moves easy.",
+ "line_cn": "",
+ "uses": [
+  "Play",
+  "Nostalgia",
+  "Paths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "aerial-establishing-doc",
+ "num": "",
+ "en": "Aerial Establishing Doc",
+ "cn": "航拍纪录",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Sweeping aerial shots establishing landscape and scale, with small place labels pinned in the view.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Places",
+  "Environment"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

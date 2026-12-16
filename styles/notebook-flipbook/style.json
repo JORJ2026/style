@@ -1,0 +1,20 @@
+{
+ "slug": "notebook-flipbook",
+ "num": "",
+ "en": "Notebook Flipbook",
+ "cn": "本子角翻页动画",
+ "category_en": "Sketch & Board",
+ "category_cn": "速写板书",
+ "film": "",
+ "film_cn": "",
+ "line": "A simple drawing animated in the corner of a notebook as the pages are flicked.",
+ "line_cn": "",
+ "uses": [
+  "Animation basics",
+  "Play",
+  "Short stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

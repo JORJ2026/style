@@ -1,0 +1,20 @@
+{
+ "slug": "field-observation-cut",
+ "num": "",
+ "en": "Field Observation Cut",
+ "cn": "野外观察剪辑",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Patient long-lens footage of animals or people behaving, almost no narration, timestamps and species tags in a corner.",
+ "line_cn": "",
+ "uses": [
+  "Ecology",
+  "Ethnography",
+  "Behaviour studies"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

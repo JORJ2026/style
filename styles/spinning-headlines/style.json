@@ -1,0 +1,20 @@
+{
+ "slug": "spinning-headlines",
+ "num": "",
+ "en": "Spinning Headlines",
+ "cn": "旋转报纸头条",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Newspaper front pages spin up out of darkness and stop dead to show a headline, a classic montage of the news over time.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Chronologies",
+  "Montage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

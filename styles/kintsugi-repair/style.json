@@ -1,0 +1,20 @@
+{
+ "slug": "kintsugi-repair",
+ "num": "",
+ "en": "Kintsugi Repair",
+ "cn": "金缮",
+ "category_en": "Traditional Crafts",
+ "category_cn": "传统工艺",
+ "film": "",
+ "film_cn": "",
+ "line": "Broken ceramics rejoined with gold seams, the cracks becoming the beauty of the object.",
+ "line_cn": "",
+ "uses": [
+  "Resilience",
+  "Craft",
+  "Reflection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

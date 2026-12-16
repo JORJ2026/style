@@ -1,0 +1,20 @@
+{
+ "slug": "matte-painting",
+ "num": "",
+ "en": "Matte Painting",
+ "cn": "接景绘画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Vast painted vistas blended into live action: cities, cliffs, skies painted on glass.",
+ "line_cn": "",
+ "uses": [
+  "Worlds",
+  "History",
+  "Science fiction"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

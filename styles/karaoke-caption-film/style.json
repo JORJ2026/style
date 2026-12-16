@@ -1,0 +1,20 @@
+{
+ "slug": "karaoke-caption-film",
+ "num": "",
+ "en": "Karaoke Caption Film",
+ "cn": "卡拉 OK 字幕片",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Words sweep in colour from left to right in time with a voice, over a looping scenic background.",
+ "line_cn": "",
+ "uses": [
+  "Language learning",
+  "Recitation",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

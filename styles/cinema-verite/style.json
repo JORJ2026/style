@@ -1,0 +1,20 @@
+{
+ "slug": "cinema-verite",
+ "num": "",
+ "en": "Cinéma Vérité",
+ "cn": "真实电影",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "Handheld, observational footage with available light, overlapping talk and no narrator.",
+ "line_cn": "",
+ "uses": [
+  "Observational documentary",
+  "Behind the scenes",
+  "Workplaces"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

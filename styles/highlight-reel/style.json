@@ -1,0 +1,20 @@
+{
+ "slug": "highlight-reel",
+ "num": "",
+ "en": "Highlight Reel",
+ "cn": "体育集锦",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "The best moments of a match or season, scoreboard overlays, slow-motion replays and crowd roars.",
+ "line_cn": "",
+ "uses": [
+  "Sports",
+  "Competitions",
+  "Recaps"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

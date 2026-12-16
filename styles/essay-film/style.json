@@ -1,0 +1,20 @@
+{
+ "slug": "essay-film",
+ "num": "",
+ "en": "Essay Film",
+ "cn": "散文电影",
+ "category_en": "Edit & Documentary",
+ "category_cn": "剪辑纪实",
+ "film": "",
+ "film_cn": "",
+ "line": "A first-person voice thinking aloud over images that don't illustrate but answer, digress and contradict.",
+ "line_cn": "",
+ "uses": [
+  "Personal reflection",
+  "Cultural criticism",
+  "Art films"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

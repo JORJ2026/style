@@ -1,0 +1,20 @@
+{
+ "slug": "history-painting",
+ "num": "",
+ "en": "Grand History Painting",
+ "cn": "历史画",
+ "category_en": "Painting & Illustration",
+ "category_cn": "绘画插画",
+ "film": "",
+ "film_cn": "",
+ "line": "Huge theatrical canvases: crowds, gestures, drapery, light focused on the central event.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Science",
+  "Celebrations"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
