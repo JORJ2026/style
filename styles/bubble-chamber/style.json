@@ -1,0 +1,20 @@
+{
+ "slug": "bubble-chamber",
+ "num": "",
+ "en": "Bubble Chamber",
+ "cn": "气泡室",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Black and white photographs of curling particle tracks in liquid.",
+ "line_cn": "",
+ "uses": [
+  "Physics history",
+  "Science",
+  "Discovery"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

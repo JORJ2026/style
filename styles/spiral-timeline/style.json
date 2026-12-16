@@ -1,0 +1,20 @@
+{
+ "slug": "spiral-timeline",
+ "num": "",
+ "en": "Spiral Timeline",
+ "cn": "螺旋时间线",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Time spiralling outward with events placed along the curve.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Cycles",
+  "Seasons"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

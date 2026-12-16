@@ -1,0 +1,20 @@
+{
+ "slug": "parallel-coordinates",
+ "num": "",
+ "en": "Parallel Coordinates",
+ "cn": "平行坐标",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Many vertical axes with lines crossing them for each item.",
+ "line_cn": "",
+ "uses": [
+  "Comparisons",
+  "Specs",
+  "Analysis"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

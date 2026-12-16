@@ -1,0 +1,20 @@
+{
+ "slug": "sonar-sounding",
+ "num": "",
+ "en": "Sonar Sounding",
+ "cn": "声呐测深",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A sonar display painting the seabed as returns, fish arches and depth numbers.",
+ "line_cn": "",
+ "uses": [
+  "Oceans",
+  "Mapping",
+  "Search"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

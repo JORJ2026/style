@@ -1,0 +1,20 @@
+{
+ "slug": "kpi-dashboard",
+ "num": "",
+ "en": "KPI Dashboard",
+ "cn": "指标仪表盘",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiles of key numbers, sparklines and gauges updating.",
+ "line_cn": "",
+ "uses": [
+  "Business",
+  "Operations",
+  "Goals"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "nightingale-rose",
+ "num": "",
+ "en": "Nightingale Rose",
+ "cn": "南丁格尔玫瑰图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Wedges by month with area showing value, historic statistical diagram.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Statistics",
+  "Seasons"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

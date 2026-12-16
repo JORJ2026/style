@@ -1,0 +1,20 @@
+{
+ "slug": "schlieren-imaging",
+ "num": "",
+ "en": "Schlieren Imaging",
+ "cn": "纹影成像",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Invisible air currents made visible: heat plumes, shock waves and breath.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Health (general)",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

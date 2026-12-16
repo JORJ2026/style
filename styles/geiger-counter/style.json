@@ -1,0 +1,20 @@
+{
+ "slug": "geiger-counter",
+ "num": "",
+ "en": "Geiger Counter",
+ "cn": "盖革计数器",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A handheld meter with a needle and clicking rate showing radiation.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Safety",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "radial-charts",
+ "num": "",
+ "en": "Radial Charts",
+ "cn": "径向图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Bars or lines wrapped around a circle, time as angle.",
+ "line_cn": "",
+ "uses": [
+  "Cycles",
+  "Seasons",
+  "Time"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

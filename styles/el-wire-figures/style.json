@@ -1,0 +1,20 @@
+{
+ "slug": "el-wire-figures",
+ "num": "",
+ "en": "EL Wire Figures",
+ "cn": "冷光线人偶",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Dancers or objects outlined in glowing electroluminescent wire in darkness.",
+ "line_cn": "",
+ "uses": [
+  "Dance",
+  "Movement",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

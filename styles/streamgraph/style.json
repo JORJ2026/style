@@ -1,0 +1,20 @@
+{
+ "slug": "streamgraph",
+ "num": "",
+ "en": "Streamgraph",
+ "cn": "河流图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Flowing stacked layers around a centre line over time.",
+ "line_cn": "",
+ "uses": [
+  "Trends",
+  "Culture",
+  "Topics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

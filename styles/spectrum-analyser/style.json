@@ -1,0 +1,20 @@
+{
+ "slug": "spectrum-analyser",
+ "num": "",
+ "en": "Spectrum Analyser",
+ "cn": "光谱分析",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A spectrum plot with peaks labelled by element or frequency.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Chemistry",
+  "Radio"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "gel-electrophoresis",
+ "num": "",
+ "en": "Gel Electrophoresis",
+ "cn": "凝胶电泳",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Bands of DNA moving through a gel, glowing under UV.",
+ "line_cn": "",
+ "uses": [
+  "Biology",
+  "Genetics",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

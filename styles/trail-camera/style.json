@@ -1,0 +1,20 @@
+{
+ "slug": "trail-camera",
+ "num": "",
+ "en": "Trail Camera",
+ "cn": "红外相机陷阱",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Fixed camera stills of wildlife with timestamp, temperature and moon phase.",
+ "line_cn": "",
+ "uses": [
+  "Wildlife",
+  "Ecology",
+  "Surprises"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

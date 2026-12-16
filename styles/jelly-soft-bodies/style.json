@@ -1,0 +1,20 @@
+{
+ "slug": "jelly-soft-bodies",
+ "num": "",
+ "en": "Jelly Soft Bodies",
+ "cn": "果冻软体",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Wobbly translucent jelly shapes that squish and bounce.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Food",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "slope-chart",
+ "num": "",
+ "en": "Slope Chart",
+ "cn": "斜率图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Lines connecting two points in time showing change.",
+ "line_cn": "",
+ "uses": [
+  "Change",
+  "Comparisons",
+  "Reports"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

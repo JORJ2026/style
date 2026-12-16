@@ -1,0 +1,20 @@
+{
+ "slug": "music-box",
+ "num": "",
+ "en": "Music Box",
+ "cn": "八音盒",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A pinned cylinder plucking a steel comb, a tiny dancer turning.",
+ "line_cn": "",
+ "uses": [
+  "Memories",
+  "Mechanics",
+  "Gifts"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

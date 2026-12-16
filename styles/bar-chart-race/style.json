@@ -1,0 +1,20 @@
+{
+ "slug": "bar-chart-race",
+ "num": "",
+ "en": "Bar Chart Race",
+ "cn": "动态条形图竞赛",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Horizontal bars racing and overtaking each other year by year, a big year counter in the corner.",
+ "line_cn": "",
+ "uses": [
+  "Rankings",
+  "History",
+  "Social media"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

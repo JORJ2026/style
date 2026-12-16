@@ -1,0 +1,20 @@
+{
+ "slug": "borescope-inspection",
+ "num": "",
+ "en": "Borescope Inspection",
+ "cn": "内窥镜检查",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A tiny camera snaking into engines and pipes with light ring and scale.",
+ "line_cn": "",
+ "uses": [
+  "Maintenance",
+  "Engineering",
+  "Inspection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

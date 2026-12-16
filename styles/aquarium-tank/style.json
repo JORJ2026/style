@@ -1,0 +1,20 @@
+{
+ "slug": "aquarium-tank",
+ "num": "",
+ "en": "Aquarium Tank",
+ "cn": "水族箱",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A glass tank with fish, plants, bubbles and lighting.",
+ "line_cn": "",
+ "uses": [
+  "Calm",
+  "Ecology",
+  "Care"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

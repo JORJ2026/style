@@ -1,0 +1,20 @@
+{
+ "slug": "photoelastic-stress",
+ "num": "",
+ "en": "Photoelastic Stress",
+ "cn": "光弹性应力",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Rainbow fringes in transparent plastic showing stress under polarised light.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Materials",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

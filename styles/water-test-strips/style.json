@@ -1,0 +1,20 @@
+{
+ "slug": "water-test-strips",
+ "num": "",
+ "en": "Water Quality Test Strips",
+ "cn": "水质试纸",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Test strips dipped in water, pads changing colour compared to a chart.",
+ "line_cn": "",
+ "uses": [
+  "Environment",
+  "Water",
+  "Citizen science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "hex-tile-map",
+ "num": "",
+ "en": "Hex Tile Map",
+ "cn": "六边形地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Regions as equal hexagons arranged roughly geographically.",
+ "line_cn": "",
+ "uses": [
+  "Regions",
+  "Rankings",
+  "Comparisons"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

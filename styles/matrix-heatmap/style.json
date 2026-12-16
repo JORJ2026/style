@@ -1,0 +1,20 @@
+{
+ "slug": "matrix-heatmap",
+ "num": "",
+ "en": "Matrix Heatmap",
+ "cn": "矩阵热图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of rows and columns coloured by value.",
+ "line_cn": "",
+ "uses": [
+  "Analysis",
+  "Comparisons",
+  "Schedules"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

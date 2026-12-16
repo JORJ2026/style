@@ -1,0 +1,20 @@
+{
+ "slug": "volumetric-light-beams",
+ "num": "",
+ "en": "Volumetric Light Beams",
+ "cn": "体积光束",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Shafts of light cutting through dust, fog or water.",
+ "line_cn": "",
+ "uses": [
+  "Mood",
+  "Discovery",
+  "Architecture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

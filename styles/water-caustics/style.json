@@ -1,0 +1,20 @@
+{
+ "slug": "water-caustics",
+ "num": "",
+ "en": "Water Caustics",
+ "cn": "水波焦散",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Shimmering network patterns of light under water on pool floors and walls.",
+ "line_cn": "",
+ "uses": [
+  "Relaxation",
+  "Physics",
+  "Summer"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

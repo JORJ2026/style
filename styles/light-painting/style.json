@@ -1,0 +1,20 @@
+{
+ "slug": "light-painting",
+ "num": "",
+ "en": "Light Painting",
+ "cn": "光绘",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Glowing strokes drawn in the air by moving lights during a long exposure, figures dim or ghosted.",
+ "line_cn": "",
+ "uses": [
+  "Night films",
+  "Art",
+  "Celebrations"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "calipers-and-gauges",
+ "num": "",
+ "en": "Calipers & Gauges",
+ "cn": "卡尺量具",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Precision tools measuring parts with readouts and verniers.",
+ "line_cn": "",
+ "uses": [
+  "Manufacturing",
+  "Quality",
+  "Precision"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

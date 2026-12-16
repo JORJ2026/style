@@ -1,0 +1,20 @@
+{
+ "slug": "illustrated-tourist-map",
+ "num": "",
+ "en": "Illustrated Tourist Map",
+ "cn": "手绘旅游地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Cheerful maps with oversized landmarks, icons and little people.",
+ "line_cn": "",
+ "uses": [
+  "Tourism",
+  "Campuses",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

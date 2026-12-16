@@ -1,0 +1,20 @@
+{
+ "slug": "toy-photography",
+ "num": "",
+ "en": "Toy Photography",
+ "cn": "玩具摄影",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Action figures posed in real environments with dramatic lighting.",
+ "line_cn": "",
+ "uses": [
+  "Adventures",
+  "Humour",
+  "Scale"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

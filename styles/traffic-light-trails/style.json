@@ -1,0 +1,20 @@
+{
+ "slug": "traffic-light-trails",
+ "num": "",
+ "en": "Traffic Light Trails",
+ "cn": "车流光轨",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Long-exposure streaks of red tail lights and white headlights along roads.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Commuting",
+  "Flow"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "long-infographic-poster",
+ "num": "",
+ "en": "Long Infographic Poster",
+ "cn": "长图信息图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A tall poster of sections with icons, numbers and charts read top to bottom.",
+ "line_cn": "",
+ "uses": [
+  "Reports",
+  "Guides",
+  "Summaries"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "drawer-diorama",
+ "num": "",
+ "en": "Drawer Diorama",
+ "cn": "抽屉里的微缩世界",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiny worlds built inside desk drawers and boxes, revealed when opened.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Memory",
+  "Surprises"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

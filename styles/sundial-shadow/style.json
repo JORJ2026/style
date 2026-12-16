@@ -1,0 +1,20 @@
+{
+ "slug": "sundial-shadow",
+ "num": "",
+ "en": "Sundial Shadow",
+ "cn": "日晷影子",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "A gnomon's shadow moving across hour lines through the day.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Astronomy",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

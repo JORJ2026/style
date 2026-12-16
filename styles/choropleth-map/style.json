@@ -1,0 +1,20 @@
+{
+ "slug": "choropleth-map",
+ "num": "",
+ "en": "Choropleth Map",
+ "cn": "分级统计地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Regions shaded by a value with a clear legend.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Statistics",
+  "Policy (neutral)"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

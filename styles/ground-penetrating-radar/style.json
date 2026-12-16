@@ -1,0 +1,20 @@
+{
+ "slug": "ground-penetrating-radar",
+ "num": "",
+ "en": "Ground-penetrating Radar",
+ "cn": "探地雷达",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Radargrams with hyperbolas revealing pipes, voids and buried walls.",
+ "line_cn": "",
+ "uses": [
+  "Archaeology",
+  "Construction",
+  "Utilities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

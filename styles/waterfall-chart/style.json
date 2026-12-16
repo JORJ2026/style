@@ -1,0 +1,20 @@
+{
+ "slug": "waterfall-chart",
+ "num": "",
+ "en": "Waterfall Chart",
+ "cn": "瀑布图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Floating bars showing increases and decreases leading to a total.",
+ "line_cn": "",
+ "uses": [
+  "Budgets",
+  "Finance",
+  "Change"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

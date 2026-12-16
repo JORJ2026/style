@@ -1,0 +1,20 @@
+{
+ "slug": "wind-tunnel-smoke",
+ "num": "",
+ "en": "Wind Tunnel Smoke",
+ "cn": "风洞烟线",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Thin smoke streams flowing around a model, swirling into vortices.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Sport",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

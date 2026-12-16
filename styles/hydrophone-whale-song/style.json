@@ -1,0 +1,20 @@
+{
+ "slug": "hydrophone-whale-song",
+ "num": "",
+ "en": "Hydrophone Whale Song",
+ "cn": "水听器鲸歌",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Underwater recordings shown as spectrograms with clicks and songs.",
+ "line_cn": "",
+ "uses": [
+  "Oceans",
+  "Biology",
+  "Sound"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

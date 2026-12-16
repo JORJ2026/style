@@ -1,0 +1,20 @@
+{
+ "slug": "papercraft-models",
+ "num": "",
+ "en": "Papercraft Models",
+ "cn": "纸模型",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Folded and glued paper models with visible tabs and creases.",
+ "line_cn": "",
+ "uses": [
+  "Geometry",
+  "DIY",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

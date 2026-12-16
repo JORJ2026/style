@@ -1,0 +1,20 @@
+{
+ "slug": "dappled-sunlight",
+ "num": "",
+ "en": "Dappled Sunlight",
+ "cn": "树影斑驳",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Light filtering through leaves, moving spots on walls and ground.",
+ "line_cn": "",
+ "uses": [
+  "Nature",
+  "Calm",
+  "Summer"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

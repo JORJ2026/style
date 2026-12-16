@@ -1,0 +1,20 @@
+{
+ "slug": "tiny-planet",
+ "num": "",
+ "en": "Tiny Planet",
+ "cn": "小行星世界",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A small spherical world with buildings and trees curving around its surface.",
+ "line_cn": "",
+ "uses": [
+  "Global issues",
+  "Journeys",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

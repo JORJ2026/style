@@ -1,0 +1,20 @@
+{
+ "slug": "blinking-server-lights",
+ "num": "",
+ "en": "Blinking Server Lights",
+ "cn": "机房指示灯",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Racks of servers with blinking LEDs in a dark data centre.",
+ "line_cn": "",
+ "uses": [
+  "Cloud",
+  "Data",
+  "Infrastructure"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

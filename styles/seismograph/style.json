@@ -1,0 +1,20 @@
+{
+ "slug": "seismograph",
+ "num": "",
+ "en": "Seismograph",
+ "cn": "地震仪",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "A pen tracing ground motion on a drum or a digital trace, quiet then sudden waves.",
+ "line_cn": "",
+ "uses": [
+  "Geology",
+  "Safety",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

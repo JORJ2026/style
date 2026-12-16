@@ -1,0 +1,20 @@
+{
+ "slug": "treemap",
+ "num": "",
+ "en": "Treemap",
+ "cn": "矩形树图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Nested rectangles sized by value, zooming into categories.",
+ "line_cn": "",
+ "uses": [
+  "Budgets",
+  "Markets",
+  "Breakdown"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

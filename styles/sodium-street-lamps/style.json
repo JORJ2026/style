@@ -1,0 +1,20 @@
+{
+ "slug": "sodium-street-lamps",
+ "num": "",
+ "en": "Sodium Street Lamps",
+ "cn": "钠灯街景",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Monochrome orange street lighting turning everything amber at night.",
+ "line_cn": "",
+ "uses": [
+  "Night",
+  "Cities",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

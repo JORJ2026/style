@@ -1,0 +1,20 @@
+{
+ "slug": "eye-tracking-heatmap",
+ "num": "",
+ "en": "Eye-tracking Heatmap",
+ "cn": "眼动热图",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Gaze points and heatmaps over a page or scene.",
+ "line_cn": "",
+ "uses": [
+  "UX",
+  "Attention",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

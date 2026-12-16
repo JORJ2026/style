@@ -1,0 +1,20 @@
+{
+ "slug": "candy-world",
+ "num": "",
+ "en": "Candy World",
+ "cn": "糖果世界",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Landscapes made of sweets: lollipop trees, chocolate rivers.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Food",
+  "Imagination"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

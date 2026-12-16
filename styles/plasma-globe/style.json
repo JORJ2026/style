@@ -1,0 +1,20 @@
+{
+ "slug": "plasma-globe",
+ "num": "",
+ "en": "Plasma Globe",
+ "cn": "等离子球",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Purple filaments reaching from a central electrode to the glass, following a touching hand.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Curiosity",
+  "Connection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

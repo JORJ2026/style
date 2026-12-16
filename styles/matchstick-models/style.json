@@ -1,0 +1,20 @@
+{
+ "slug": "matchstick-models",
+ "num": "",
+ "en": "Matchstick Models",
+ "cn": "火柴棍模型",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Buildings and ships built from thousands of matchsticks.",
+ "line_cn": "",
+ "uses": [
+  "Patience",
+  "Hobbies",
+  "Scale"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "synoptic-weather-chart",
+ "num": "",
+ "en": "Synoptic Weather Chart",
+ "cn": "天气形势图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Isobars, fronts with triangles and semicircles, highs and lows.",
+ "line_cn": "",
+ "uses": [
+  "Weather",
+  "Science",
+  "Sailing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

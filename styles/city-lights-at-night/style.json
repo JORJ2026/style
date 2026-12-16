@@ -1,0 +1,20 @@
+{
+ "slug": "city-lights-at-night",
+ "num": "",
+ "en": "City Lights at Night",
+ "cn": "城市夜景灯光",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "A city seen from above at night: grids of street lights and glowing windows.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "Cities",
+  "Night"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

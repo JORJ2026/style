@@ -1,0 +1,20 @@
+{
+ "slug": "star-trails",
+ "num": "",
+ "en": "Star Trails",
+ "cn": "星轨",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Concentric arcs of stars circling the pole above a landscape.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Time",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

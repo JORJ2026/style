@@ -1,0 +1,20 @@
+{
+ "slug": "scanning-electron-micrograph",
+ "num": "",
+ "en": "Scanning Electron Micrograph",
+ "cn": "电子显微镜",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Greyscale images of tiny surfaces with extreme depth and edge glow, a scale bar and data strip.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Materials",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

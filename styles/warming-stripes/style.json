@@ -1,0 +1,20 @@
+{
+ "slug": "warming-stripes",
+ "num": "",
+ "en": "Warming Stripes",
+ "cn": "气温条纹",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Vertical stripes of colour, one per year, from blue to red.",
+ "line_cn": "",
+ "uses": [
+  "Climate",
+  "Trends",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

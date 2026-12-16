@@ -1,0 +1,20 @@
+{
+ "slug": "document-examination",
+ "num": "",
+ "en": "Document Examination",
+ "cn": "文件鉴定",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Documents under UV and raking light revealing alterations, watermarks and indentations.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Authenticity",
+  "Archives"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

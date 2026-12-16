@@ -1,0 +1,20 @@
+{
+ "slug": "pixel-led-strips",
+ "num": "",
+ "en": "Pixel LED Strips",
+ "cn": "像素灯带",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Addressable LED strips running chases, waves and rainbows along architecture.",
+ "line_cn": "",
+ "uses": [
+  "Events",
+  "Progress",
+  "Architecture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

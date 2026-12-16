@@ -1,0 +1,20 @@
+{
+ "slug": "chart-recorder",
+ "num": "",
+ "en": "Chart Recorder",
+ "cn": "记录仪纸带",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Pens drawing lines on moving paper strips with grids.",
+ "line_cn": "",
+ "uses": [
+  "Monitoring",
+  "Industry",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

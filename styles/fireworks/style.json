@@ -1,0 +1,20 @@
+{
+ "slug": "fireworks",
+ "num": "",
+ "en": "Fireworks",
+ "cn": "烟花",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Shells bursting into peonies, willows and crossettes against a night sky.",
+ "line_cn": "",
+ "uses": [
+  "Celebrations",
+  "Chemistry",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

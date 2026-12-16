@@ -1,0 +1,20 @@
+{
+ "slug": "chord-diagram",
+ "num": "",
+ "en": "Chord Diagram",
+ "cn": "弦图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A circle of groups with ribbons connecting them, width by relationship.",
+ "line_cn": "",
+ "uses": [
+  "Trade",
+  "Relationships",
+  "Networks"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

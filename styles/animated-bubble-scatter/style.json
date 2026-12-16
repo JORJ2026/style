@@ -1,0 +1,20 @@
+{
+ "slug": "animated-bubble-scatter",
+ "num": "",
+ "en": "Animated Bubble Scatter",
+ "cn": "动态气泡图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Bubbles moving across two axes over time, size by a third variable.",
+ "line_cn": "",
+ "uses": [
+  "Development",
+  "Economics",
+  "Comparisons"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

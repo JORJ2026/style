@@ -1,0 +1,20 @@
+{
+ "slug": "radio-telescope-map",
+ "num": "",
+ "en": "Radio Telescope Map",
+ "cn": "射电望远镜图",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "False-colour radio images of jets, pulsars and gas.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Radio",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "laser-show",
+ "num": "",
+ "en": "Laser Show",
+ "cn": "激光秀",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Thin bright beams sweeping through haze, fans, tunnels and logos traced by lasers.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Events",
+  "Light science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

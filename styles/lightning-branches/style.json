@@ -1,0 +1,20 @@
+{
+ "slug": "lightning-branches",
+ "num": "",
+ "en": "Lightning Branches",
+ "cn": "闪电分形",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Branching bolts flashing across stormy skies.",
+ "line_cn": "",
+ "uses": [
+  "Weather",
+  "Electricity",
+  "Ideas"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

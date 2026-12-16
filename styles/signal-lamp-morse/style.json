@@ -1,0 +1,20 @@
+{
+ "slug": "signal-lamp-morse",
+ "num": "",
+ "en": "Signal Lamp Morse",
+ "cn": "信号灯摩尔斯",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "A shuttered lamp flashing dots and dashes across water at night.",
+ "line_cn": "",
+ "uses": [
+  "Communication",
+  "Codes",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

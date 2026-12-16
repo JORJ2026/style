@@ -1,0 +1,20 @@
+{
+ "slug": "tree-ring-dating",
+ "num": "",
+ "en": "Tree-ring Dating",
+ "cn": "树木年轮测年",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Cross-sections of wood with rings counted and matched across samples.",
+ "line_cn": "",
+ "uses": [
+  "Climate",
+  "Archaeology",
+  "Time"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

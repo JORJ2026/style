@@ -1,0 +1,20 @@
+{
+ "slug": "string-art",
+ "num": "",
+ "en": "String Art",
+ "cn": "绕线画",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Threads stretched between nails forming curves and shapes from straight lines.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Crafts",
+  "Connection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

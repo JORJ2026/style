@@ -1,0 +1,20 @@
+{
+ "slug": "cartogram",
+ "num": "",
+ "en": "Cartogram",
+ "cn": "变形地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Regions resized by a value so the map distorts.",
+ "line_cn": "",
+ "uses": [
+  "Population",
+  "Climate",
+  "Economy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

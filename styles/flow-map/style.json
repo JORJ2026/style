@@ -1,0 +1,20 @@
+{
+ "slug": "flow-map",
+ "num": "",
+ "en": "Flow Map",
+ "cn": "流向地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Curved arrows across a map, thickness by volume.",
+ "line_cn": "",
+ "uses": [
+  "Trade",
+  "Migration",
+  "Logistics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

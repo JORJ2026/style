@@ -1,0 +1,20 @@
+{
+ "slug": "population-pyramid",
+ "num": "",
+ "en": "Population Pyramid",
+ "cn": "人口金字塔",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Mirrored horizontal bars by age and sex shifting over decades.",
+ "line_cn": "",
+ "uses": [
+  "Demographics",
+  "Planning",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

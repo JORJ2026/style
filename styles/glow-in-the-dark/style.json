@@ -1,0 +1,20 @@
+{
+ "slug": "glow-in-the-dark",
+ "num": "",
+ "en": "Glow-in-the-dark",
+ "cn": "夜光涂料",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Phosphorescent green glow fading after the lights go out.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Science",
+  "Bedtime"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

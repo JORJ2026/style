@@ -1,0 +1,20 @@
+{
+ "slug": "nautical-chart",
+ "num": "",
+ "en": "Nautical Chart",
+ "cn": "海图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Depth soundings, buoys, lighthouses and compass rose on a sea chart.",
+ "line_cn": "",
+ "uses": [
+  "Sailing",
+  "Navigation",
+  "Coasts"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "wind-rose",
+ "num": "",
+ "en": "Wind Rose",
+ "cn": "风玫瑰图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Petals around a compass showing wind frequency and speed by direction.",
+ "line_cn": "",
+ "uses": [
+  "Weather",
+  "Sailing",
+  "Architecture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

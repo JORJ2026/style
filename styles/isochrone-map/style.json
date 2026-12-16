@@ -1,0 +1,20 @@
+{
+ "slug": "isochrone-map",
+ "num": "",
+ "en": "Isochrone Map",
+ "cn": "等时圈",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Rings of travel time expanding from a point across a map.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Access",
+  "Transport"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

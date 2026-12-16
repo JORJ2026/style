@@ -1,0 +1,20 @@
+{
+ "slug": "desk-globe",
+ "num": "",
+ "en": "Desk Globe",
+ "cn": "地球仪",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A spinning tabletop globe with old map styling.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Travel",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

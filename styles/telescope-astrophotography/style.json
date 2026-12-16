@@ -1,0 +1,20 @@
+{
+ "slug": "telescope-astrophotography",
+ "num": "",
+ "en": "Telescope Astrophotography",
+ "cn": "天文望远镜摄影",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Deep-sky images of nebulae and galaxies with star diffraction spikes and stacking noise.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Science",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

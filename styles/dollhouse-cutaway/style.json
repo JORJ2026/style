@@ -1,0 +1,20 @@
+{
+ "slug": "dollhouse-cutaway",
+ "num": "",
+ "en": "Dollhouse Cutaway",
+ "cn": "娃娃屋剖面",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A house with the front open, rooms furnished in miniature, lights on in each room.",
+ "line_cn": "",
+ "uses": [
+  "Homes",
+  "History",
+  "Families"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

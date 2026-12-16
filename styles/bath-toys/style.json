@@ -1,0 +1,20 @@
+{
+ "slug": "bath-toys",
+ "num": "",
+ "en": "Bath Toys",
+ "cn": "浴缸玩具",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Rubber ducks and floating toys bobbing in a bubbly bathtub.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Physics",
+  "Routines"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

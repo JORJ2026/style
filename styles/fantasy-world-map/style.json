@@ -1,0 +1,20 @@
+{
+ "slug": "fantasy-world-map",
+ "num": "",
+ "en": "Fantasy World Map",
+ "cn": "奇幻地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Hand-drawn continents with mountains as little peaks, forests as trees, invented names.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Games",
+  "World-building"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "size-comparison-lineup",
+ "num": "",
+ "en": "Size Comparison Lineup",
+ "cn": "尺寸对比排列",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Objects lined up from smallest to largest with a person for scale.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Scale",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

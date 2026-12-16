@@ -1,0 +1,20 @@
+{
+ "slug": "particle-detector-tracks",
+ "num": "",
+ "en": "Particle Detector Tracks",
+ "cn": "粒子探测轨迹",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Collision event displays with tracks spiralling from a centre in a detector.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Big science",
+  "Discovery"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

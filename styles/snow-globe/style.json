@@ -1,0 +1,20 @@
+{
+ "slug": "snow-globe",
+ "num": "",
+ "en": "Snow Globe",
+ "cn": "水晶雪球",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A tiny scene inside a glass dome with swirling snow.",
+ "line_cn": "",
+ "uses": [
+  "Holidays",
+  "Memories",
+  "Calm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

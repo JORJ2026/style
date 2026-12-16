@@ -1,0 +1,20 @@
+{
+ "slug": "microfilm-reader",
+ "num": "",
+ "en": "Microfilm Reader",
+ "cn": "缩微胶片阅读器",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Negative film frames of newspapers scrolling on a reader screen.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Research",
+  "Genealogy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

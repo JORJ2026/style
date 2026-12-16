@@ -1,0 +1,20 @@
+{
+ "slug": "model-railway-layout",
+ "num": "",
+ "en": "Model Railway Layout",
+ "cn": "铁路模型",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A model train circling a detailed layout with tunnels, tiny trees and figures.",
+ "line_cn": "",
+ "uses": [
+  "Hobbies",
+  "Journeys",
+  "Logistics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

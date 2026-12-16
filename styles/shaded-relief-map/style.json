@@ -1,0 +1,20 @@
+{
+ "slug": "shaded-relief-map",
+ "num": "",
+ "en": "Shaded Relief Map",
+ "cn": "晕渲地形图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Hillshaded terrain with soft shadows and hypsometric tints.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Travel",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "theodolite-survey",
+ "num": "",
+ "en": "Theodolite Survey",
+ "cn": "经纬仪测量",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Surveyors' instruments with crosshairs, angles and triangulation.",
+ "line_cn": "",
+ "uses": [
+  "Mapping",
+  "Land",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

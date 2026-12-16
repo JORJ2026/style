@@ -1,0 +1,20 @@
+{
+ "slug": "iron-filings-field",
+ "num": "",
+ "en": "Iron Filings Field",
+ "cn": "铁屑磁力线",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Iron filings aligning along magnetic field lines around magnets.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Forces",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

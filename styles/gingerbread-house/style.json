@@ -1,0 +1,20 @@
+{
+ "slug": "gingerbread-house",
+ "num": "",
+ "en": "Gingerbread House",
+ "cn": "姜饼屋",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A house of gingerbread with icing, candy windows and snow.",
+ "line_cn": "",
+ "uses": [
+  "Holidays",
+  "Baking",
+  "Families"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "orrery",
+ "num": "",
+ "en": "Orrery",
+ "cn": "太阳系仪",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A brass clockwork model of planets orbiting the sun.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "History of science",
+  "Time"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

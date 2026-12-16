@@ -1,0 +1,20 @@
+{
+ "slug": "bioluminescent-glow",
+ "num": "",
+ "en": "Bioluminescent Glow",
+ "cn": "生物荧光",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Deep dark water or forest with creatures and plankton glowing blue-green.",
+ "line_cn": "",
+ "uses": [
+  "Ocean",
+  "Nature",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

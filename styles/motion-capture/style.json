@@ -1,0 +1,20 @@
+{
+ "slug": "motion-capture",
+ "num": "",
+ "en": "Motion Capture",
+ "cn": "动作捕捉",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Performers in suits with markers driving skeletons and points in 3D.",
+ "line_cn": "",
+ "uses": [
+  "Animation",
+  "Sport",
+  "Dance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

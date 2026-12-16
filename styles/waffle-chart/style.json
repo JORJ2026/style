@@ -1,0 +1,20 @@
+{
+ "slug": "waffle-chart",
+ "num": "",
+ "en": "Waffle Chart",
+ "cn": "华夫图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A 10×10 grid of squares showing percentages.",
+ "line_cn": "",
+ "uses": [
+  "Proportions",
+  "Surveys",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

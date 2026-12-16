@@ -1,0 +1,20 @@
+{
+ "slug": "photo-finish",
+ "num": "",
+ "en": "Photo Finish",
+ "cn": "终点摄影",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Slit-scan finish-line images with stretched runners and time stamps.",
+ "line_cn": "",
+ "uses": [
+  "Sport",
+  "Competition",
+  "Measurement"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

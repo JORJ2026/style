@@ -1,0 +1,20 @@
+{
+ "slug": "jigsaw-puzzle",
+ "num": "",
+ "en": "Jigsaw Puzzle",
+ "cn": "拼图",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Puzzle pieces assembling into a picture on a table.",
+ "line_cn": "",
+ "uses": [
+  "Collaboration",
+  "Problem solving",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

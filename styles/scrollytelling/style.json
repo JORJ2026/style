@@ -1,0 +1,20 @@
+{
+ "slug": "scrollytelling",
+ "num": "",
+ "en": "Scrollytelling",
+ "cn": "滚动叙事",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A story where scrolling changes a sticky graphic step by step.",
+ "line_cn": "",
+ "uses": [
+  "Journalism",
+  "Reports",
+  "Explainers"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "ice-core-record",
+ "num": "",
+ "en": "Ice Core Record",
+ "cn": "冰芯记录",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Cylinders of ancient ice with bubbles and layers, data plotted beside.",
+ "line_cn": "",
+ "uses": [
+  "Climate",
+  "Science",
+  "Time"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

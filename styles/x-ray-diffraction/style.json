@@ -1,0 +1,20 @@
+{
+ "slug": "x-ray-diffraction",
+ "num": "",
+ "en": "X-ray Diffraction Pattern",
+ "cn": "X 射线衍射图",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Spots and rings of diffraction revealing hidden crystal structure.",
+ "line_cn": "",
+ "uses": [
+  "Science history",
+  "Materials",
+  "Biology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

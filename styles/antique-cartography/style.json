@@ -1,0 +1,20 @@
+{
+ "slug": "antique-cartography",
+ "num": "",
+ "en": "Antique Cartography",
+ "cn": "古地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Old maps with sea monsters, compass roses, cartouches and hand-coloured borders.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Exploration",
+  "Places"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

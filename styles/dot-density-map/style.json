@@ -1,0 +1,20 @@
+{
+ "slug": "dot-density-map",
+ "num": "",
+ "en": "Dot Density Map",
+ "cn": "点密度地图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Each dot one unit of population or event, clustering in cities.",
+ "line_cn": "",
+ "uses": [
+  "Population",
+  "Diversity",
+  "Geography"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "bump-chart",
+ "num": "",
+ "en": "Bump Chart",
+ "cn": "排名变化图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Rankings over time with lines crossing as positions change.",
+ "line_cn": "",
+ "uses": [
+  "Rankings",
+  "Sport",
+  "Trends"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

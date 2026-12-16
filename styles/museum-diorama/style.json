@@ -1,0 +1,20 @@
+{
+ "slug": "museum-diorama",
+ "num": "",
+ "en": "Museum Diorama",
+ "cn": "博物馆实景模型",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Natural history scenes behind glass with painted backdrops blending into 3D foreground.",
+ "line_cn": "",
+ "uses": [
+  "Museums",
+  "Nature",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

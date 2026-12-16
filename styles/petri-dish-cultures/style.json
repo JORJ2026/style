@@ -1,0 +1,20 @@
+{
+ "slug": "petri-dish-cultures",
+ "num": "",
+ "en": "Petri Dish Cultures",
+ "cn": "培养皿菌落",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Bacteria and mould colonies growing in time-lapse on agar.",
+ "line_cn": "",
+ "uses": [
+  "Microbiology",
+  "Hygiene",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

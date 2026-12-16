@@ -1,0 +1,20 @@
+{
+ "slug": "fibre-optic-strands",
+ "num": "",
+ "en": "Fibre Optic Strands",
+ "cn": "光纤丝",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Bundles of thin fibres glowing at their tips, colours travelling through them.",
+ "line_cn": "",
+ "uses": [
+  "Internet",
+  "Telecoms",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

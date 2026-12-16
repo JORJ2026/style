@@ -1,0 +1,20 @@
+{
+ "slug": "pin-art-toy",
+ "num": "",
+ "en": "Pin Art Toy",
+ "cn": "针雕玩具",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Metal pins pushed up to form a relief of a hand or face.",
+ "line_cn": "",
+ "uses": [
+  "Data",
+  "Touch",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

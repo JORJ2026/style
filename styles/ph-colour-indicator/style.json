@@ -1,0 +1,20 @@
+{
+ "slug": "ph-colour-indicator",
+ "num": "",
+ "en": "pH Colour Indicator",
+ "cn": "酸碱指示剂",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Test tubes and strips changing colour along a pH scale.",
+ "line_cn": "",
+ "uses": [
+  "Chemistry",
+  "Cooking",
+  "Gardening"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

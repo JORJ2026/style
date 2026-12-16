@@ -1,0 +1,20 @@
+{
+ "slug": "infinity-mirror",
+ "num": "",
+ "en": "Infinity Mirror",
+ "cn": "无限镜",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Lights repeating endlessly into a tunnel between two mirrors.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Art",
+  "Reflection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "globe-arcs",
+ "num": "",
+ "en": "Globe Arcs",
+ "cn": "地球弧线",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A rotating globe with arcs between cities.",
+ "line_cn": "",
+ "uses": [
+  "Global",
+  "Logistics",
+  "Connections"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

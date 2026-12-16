@@ -1,0 +1,20 @@
+{
+ "slug": "chain-reaction-machine",
+ "num": "",
+ "en": "Chain-reaction Machine",
+ "cn": "连锁反应装置",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Everyday objects triggering one another in a long chain to do a simple task.",
+ "line_cn": "",
+ "uses": [
+  "Cause and effect",
+  "Engineering",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

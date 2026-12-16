@@ -1,0 +1,20 @@
+{
+ "slug": "small-multiples",
+ "num": "",
+ "en": "Small Multiples",
+ "cn": "小倍数图",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of identical small charts, one per place or category.",
+ "line_cn": "",
+ "uses": [
+  "Comparisons",
+  "Regions",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "vegetation-index-map",
+ "num": "",
+ "en": "Vegetation Index Map",
+ "cn": "植被指数",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Near-infrared satellite data turned into green-to-brown vegetation health maps.",
+ "line_cn": "",
+ "uses": [
+  "Agriculture",
+  "Climate",
+  "Ecology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

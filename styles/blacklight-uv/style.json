@@ -1,0 +1,20 @@
+{
+ "slug": "blacklight-uv",
+ "num": "",
+ "en": "Blacklight UV",
+ "cn": "紫外荧光",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Fluorescent paint glowing under ultraviolet light in a dark room.",
+ "line_cn": "",
+ "uses": [
+  "Reveals",
+  "Parties",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

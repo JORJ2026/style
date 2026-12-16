@@ -1,0 +1,20 @@
+{
+ "slug": "sand-castle",
+ "num": "",
+ "en": "Sand Castle",
+ "cn": "沙堡",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "Towers and walls of wet sand with bucket shapes and moats.",
+ "line_cn": "",
+ "uses": [
+  "Beaches",
+  "Building",
+  "Impermanence"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "ship-in-a-bottle",
+ "num": "",
+ "en": "Ship in a Bottle",
+ "cn": "瓶中船",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "",
+ "film_cn": "",
+ "line": "A model ship inside a glass bottle with masts raised by thread.",
+ "line_cn": "",
+ "uses": [
+  "Craft",
+  "Voyages",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

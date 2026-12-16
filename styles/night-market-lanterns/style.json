@@ -1,0 +1,20 @@
+{
+ "slug": "night-market-lanterns",
+ "num": "",
+ "en": "Lantern-lit Night Market",
+ "cn": "夜市灯火",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Strings of bulbs and lanterns over stalls, steam glowing in the light.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Cities",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

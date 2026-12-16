@@ -1,0 +1,20 @@
+{
+ "slug": "elevation-profile",
+ "num": "",
+ "en": "Elevation Profile",
+ "cn": "海拔剖面",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "A side view of a route's elevation with distance markers.",
+ "line_cn": "",
+ "uses": [
+  "Hiking",
+  "Racing",
+  "Journeys"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

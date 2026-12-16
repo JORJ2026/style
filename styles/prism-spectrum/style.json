@@ -1,0 +1,20 @@
+{
+ "slug": "prism-spectrum",
+ "num": "",
+ "en": "Prism Spectrum",
+ "cn": "棱镜光谱",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "White light splitting into a rainbow through a glass prism.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Diversity",
+  "Creativity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

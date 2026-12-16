@@ -1,0 +1,20 @@
+{
+ "slug": "voronoi-territories",
+ "num": "",
+ "en": "Voronoi Territories",
+ "cn": "泰森多边形",
+ "category_en": "Data & Maps",
+ "category_cn": "数据地图",
+ "film": "",
+ "film_cn": "",
+ "line": "Cells around points showing nearest areas.",
+ "line_cn": "",
+ "uses": [
+  "Geography",
+  "Business",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

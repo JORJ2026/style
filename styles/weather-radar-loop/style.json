@@ -1,0 +1,20 @@
+{
+ "slug": "weather-radar-loop",
+ "num": "",
+ "en": "Weather Radar Loop",
+ "cn": "气象雷达回波",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Precipitation echoes moving across a map in green, yellow and red.",
+ "line_cn": "",
+ "uses": [
+  "Weather",
+  "Safety",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

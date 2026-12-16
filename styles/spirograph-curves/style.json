@@ -1,0 +1,20 @@
+{
+ "slug": "spirograph-curves",
+ "num": "",
+ "en": "Spirograph Curves",
+ "cn": "繁花曲线",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Looping roulette curves drawn by gears in pen colours.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Play",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

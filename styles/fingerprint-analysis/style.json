@@ -1,0 +1,20 @@
+{
+ "slug": "fingerprint-analysis",
+ "num": "",
+ "en": "Fingerprint Analysis",
+ "cn": "指纹比对",
+ "category_en": "Instruments & Evidence",
+ "category_cn": "仪器实证",
+ "film": "",
+ "film_cn": "",
+ "line": "Ridge patterns with marked minutiae compared side by side.",
+ "line_cn": "",
+ "uses": [
+  "Forensics",
+  "Identity",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
