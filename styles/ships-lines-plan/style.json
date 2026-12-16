@@ -1,0 +1,20 @@
+{
+ "slug": "ships-lines-plan",
+ "num": "",
+ "en": "Ship's Lines Plan",
+ "cn": "船体型线图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Hull shape drawn as body plan, sheer plan and half-breadth curves.",
+ "line_cn": "",
+ "uses": [
+  "Boats",
+  "Design",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "patent-drawing",
+ "num": "",
+ "en": "Patent Drawing",
+ "cn": "专利图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Black ink line drawings with numbered leader lines, FIG. labels and careful hatching on white.",
+ "line_cn": "",
+ "uses": [
+  "Inventions",
+  "History of tech",
+  "Products"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

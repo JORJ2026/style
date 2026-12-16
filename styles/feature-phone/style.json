@@ -1,0 +1,20 @@
+{
+ "slug": "feature-phone",
+ "num": "",
+ "en": "Feature Phone",
+ "cn": "功能手机",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Small colour screen, keypad typing, menus and a snake-like game.",
+ "line_cn": "",
+ "uses": [
+  "Mobile history",
+  "Nostalgia",
+  "Communication"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

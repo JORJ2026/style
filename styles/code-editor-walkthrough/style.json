@@ -1,0 +1,20 @@
+{
+ "slug": "code-editor-walkthrough",
+ "num": "",
+ "en": "Code Editor Walkthrough",
+ "cn": "代码编辑器讲解",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Syntax-highlighted code with a cursor, line numbers, diffs and inline comments.",
+ "line_cn": "",
+ "uses": [
+  "Programming",
+  "Teaching",
+  "Code review"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

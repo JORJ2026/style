@@ -1,0 +1,20 @@
+{
+ "slug": "typographic-portrait",
+ "num": "",
+ "en": "Typographic Portrait",
+ "cn": "文字肖像",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "A face built entirely from words related to the person.",
+ "line_cn": "",
+ "uses": [
+  "Biography",
+  "Tributes",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "three-d-software-viewport",
+ "num": "",
+ "en": "3D Software Viewport",
+ "cn": "三维软件视口",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Wireframe and shaded viewports with gizmos, outliner and timeline.",
+ "line_cn": "",
+ "uses": [
+  "3D",
+  "Design",
+  "Animation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

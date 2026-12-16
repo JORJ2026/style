@@ -1,0 +1,20 @@
+{
+ "slug": "gamebook",
+ "num": "",
+ "en": "Gamebook",
+ "cn": "游戏书",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Printed paragraphs with turn to section numbers and choices.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Choices",
+  "Training"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

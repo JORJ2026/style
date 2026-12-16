@@ -1,0 +1,20 @@
+{
+ "slug": "origami-crease-pattern",
+ "num": "",
+ "en": "Origami Crease Pattern",
+ "cn": "折纸折痕图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "A square with mountain and valley lines that fold into a form.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Engineering",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

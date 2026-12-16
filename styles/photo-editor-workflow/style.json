@@ -1,0 +1,20 @@
+{
+ "slug": "photo-editor-workflow",
+ "num": "",
+ "en": "Photo Editor Workflow",
+ "cn": "修图软件",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Layers panel, curves, masks and brushes editing an image.",
+ "line_cn": "",
+ "uses": [
+  "Photography",
+  "Media literacy",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "two-strip-colour",
+ "num": "",
+ "en": "Two-strip Colour",
+ "cn": "双色印片",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Early colour with only red-orange and blue-green, no true blues or yellows.",
+ "line_cn": "",
+ "uses": [
+  "Film history",
+  "Vintage",
+  "Glamour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

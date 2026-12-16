@@ -1,0 +1,20 @@
+{
+ "slug": "visual-novel",
+ "num": "",
+ "en": "Visual Novel",
+ "cn": "视觉小说",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Character portraits over backgrounds with a text box and choices.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Choices",
+  "Training"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

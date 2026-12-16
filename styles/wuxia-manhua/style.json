@@ -1,0 +1,20 @@
+{
+ "slug": "wuxia-manhua",
+ "num": "",
+ "en": "Wuxia Manhua",
+ "cn": "武侠漫画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Martial heroes leaping across rooftops with ink effects and flowing robes.",
+ "line_cn": "",
+ "uses": [
+  "Legends",
+  "Action",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

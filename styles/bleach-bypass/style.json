@@ -1,0 +1,20 @@
+{
+ "slug": "bleach-bypass",
+ "num": "",
+ "en": "Bleach Bypass",
+ "cn": "漂白旁路",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Desaturated, high-contrast images with silvery highlights and gritty texture.",
+ "line_cn": "",
+ "uses": [
+  "Industry",
+  "Drama",
+  "Sport"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

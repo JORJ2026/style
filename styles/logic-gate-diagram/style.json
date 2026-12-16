@@ -1,0 +1,20 @@
+{
+ "slug": "logic-gate-diagram",
+ "num": "",
+ "en": "Logic Gate Diagram",
+ "cn": "逻辑门电路图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "AND, OR, NOT gates wired into circuits with truth values on wires.",
+ "line_cn": "",
+ "uses": [
+  "Computing",
+  "Logic",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

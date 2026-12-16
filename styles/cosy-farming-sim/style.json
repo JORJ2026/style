@@ -1,0 +1,20 @@
+{
+ "slug": "cosy-farming-sim",
+ "num": "",
+ "en": "Cosy Farming Sim",
+ "cn": "种田模拟",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Pixel farm with crops growing by day, seasons and a calm daily loop.",
+ "line_cn": "",
+ "uses": [
+  "Farming",
+  "Routines",
+  "Relaxing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

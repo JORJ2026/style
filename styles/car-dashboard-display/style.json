@@ -1,0 +1,20 @@
+{
+ "slug": "car-dashboard-display",
+ "num": "",
+ "en": "Car Dashboard Display",
+ "cn": "车载中控",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Digital instrument cluster and centre screen: speed, maps, media, alerts.",
+ "line_cn": "",
+ "uses": [
+  "Automotive",
+  "Driving",
+  "EVs"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

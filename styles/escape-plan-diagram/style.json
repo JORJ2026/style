@@ -1,0 +1,20 @@
+{
+ "slug": "escape-plan-diagram",
+ "num": "",
+ "en": "Escape Plan Diagram",
+ "cn": "疏散示意图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Floor plans with green arrows to exits, You are here marker and extinguisher icons.",
+ "line_cn": "",
+ "uses": [
+  "Safety",
+  "Events",
+  "Offices"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "kiosk-touchscreen",
+ "num": "",
+ "en": "Kiosk Touchscreen",
+ "cn": "自助终端",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Big buttons on a public touchscreen with fingers tapping.",
+ "line_cn": "",
+ "uses": [
+  "Public services",
+  "Ticketing",
+  "Accessibility"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

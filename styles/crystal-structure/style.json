@@ -1,0 +1,20 @@
+{
+ "slug": "crystal-structure",
+ "num": "",
+ "en": "Crystal Structure Diagram",
+ "cn": "晶体结构图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Unit cells with atoms at lattice points and bonds, repeating in 3D.",
+ "line_cn": "",
+ "uses": [
+  "Materials",
+  "Geology",
+  "Physics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

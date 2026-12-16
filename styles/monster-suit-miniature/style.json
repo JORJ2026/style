@@ -1,0 +1,20 @@
+{
+ "slug": "monster-suit-miniature",
+ "num": "",
+ "en": "Monster Suit Miniature",
+ "cn": "怪兽特摄",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "A giant creature stomping through a miniature city with smoke and sparks.",
+ "line_cn": "",
+ "uses": [
+  "Scale",
+  "Fun",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

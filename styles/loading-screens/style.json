@@ -1,0 +1,20 @@
+{
+ "slug": "loading-screens",
+ "num": "",
+ "en": "Loading Screens",
+ "cn": "加载界面",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Spinners, progress bars and tips while waiting.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Processes",
+  "Patience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

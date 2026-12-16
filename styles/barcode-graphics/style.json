@@ -1,0 +1,20 @@
+{
+ "slug": "barcode-graphics",
+ "num": "",
+ "en": "Barcode Graphics",
+ "cn": "条形码图形",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Bars of different widths forming images, scanners and numbers.",
+ "line_cn": "",
+ "uses": [
+  "Logistics",
+  "Retail",
+  "Data"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

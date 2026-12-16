@@ -1,0 +1,20 @@
+{
+ "slug": "educational-filmstrip",
+ "num": "",
+ "en": "Educational Filmstrip",
+ "cn": "教学幻灯片带",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Still frames advancing with a beep, captions at the bottom and a narrator.",
+ "line_cn": "",
+ "uses": [
+  "Education",
+  "Nostalgia",
+  "Procedures"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

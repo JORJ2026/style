@@ -1,0 +1,20 @@
+{
+ "slug": "level-editor",
+ "num": "",
+ "en": "Level Editor",
+ "cn": "关卡编辑器",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid editor with a tile palette, placing pieces and then playtesting.",
+ "line_cn": "",
+ "uses": [
+  "Design",
+  "Iteration",
+  "Prototyping"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "navigation-app",
+ "num": "",
+ "en": "Navigation App",
+ "cn": "导航应用",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A map with a blue dot, route line, turn arrows and ETA.",
+ "line_cn": "",
+ "uses": [
+  "Journeys",
+  "Logistics",
+  "Planning"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

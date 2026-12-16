@@ -1,0 +1,20 @@
+{
+ "slug": "broadcast-videotape",
+ "num": "",
+ "en": "Broadcast Videotape",
+ "cn": "广播录像带",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "70s–80s news video: soft video colour, burned-in lower thirds and studio lighting.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Retro news",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

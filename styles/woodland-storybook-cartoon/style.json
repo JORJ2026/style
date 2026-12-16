@@ -1,0 +1,20 @@
+{
+ "slug": "woodland-storybook-cartoon",
+ "num": "",
+ "en": "Woodland Storybook Cartoon",
+ "cn": "森林绘本卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Cosy animals in clothes living in tree houses and burrows.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Seasons",
+  "Community"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

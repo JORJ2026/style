@@ -1,0 +1,20 @@
+{
+ "slug": "vertical-webtoon",
+ "num": "",
+ "en": "Vertical Webtoon",
+ "cn": "竖屏条漫",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Long vertical scrolling panels with gutters as pacing.",
+ "line_cn": "",
+ "uses": [
+  "Mobile",
+  "Stories",
+  "Drama"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

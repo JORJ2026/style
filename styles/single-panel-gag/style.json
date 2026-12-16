@@ -1,0 +1,20 @@
+{
+ "slug": "single-panel-gag",
+ "num": "",
+ "en": "Single-panel Gag Cartoon",
+ "cn": "单幅幽默漫画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "A single drawing with a caption underneath, dry wit.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Magazines",
+  "Social"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "journey-map",
+ "num": "",
+ "en": "Journey Map",
+ "cn": "用户旅程图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Stages across the top, actions, emotions curve and touchpoints below.",
+ "line_cn": "",
+ "uses": [
+  "UX",
+  "Services",
+  "Strategy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

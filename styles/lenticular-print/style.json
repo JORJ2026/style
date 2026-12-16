@@ -1,0 +1,20 @@
+{
+ "slug": "lenticular-print",
+ "num": "",
+ "en": "Lenticular Print",
+ "cn": "光栅立体卡",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Ridged plastic cards that flip between images or show depth as the viewing angle changes.",
+ "line_cn": "",
+ "uses": [
+  "Fun",
+  "Before/after",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

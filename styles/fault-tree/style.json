@@ -1,0 +1,20 @@
+{
+ "slug": "fault-tree",
+ "num": "",
+ "en": "Fault Tree",
+ "cn": "故障树",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Top event broken into causes with AND/OR gates.",
+ "line_cn": "",
+ "uses": [
+  "Safety",
+  "Engineering",
+  "Reliability"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

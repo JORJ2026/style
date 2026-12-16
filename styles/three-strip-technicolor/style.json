@@ -1,0 +1,20 @@
+{
+ "slug": "three-strip-technicolor",
+ "num": "",
+ "en": "Three-strip Technicolor",
+ "cn": "三色印片法",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Lush saturated reds, deep blues and glowing skin in classic studio films.",
+ "line_cn": "",
+ "uses": [
+  "Spectacle",
+  "Musicals",
+  "Fantasy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

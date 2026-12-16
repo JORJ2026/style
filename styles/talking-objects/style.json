@@ -1,0 +1,20 @@
+{
+ "slug": "talking-objects",
+ "num": "",
+ "en": "Talking Objects",
+ "cn": "会说话的物件",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Everyday objects with faces and personalities talking about themselves.",
+ "line_cn": "",
+ "uses": [
+  "Explainers",
+  "Kids",
+  "Recycling"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

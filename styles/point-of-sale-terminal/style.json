@@ -1,0 +1,20 @@
+{
+ "slug": "point-of-sale-terminal",
+ "num": "",
+ "en": "Point-of-sale Terminal",
+ "cn": "收银终端",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A shop terminal with item list, totals, card prompts and receipt print.",
+ "line_cn": "",
+ "uses": [
+  "Retail",
+  "Economics",
+  "Costs"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

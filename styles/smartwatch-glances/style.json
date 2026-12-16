@@ -1,0 +1,20 @@
+{
+ "slug": "smartwatch-glances",
+ "num": "",
+ "en": "Smartwatch Glances",
+ "cn": "智能手表",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiny round or square screens with complications, rings and notifications on a wrist.",
+ "line_cn": "",
+ "uses": [
+  "Health habits",
+  "Time",
+  "Wearables"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

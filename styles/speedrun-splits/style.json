@@ -1,0 +1,20 @@
+{
+ "slug": "speedrun-splits",
+ "num": "",
+ "en": "Speedrun Splits",
+ "cn": "速通计时",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A timer with split segments, gold and red deltas against personal best.",
+ "line_cn": "",
+ "uses": [
+  "Efficiency",
+  "Records",
+  "Gaming"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

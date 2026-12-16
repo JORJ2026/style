@@ -1,0 +1,20 @@
+{
+ "slug": "gross-out-cartoon",
+ "num": "",
+ "en": "Gross-out Cartoon",
+ "cn": "恶搞粗俗卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Detailed disgusting close-ups, veiny eyes and absurd grossness for comedy.",
+ "line_cn": "",
+ "uses": [
+  "Hygiene",
+  "Biology",
+  "Comedy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "monotype-print",
+ "num": "",
+ "en": "Monotype Print",
+ "cn": "独幅版画",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "A single painterly print pulled from an inked plate, soft ghostly marks and wiped lights.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Memory",
+  "Poetry"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "voice-assistant-orb",
+ "num": "",
+ "en": "Voice Assistant Orb",
+ "cn": "语音助手光球",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A pulsing light orb reacting to voice with transcribed text.",
+ "line_cn": "",
+ "uses": [
+  "AI",
+  "Accessibility",
+  "Product"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

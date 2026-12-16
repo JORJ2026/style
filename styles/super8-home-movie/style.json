@@ -1,0 +1,20 @@
+{
+ "slug": "super8-home-movie",
+ "num": "",
+ "en": "Super 8 Home Movie",
+ "cn": "超 8 家庭电影",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Warm grainy family footage with light leaks, soft focus, sprocket flicker and short shots.",
+ "line_cn": "",
+ "uses": [
+  "Memories",
+  "Family",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

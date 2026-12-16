@@ -1,0 +1,20 @@
+{
+ "slug": "ray-diagram",
+ "num": "",
+ "en": "Ray Diagram",
+ "cn": "光路图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Lenses and mirrors with straight light rays bending and reflecting.",
+ "line_cn": "",
+ "uses": [
+  "Optics",
+  "Physics",
+  "Photography"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

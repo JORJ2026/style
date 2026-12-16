@@ -1,0 +1,20 @@
+{
+ "slug": "voxel-sandbox",
+ "num": "",
+ "en": "Voxel Sandbox",
+ "cn": "体素沙盒",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Blocky voxel worlds where blocks are placed and mined.",
+ "line_cn": "",
+ "uses": [
+  "Building",
+  "Creativity",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

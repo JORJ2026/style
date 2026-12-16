@@ -1,0 +1,20 @@
+{
+ "slug": "line-boil-indie-cartoon",
+ "num": "",
+ "en": "Line-boil Indie Cartoon",
+ "cn": "抖线独立动画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Wobbly hand-drawn lines that boil constantly, minimal colour, deadpan humour.",
+ "line_cn": "",
+ "uses": [
+  "Indie",
+  "Humour",
+  "Reflection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

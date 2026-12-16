@@ -1,0 +1,20 @@
+{
+ "slug": "sequence-diagram",
+ "num": "",
+ "en": "Sequence Diagram",
+ "cn": "时序图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Vertical lifelines with horizontal messages passing between participants over time.",
+ "line_cn": "",
+ "uses": [
+  "Software",
+  "Protocols",
+  "Business processes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "crossword-grid",
+ "num": "",
+ "en": "Crossword Grid",
+ "cn": "填字格",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "A black-and-white crossword grid with clues being solved letter by letter.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Vocabulary",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

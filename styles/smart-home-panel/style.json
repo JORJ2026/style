@@ -1,0 +1,20 @@
+{
+ "slug": "smart-home-panel",
+ "num": "",
+ "en": "Smart Home Panel",
+ "cn": "智能家居面板",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Room tiles with lights, temperature and scenes toggled.",
+ "line_cn": "",
+ "uses": [
+  "Home",
+  "Energy",
+  "Automation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

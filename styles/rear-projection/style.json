@@ -1,0 +1,20 @@
+{
+ "slug": "rear-projection",
+ "num": "",
+ "en": "Rear Projection",
+ "cn": "背投合成",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Actors in front of a projected moving background that doesn't quite match.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "Nostalgia",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

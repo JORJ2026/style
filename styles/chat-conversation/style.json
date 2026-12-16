@@ -1,0 +1,20 @@
+{
+ "slug": "chat-conversation",
+ "num": "",
+ "en": "Chat Conversation",
+ "cn": "聊天对话",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Message bubbles appearing in a phone chat with typing indicators and reactions.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Customer service",
+  "Dialogues"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

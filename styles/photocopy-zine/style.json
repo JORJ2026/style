@@ -1,0 +1,20 @@
+{
+ "slug": "photocopy-zine",
+ "num": "",
+ "en": "Photocopy Zine",
+ "cn": "复印小志",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Cut-and-paste pages photocopied into high-contrast black and white, toner specks and folded edges.",
+ "line_cn": "",
+ "uses": [
+  "Music scenes",
+  "DIY",
+  "Activism history"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

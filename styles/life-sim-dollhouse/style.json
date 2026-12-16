@@ -1,0 +1,20 @@
+{
+ "slug": "life-sim-dollhouse",
+ "num": "",
+ "en": "Life Sim Dollhouse",
+ "cn": "生活模拟",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A cutaway house with tiny people, needs meters and plumbob-like markers (original).",
+ "line_cn": "",
+ "uses": [
+  "Routines",
+  "Wellbeing",
+  "Family"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

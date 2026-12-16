@@ -1,0 +1,20 @@
+{
+ "slug": "box-pushing-puzzle",
+ "num": "",
+ "en": "Box-pushing Puzzle",
+ "cn": "推箱子",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A warehouse grid where boxes are pushed onto targets.",
+ "line_cn": "",
+ "uses": [
+  "Logistics",
+  "Planning",
+  "Puzzles"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

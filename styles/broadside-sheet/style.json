@@ -1,0 +1,20 @@
+{
+ "slug": "broadside-sheet",
+ "num": "",
+ "en": "Broadside Sheet",
+ "cn": "街头单页",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "A single printed sheet with many typefaces, woodcut illustration and bold announcements.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Announcements",
+  "Storytelling"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

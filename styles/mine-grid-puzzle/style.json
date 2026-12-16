@@ -1,0 +1,20 @@
+{
+ "slug": "mine-grid-puzzle",
+ "num": "",
+ "en": "Mine Grid Puzzle",
+ "cn": "扫雷",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of hidden cells with number clues revealing safe areas.",
+ "line_cn": "",
+ "uses": [
+  "Logic",
+  "Risk",
+  "Puzzles"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

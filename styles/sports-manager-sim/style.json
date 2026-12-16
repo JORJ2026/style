@@ -1,0 +1,20 @@
+{
+ "slug": "sports-manager-sim",
+ "num": "",
+ "en": "Sports Manager Sim",
+ "cn": "体育经理",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Tables of player stats, tactics boards and match highlights in dots.",
+ "line_cn": "",
+ "uses": [
+  "Management",
+  "Data",
+  "Sport"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "design-tool-canvas",
+ "num": "",
+ "en": "Design Tool Canvas",
+ "cn": "设计工具画布",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Frames, layers and cursors of collaborators on an infinite canvas.",
+ "line_cn": "",
+ "uses": [
+  "Design",
+  "Collaboration",
+  "Teams"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "hand-tinted-film",
+ "num": "",
+ "en": "Hand-tinted Film",
+ "cn": "手工上色胶片",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Black and white film with colours brushed or stencilled onto parts of each frame, wobbling at edges.",
+ "line_cn": "",
+ "uses": [
+  "Film history",
+  "Fairy tales",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

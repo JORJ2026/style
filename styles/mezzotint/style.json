@@ -1,0 +1,20 @@
+{
+ "slug": "mezzotint",
+ "num": "",
+ "en": "Mezzotint",
+ "cn": "美柔汀",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Rich velvety blacks with highlights scraped out of a roughened plate, images emerging from darkness.",
+ "line_cn": "",
+ "uses": [
+  "Portraits",
+  "Night scenes",
+  "Discovery"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

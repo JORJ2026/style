@@ -1,0 +1,20 @@
+{
+ "slug": "node-graph-editor",
+ "num": "",
+ "en": "Node Graph Editor",
+ "cn": "节点编辑器",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Boxes with inputs and outputs connected by wires in a visual programming graph.",
+ "line_cn": "",
+ "uses": [
+  "Programming",
+  "Pipelines",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

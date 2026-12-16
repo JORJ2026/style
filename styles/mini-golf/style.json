@@ -1,0 +1,20 @@
+{
+ "slug": "mini-golf",
+ "num": "",
+ "en": "Mini Golf",
+ "cn": "迷你高尔夫",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Miniature courses with windmills, ramps and a power meter.",
+ "line_cn": "",
+ "uses": [
+  "Precision",
+  "Fun",
+  "Families"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

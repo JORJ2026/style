@@ -1,0 +1,20 @@
+{
+ "slug": "email-inbox",
+ "num": "",
+ "en": "Email Inbox",
+ "cn": "邮箱收件箱",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "An inbox list filling with subject lines, threads opening and replies drafted.",
+ "line_cn": "",
+ "uses": [
+  "Productivity",
+  "Office",
+  "Communication"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

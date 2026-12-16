@@ -1,0 +1,20 @@
+{
+ "slug": "dark-fairytale-cartoon",
+ "num": "",
+ "en": "Dark Fairytale Cartoon",
+ "cn": "暗黑童话卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Spindly characters, twisted forests and gothic houses with storybook narration.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Folk tales",
+  "Seasonal"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

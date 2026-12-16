@@ -1,0 +1,20 @@
+{
+ "slug": "escape-room-puzzle",
+ "num": "",
+ "en": "Escape Room Puzzle",
+ "cn": "密室逃脱",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A locked room with clues, padlocks and hidden compartments.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Teamwork",
+  "Training"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

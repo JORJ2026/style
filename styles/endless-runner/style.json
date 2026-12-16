@@ -1,0 +1,20 @@
+{
+ "slug": "endless-runner",
+ "num": "",
+ "en": "Endless Runner",
+ "cn": "无尽跑酷",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A character running forward forever, jumping and sliding past obstacles.",
+ "line_cn": "",
+ "uses": [
+  "Momentum",
+  "Fun",
+  "Fitness"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

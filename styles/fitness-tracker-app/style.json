@@ -1,0 +1,20 @@
+{
+ "slug": "fitness-tracker-app",
+ "num": "",
+ "en": "Fitness Tracker App",
+ "cn": "健身追踪",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Charts of steps, heart rate and streaks with rings and badges.",
+ "line_cn": "",
+ "uses": [
+  "Habits",
+  "Fitness",
+  "Goals"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "animal-fable-cartoon",
+ "num": "",
+ "en": "Animal Fable Cartoon",
+ "cn": "动物寓言卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Talking animals in storybook settings teaching a moral.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Values",
+  "Stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

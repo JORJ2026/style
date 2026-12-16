@@ -1,0 +1,20 @@
+{
+ "slug": "typewriter-art",
+ "num": "",
+ "en": "Typewriter Art",
+ "cn": "打字机字符画",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Pictures made of typed characters, overstrikes and spacing.",
+ "line_cn": "",
+ "uses": [
+  "Retro",
+  "Art",
+  "Poetry"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "rts-overhead-map",
+ "num": "",
+ "en": "Real-time Strategy Map",
+ "cn": "即时战略",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Overhead map with fog of war, units, resource nodes and a minimap.",
+ "line_cn": "",
+ "uses": [
+  "Strategy",
+  "Logistics",
+  "Planning"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

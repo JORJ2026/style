@@ -1,0 +1,20 @@
+{
+ "slug": "road-sign-graphics",
+ "num": "",
+ "en": "Road Sign Graphics",
+ "cn": "路标图形",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Warning triangles, circular rules and highway shields with reflective sheeting.",
+ "line_cn": "",
+ "uses": [
+  "Rules",
+  "Safety",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

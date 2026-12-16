@@ -1,0 +1,20 @@
+{
+ "slug": "ar-overlay",
+ "num": "",
+ "en": "AR Overlay",
+ "cn": "增强现实叠加",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Labels, arrows and 3D objects anchored onto real camera footage.",
+ "line_cn": "",
+ "uses": [
+  "Repairs",
+  "Tourism",
+  "Retail"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "point-and-click-adventure",
+ "num": "",
+ "en": "Point-and-click Adventure",
+ "cn": "点击冒险",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Painted pixel scenes, a verb bar, inventory items and a cursor that combines things.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Stories",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

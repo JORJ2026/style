@@ -1,0 +1,20 @@
+{
+ "slug": "console-menu-ui",
+ "num": "",
+ "en": "Console Menu UI",
+ "cn": "主机菜单界面",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Game menus with tabs, sliders and highlight selection.",
+ "line_cn": "",
+ "uses": [
+  "Options",
+  "Settings",
+  "Choosing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

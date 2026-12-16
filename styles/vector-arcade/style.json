@@ -1,0 +1,20 @@
+{
+ "slug": "vector-arcade",
+ "num": "",
+ "en": "Vector Arcade",
+ "cn": "矢量街机",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Glowing white vector lines on black: ships, rocks and score digits from a vector monitor.",
+ "line_cn": "",
+ "uses": [
+  "Retro",
+  "Physics",
+  "Space"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

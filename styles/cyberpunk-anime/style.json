@@ -1,0 +1,20 @@
+{
+ "slug": "cyberpunk-anime",
+ "num": "",
+ "en": "Cyberpunk Anime",
+ "cn": "赛博朋克动画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Neon-lit megacities, rain, holograms and characters with tech implants.",
+ "line_cn": "",
+ "uses": [
+  "Tech",
+  "Futures",
+  "Cities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

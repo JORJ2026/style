@@ -1,0 +1,20 @@
+{
+ "slug": "ps1-low-poly",
+ "num": "",
+ "en": "PS1 Low-poly",
+ "cn": "初代主机低模",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Low-polygon 3D with wobbly textures, vertex jitter and fog.",
+ "line_cn": "",
+ "uses": [
+  "Nostalgia",
+  "Mood pieces",
+  "Horror-lite"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

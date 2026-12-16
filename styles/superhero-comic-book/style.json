@@ -1,0 +1,20 @@
+{
+ "slug": "superhero-comic-book",
+ "num": "",
+ "en": "Superhero Comic Book",
+ "cn": "超级英雄漫画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Dynamic poses, heavy inks, speed lines and dramatic foreshortening.",
+ "line_cn": "",
+ "uses": [
+  "Inspiration",
+  "Teams",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

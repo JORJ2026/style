@@ -1,0 +1,20 @@
+{
+ "slug": "end-credits-roll",
+ "num": "",
+ "en": "End-credits Roll",
+ "cn": "片尾字幕滚动",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "A long roll of names and roles in centred columns on black, with occasional title cards.",
+ "line_cn": "",
+ "uses": [
+  "Thanks",
+  "Teams",
+  "Endings"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

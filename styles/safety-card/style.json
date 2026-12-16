@@ -1,0 +1,20 @@
+{
+ "slug": "safety-card",
+ "num": "",
+ "en": "Aircraft Safety Card",
+ "cn": "安全须知卡",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Calm diagrams of people bracing, putting on masks and exiting, numbered panels.",
+ "line_cn": "",
+ "uses": [
+  "Safety",
+  "Training",
+  "Procedures"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

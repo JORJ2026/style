@@ -1,0 +1,20 @@
+{
+ "slug": "noir-comic",
+ "num": "",
+ "en": "Noir Comic",
+ "cn": "黑色漫画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Heavy black shadows, venetian blind light, rain and silhouettes.",
+ "line_cn": "",
+ "uses": [
+  "Mysteries",
+  "Cities",
+  "Drama"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

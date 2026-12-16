@@ -1,0 +1,20 @@
+{
+ "slug": "pinball-table",
+ "num": "",
+ "en": "Pinball Table",
+ "cn": "弹珠台",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A slanted table with flippers, bumpers, ramps and a dot-matrix display.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Fun",
+  "Multitasking"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

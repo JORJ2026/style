@@ -1,0 +1,20 @@
+{
+ "slug": "paddle-tennis",
+ "num": "",
+ "en": "Paddle Tennis",
+ "cn": "乒乓电子游戏",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Two paddles and a square ball on black with a dashed net.",
+ "line_cn": "",
+ "uses": [
+  "Dialogue",
+  "Retro",
+  "Competition"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

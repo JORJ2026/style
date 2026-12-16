@@ -1,0 +1,20 @@
+{
+ "slug": "eight-bit-platformer",
+ "num": "",
+ "en": "8-bit Platformer",
+ "cn": "8 位平台跳跃",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Side-scrolling pixel world with blocky platforms, coins and a jumping hero at 256×240.",
+ "line_cn": "",
+ "uses": [
+  "Gamified explainers",
+  "Nostalgia",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

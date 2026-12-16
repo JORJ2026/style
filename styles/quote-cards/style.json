@@ -1,0 +1,20 @@
+{
+ "slug": "quote-cards",
+ "num": "",
+ "en": "Quote Cards",
+ "cn": "金句卡片",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "One quote per card with attribution, bold type and simple background.",
+ "line_cn": "",
+ "uses": [
+  "Social",
+  "Highlights",
+  "Inspiration"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

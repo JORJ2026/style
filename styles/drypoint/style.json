@@ -1,0 +1,20 @@
+{
+ "slug": "drypoint",
+ "num": "",
+ "en": "Drypoint",
+ "cn": "干刻",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Scratched lines with soft fuzzy burr edges, tones from wiping, intimate sketchy prints.",
+ "line_cn": "",
+ "uses": [
+  "Portraits",
+  "Art",
+  "Memories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

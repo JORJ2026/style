@@ -1,0 +1,20 @@
+{
+ "slug": "graphic-score",
+ "num": "",
+ "en": "Graphic Score",
+ "cn": "图形乐谱",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Music written as shapes, lines and symbols that a performer interprets.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Sound",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

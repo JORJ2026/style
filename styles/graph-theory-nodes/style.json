@@ -1,0 +1,20 @@
+{
+ "slug": "graph-theory-nodes",
+ "num": "",
+ "en": "Graph Theory Nodes",
+ "cn": "图论节点图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Dots and edges illustrating paths, cycles and colourings.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Algorithms",
+  "Puzzles"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "sunday-comic-strip",
+ "num": "",
+ "en": "Sunday Comic Strip",
+ "cn": "报纸彩色连环画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Wide colour strips with bold inks and newsprint colour dots.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Nostalgia",
+  "Families"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

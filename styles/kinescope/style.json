@@ -1,0 +1,20 @@
+{
+ "slug": "kinescope",
+ "num": "",
+ "en": "Kinescope",
+ "cn": "显像管录片",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Early TV filmed off a monitor: soft, rounded edges, scan lines and ghosting.",
+ "line_cn": "",
+ "uses": [
+  "TV history",
+  "Nostalgia",
+  "Archives"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

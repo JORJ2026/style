@@ -1,0 +1,20 @@
+{
+ "slug": "minidv-digital-tape",
+ "num": "",
+ "en": "MiniDV Digital Tape",
+ "cn": "MiniDV 数码带",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Early-2000s digital video: sharp but noisy, blown highlights, wide-angle adapter vignette.",
+ "line_cn": "",
+ "uses": [
+  "Youth",
+  "Sports",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

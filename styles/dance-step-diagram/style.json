@@ -1,0 +1,20 @@
+{
+ "slug": "dance-step-diagram",
+ "num": "",
+ "en": "Dance Step Diagram",
+ "cn": "舞步图解",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Footprints and arrows on the floor showing a dance pattern with counts.",
+ "line_cn": "",
+ "uses": [
+  "Dance",
+  "Fitness",
+  "Teaching"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

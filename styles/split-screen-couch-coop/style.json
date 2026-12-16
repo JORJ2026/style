@@ -1,0 +1,20 @@
+{
+ "slug": "split-screen-couch-coop",
+ "num": "",
+ "en": "Split-screen Couch Co-op",
+ "cn": "分屏合作",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Two halves of a screen, two players solving one puzzle together.",
+ "line_cn": "",
+ "uses": [
+  "Teamwork",
+  "Collaboration",
+  "Friends"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

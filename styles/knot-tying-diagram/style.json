@@ -1,0 +1,20 @@
+{
+ "slug": "knot-tying-diagram",
+ "num": "",
+ "en": "Knot Tying Diagram",
+ "cn": "绳结图解",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Step-by-step rope drawings with arrows showing where the end goes.",
+ "line_cn": "",
+ "uses": [
+  "Outdoors",
+  "Skills",
+  "Safety"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

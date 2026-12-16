@@ -1,0 +1,20 @@
+{
+ "slug": "camera-viewfinder-ui",
+ "num": "",
+ "en": "Camera Viewfinder UI",
+ "cn": "相机取景器界面",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Viewfinder overlays: focus points, exposure, histogram, REC timer.",
+ "line_cn": "",
+ "uses": [
+  "Photography",
+  "Focus",
+  "Training"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

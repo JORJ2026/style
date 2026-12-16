@@ -1,0 +1,20 @@
+{
+ "slug": "exploration-map-game",
+ "num": "",
+ "en": "Exploration Map Game",
+ "cn": "探索地图",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A side-view world map filling in room by room with abilities unlocking new areas.",
+ "line_cn": "",
+ "uses": [
+  "Learning",
+  "Progress",
+  "Exploration"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

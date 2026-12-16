@@ -1,0 +1,20 @@
+{
+ "slug": "decision-tree",
+ "num": "",
+ "en": "Decision Tree",
+ "cn": "决策树",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "A branching tree of questions and outcomes, probabilities on branches.",
+ "line_cn": "",
+ "uses": [
+  "Decisions",
+  "ML",
+  "Logic"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

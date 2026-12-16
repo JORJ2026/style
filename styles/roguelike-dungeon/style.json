@@ -1,0 +1,20 @@
+{
+ "slug": "roguelike-dungeon",
+ "num": "",
+ "en": "Roguelike Dungeon",
+ "cn": "地牢肉鸽",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Grid dungeon of glyphs or tiles revealed room by room, permadeath and stats.",
+ "line_cn": "",
+ "uses": [
+  "Games",
+  "Algorithms",
+  "Exploration"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

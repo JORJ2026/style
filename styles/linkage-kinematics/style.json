@@ -1,0 +1,20 @@
+{
+ "slug": "linkage-kinematics",
+ "num": "",
+ "en": "Linkage Kinematics Diagram",
+ "cn": "连杆机构图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Bars and pivots moving in mechanisms, traced paths of points.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Robotics",
+  "Maths"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

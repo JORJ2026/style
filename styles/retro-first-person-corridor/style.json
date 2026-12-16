@@ -1,0 +1,20 @@
+{
+ "slug": "retro-first-person-corridor",
+ "num": "",
+ "en": "Retro First-person Corridor",
+ "cn": "复古第一人称",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Raycast corridors with flat textures and a HUD.",
+ "line_cn": "",
+ "uses": [
+  "Tours",
+  "Mazes",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

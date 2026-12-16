@@ -1,0 +1,20 @@
+{
+ "slug": "falling-block-puzzle",
+ "num": "",
+ "en": "Falling Block Puzzle",
+ "cn": "方块下落",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Tetromino-like pieces falling and stacking, lines clearing.",
+ "line_cn": "",
+ "uses": [
+  "Packing",
+  "Productivity",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

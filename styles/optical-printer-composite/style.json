@@ -1,0 +1,20 @@
+{
+ "slug": "optical-printer-composite",
+ "num": "",
+ "en": "Optical Printer Composite",
+ "cn": "光学印片合成",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Visible matte lines, glowing effects and slightly mismatched layers.",
+ "line_cn": "",
+ "uses": [
+  "Sci-fi",
+  "Magic",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

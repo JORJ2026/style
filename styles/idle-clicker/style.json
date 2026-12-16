@@ -1,0 +1,20 @@
+{
+ "slug": "idle-clicker",
+ "num": "",
+ "en": "Idle Clicker",
+ "cn": "放置点击",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A big button and numbers that grow exponentially with upgrades.",
+ "line_cn": "",
+ "uses": [
+  "Economics",
+  "Growth",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

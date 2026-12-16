@@ -1,0 +1,20 @@
+{
+ "slug": "exercise-form-diagram",
+ "num": "",
+ "en": "Exercise Form Diagram",
+ "cn": "健身动作图解",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Figures showing start and end positions with arrows and target muscles shaded.",
+ "line_cn": "",
+ "uses": [
+  "Fitness",
+  "Health",
+  "Posture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

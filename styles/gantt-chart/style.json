@@ -1,0 +1,20 @@
+{
+ "slug": "gantt-chart",
+ "num": "",
+ "en": "Gantt Chart",
+ "cn": "甘特图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Horizontal bars along a timeline with dependencies and milestones.",
+ "line_cn": "",
+ "uses": [
+  "Projects",
+  "Planning",
+  "Management"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

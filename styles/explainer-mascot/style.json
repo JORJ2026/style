@@ -1,0 +1,20 @@
+{
+ "slug": "explainer-mascot",
+ "num": "",
+ "en": "Explainer Mascot Cartoon",
+ "cn": "讲解吉祥物",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "One friendly mascot who walks the viewer through a topic, pointing at things.",
+ "line_cn": "",
+ "uses": [
+  "Explainers",
+  "Onboarding",
+  "Products"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

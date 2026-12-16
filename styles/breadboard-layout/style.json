@@ -1,0 +1,20 @@
+{
+ "slug": "breadboard-layout",
+ "num": "",
+ "en": "Breadboard Layout",
+ "cn": "面包板接线图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "A breadboard with coloured jumper wires, components and an Arduino-like board (generic).",
+ "line_cn": "",
+ "uses": [
+  "Electronics",
+  "Making",
+  "STEM"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

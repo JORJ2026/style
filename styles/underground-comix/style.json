@@ -1,0 +1,20 @@
+{
+ "slug": "underground-comix",
+ "num": "",
+ "en": "Underground Comix",
+ "cn": "地下漫画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Scratchy cross-hatched drawings, rubbery characters and wordy panels.",
+ "line_cn": "",
+ "uses": [
+  "Culture",
+  "Stories",
+  "Satire"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

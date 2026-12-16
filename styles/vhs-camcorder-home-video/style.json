@@ -1,0 +1,20 @@
+{
+ "slug": "vhs-camcorder-home-video",
+ "num": "",
+ "en": "VHS Camcorder Home Video",
+ "cn": "VHS 家庭录像",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Family events taped on a camcorder: date stamp, auto-focus hunting, zooms and tracking lines.",
+ "line_cn": "",
+ "uses": [
+  "Family",
+  "Nostalgia",
+  "Celebrations"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

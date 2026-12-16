@@ -1,0 +1,20 @@
+{
+ "slug": "web-flash-cartoon",
+ "num": "",
+ "en": "Web Flash Cartoon",
+ "cn": "网络 Flash 动画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Vector characters with tweened motion, thick outlines and early-internet humour.",
+ "line_cn": "",
+ "uses": [
+  "Internet culture",
+  "Comedy",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

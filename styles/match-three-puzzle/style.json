@@ -1,0 +1,20 @@
+{
+ "slug": "match-three-puzzle",
+ "num": "",
+ "en": "Match-three Puzzle",
+ "cn": "消除游戏",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Bright gems on a grid that clear in matches of three with cascades.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Chain reactions",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

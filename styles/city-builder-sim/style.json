@@ -1,0 +1,20 @@
+{
+ "slug": "city-builder-sim",
+ "num": "",
+ "en": "City Builder",
+ "cn": "城市建造",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Zones painted on a grid, roads, traffic and happiness meters.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Planning",
+  "Economics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

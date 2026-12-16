@@ -1,0 +1,20 @@
+{
+ "slug": "geological-cross-section",
+ "num": "",
+ "en": "Geological Cross-section",
+ "cn": "地质剖面图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Layers of rock in coloured bands with faults, folds and drill holes.",
+ "line_cn": "",
+ "uses": [
+  "Geology",
+  "Mining",
+  "Environment"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

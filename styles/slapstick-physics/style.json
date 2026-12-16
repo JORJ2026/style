@@ -1,0 +1,20 @@
+{
+ "slug": "slapstick-physics",
+ "num": "",
+ "en": "Slapstick Physics",
+ "cn": "卡通物理闹剧",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Cartoon rules: hanging in the air before falling, anvils, stretchy impacts.",
+ "line_cn": "",
+ "uses": [
+  "Comedy",
+  "Physics",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

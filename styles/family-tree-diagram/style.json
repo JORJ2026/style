@@ -1,0 +1,20 @@
+{
+ "slug": "family-tree-diagram",
+ "num": "",
+ "en": "Family Tree Diagram",
+ "cn": "家谱图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Generations of names connected by lines, marriages and children branching.",
+ "line_cn": "",
+ "uses": [
+  "Genealogy",
+  "History",
+  "Biology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

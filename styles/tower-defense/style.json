@@ -1,0 +1,20 @@
+{
+ "slug": "tower-defense",
+ "num": "",
+ "en": "Tower Defense",
+ "cn": "塔防",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A path with waves of creatures and towers placed beside it.",
+ "line_cn": "",
+ "uses": [
+  "Security",
+  "Biology",
+  "Strategy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

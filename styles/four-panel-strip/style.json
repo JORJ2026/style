@@ -1,0 +1,20 @@
+{
+ "slug": "four-panel-strip",
+ "num": "",
+ "en": "Four-panel Strip",
+ "cn": "四格漫画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Four vertical panels: setup, development, twist, punchline.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Social",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

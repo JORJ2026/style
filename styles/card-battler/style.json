@@ -1,0 +1,20 @@
+{
+ "slug": "card-battler",
+ "num": "",
+ "en": "Card Battler",
+ "cn": "卡牌对战",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Hands of cards with costs and effects played onto a board.",
+ "line_cn": "",
+ "uses": [
+  "Strategy",
+  "Synergy",
+  "Games"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

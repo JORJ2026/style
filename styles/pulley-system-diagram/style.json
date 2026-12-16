@@ -1,0 +1,20 @@
+{
+ "slug": "pulley-system-diagram",
+ "num": "",
+ "en": "Pulley System Diagram",
+ "cn": "滑轮组图解",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Pulleys, ropes and loads showing mechanical advantage.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Construction",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

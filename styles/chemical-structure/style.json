@@ -1,0 +1,20 @@
+{
+ "slug": "chemical-structure",
+ "num": "",
+ "en": "Chemical Structure Diagram",
+ "cn": "化学结构式",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Skeletal formulas with bonds, rings and functional groups.",
+ "line_cn": "",
+ "uses": [
+  "Chemistry",
+  "Food science",
+  "Materials"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

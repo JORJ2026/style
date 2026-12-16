@@ -1,0 +1,20 @@
+{
+ "slug": "toon-shader-3d",
+ "num": "",
+ "en": "Toon Shader 3D",
+ "cn": "三渲二卡通渲染",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "3D characters rendered with flat cel shading and outlines.",
+ "line_cn": "",
+ "uses": [
+  "Games",
+  "Action",
+  "Mascots"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

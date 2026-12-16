@@ -1,0 +1,20 @@
+{
+ "slug": "caricature-portraits",
+ "num": "",
+ "en": "Caricature Portraits",
+ "cn": "漫画肖像",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Exaggerated features of people, big heads on small bodies.",
+ "line_cn": "",
+ "uses": [
+  "Events",
+  "Teams",
+  "Celebrations"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

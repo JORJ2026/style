@@ -1,0 +1,20 @@
+{
+ "slug": "chromolithograph",
+ "num": "",
+ "en": "Chromolithograph",
+ "cn": "彩色石印",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Rich multi-colour stone prints with tiny stippled dots and gold borders.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Advertising",
+  "Natural history"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

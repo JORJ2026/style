@@ -1,0 +1,20 @@
+{
+ "slug": "linocut",
+ "num": "",
+ "en": "Linocut",
+ "cn": "麻胶版画",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Bold carved shapes with V-gouge marks in the background, flat ink and white cut lines.",
+ "line_cn": "",
+ "uses": [
+  "Posters",
+  "Nature",
+  "Craft"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

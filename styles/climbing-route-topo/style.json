@@ -1,0 +1,20 @@
+{
+ "slug": "climbing-route-topo",
+ "num": "",
+ "en": "Climbing Route Topo",
+ "cn": "攀岩线路图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Line drawings of a rock face with numbered routes, grades and bolts.",
+ "line_cn": "",
+ "uses": [
+  "Climbing",
+  "Outdoors",
+  "Challenges"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

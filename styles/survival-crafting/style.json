@@ -1,0 +1,20 @@
+{
+ "slug": "survival-crafting",
+ "num": "",
+ "en": "Survival Crafting",
+ "cn": "生存建造",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Gathering wood and stone, crafting menus and a shelter at night.",
+ "line_cn": "",
+ "uses": [
+  "Skills",
+  "Technology",
+  "Resources"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

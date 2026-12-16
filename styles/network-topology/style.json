@@ -1,0 +1,20 @@
+{
+ "slug": "network-topology",
+ "num": "",
+ "en": "Network Topology",
+ "cn": "网络拓扑图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Nodes and links in star, ring or mesh layouts with device icons and traffic.",
+ "line_cn": "",
+ "uses": [
+  "Networking",
+  "IT",
+  "Systems"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

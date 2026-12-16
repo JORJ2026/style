@@ -1,0 +1,20 @@
+{
+ "slug": "arcade-racer",
+ "num": "",
+ "en": "Arcade Racer",
+ "cn": "街机赛车",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Bright tracks, sprites scaling into the distance, a speedometer and position.",
+ "line_cn": "",
+ "uses": [
+  "Races",
+  "Deadlines",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

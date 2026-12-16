@@ -1,0 +1,20 @@
+{
+ "slug": "swimlane-diagram",
+ "num": "",
+ "en": "Swimlane Diagram",
+ "cn": "泳道图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Lanes for each actor with process steps flowing between them.",
+ "line_cn": "",
+ "uses": [
+  "Processes",
+  "Operations",
+  "Training"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

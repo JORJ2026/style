@@ -1,0 +1,20 @@
+{
+ "slug": "book-cover-design",
+ "num": "",
+ "en": "Book Cover Design",
+ "cn": "书封设计",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Covers built from type and image choices, spine and back cover reveals.",
+ "line_cn": "",
+ "uses": [
+  "Publishing",
+  "Design",
+  "Books"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

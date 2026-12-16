@@ -1,0 +1,20 @@
+{
+ "slug": "smartphone-screen",
+ "num": "",
+ "en": "Smartphone Screen",
+ "cn": "手机界面",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A phone held in frame or full-screen, apps opening, swipes and taps.",
+ "line_cn": "",
+ "uses": [
+  "Tutorials",
+  "Apps",
+  "Habits"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

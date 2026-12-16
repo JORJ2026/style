@@ -1,0 +1,20 @@
+{
+ "slug": "fisheye-music-video",
+ "num": "",
+ "en": "Fisheye Music Video",
+ "cn": "鱼眼音乐录像",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Ultra-wide fisheye close-ups, bold colours and performers leaning into the lens.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Youth",
+  "Energy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

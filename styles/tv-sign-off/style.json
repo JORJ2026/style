@@ -1,0 +1,20 @@
+{
+ "slug": "tv-sign-off",
+ "num": "",
+ "en": "TV Sign-off",
+ "cn": "电视停播测试卡",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Test cards, colour bars, station IDs and a tone at the end of broadcast.",
+ "line_cn": "",
+ "uses": [
+  "Endings",
+  "History",
+  "Night"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

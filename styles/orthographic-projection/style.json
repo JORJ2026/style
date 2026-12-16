@@ -1,0 +1,20 @@
+{
+ "slug": "orthographic-projection",
+ "num": "",
+ "en": "Orthographic Projection",
+ "cn": "三视图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Front, top and side views aligned with projection lines and dimensions.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Design education",
+  "Products"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

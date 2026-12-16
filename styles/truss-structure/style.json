@@ -1,0 +1,20 @@
+{
+ "slug": "truss-structure",
+ "num": "",
+ "en": "Truss Structure Diagram",
+ "cn": "桁架结构图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Bridge and roof trusses with members coloured by tension and compression.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Architecture",
+  "Physics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

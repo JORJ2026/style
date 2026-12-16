@@ -1,0 +1,20 @@
+{
+ "slug": "org-chart",
+ "num": "",
+ "en": "Org Chart",
+ "cn": "组织结构图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Boxes in a hierarchy with lines showing who reports to whom.",
+ "line_cn": "",
+ "uses": [
+  "Organisations",
+  "Onboarding",
+  "Governance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "wiring-schematic",
+ "num": "",
+ "en": "Wiring Schematic",
+ "cn": "电路原理图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Standard circuit symbols joined by orthogonal wires with junction dots and labels.",
+ "line_cn": "",
+ "uses": [
+  "Electronics",
+  "Education",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

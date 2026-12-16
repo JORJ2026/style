@@ -1,0 +1,20 @@
+{
+ "slug": "physics-launch-puzzle",
+ "num": "",
+ "en": "Physics Launch Puzzle",
+ "cn": "物理弹射解谜",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A slingshot launching objects into towers that tumble.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Engineering",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "carbon-copy",
+ "num": "",
+ "en": "Carbon Copy",
+ "cn": "复写纸",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Faint blue duplicate text from carbon paper, pressure-dependent lines and smudges.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Office",
+  "Records"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

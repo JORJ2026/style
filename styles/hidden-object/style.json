@@ -1,0 +1,20 @@
+{
+ "slug": "hidden-object",
+ "num": "",
+ "en": "Hidden Object",
+ "cn": "找物游戏",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Cluttered painted scenes with a list of objects to find.",
+ "line_cn": "",
+ "uses": [
+  "Observation",
+  "Safety",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

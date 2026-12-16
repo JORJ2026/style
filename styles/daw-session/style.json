@@ -1,0 +1,20 @@
+{
+ "slug": "daw-session",
+ "num": "",
+ "en": "DAW Session",
+ "cn": "音乐制作软件",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Tracks, waveforms, MIDI blocks and mixer faders in a music app.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Production",
+  "Layering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

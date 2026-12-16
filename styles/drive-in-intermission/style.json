@@ -1,0 +1,20 @@
+{
+ "slug": "drive-in-intermission",
+ "num": "",
+ "en": "Drive-in Intermission",
+ "cn": "汽车影院幕间",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Cartoon snacks, countdown clocks and announcements on a big outdoor screen.",
+ "line_cn": "",
+ "uses": [
+  "Events",
+  "Nostalgia",
+  "Breaks"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

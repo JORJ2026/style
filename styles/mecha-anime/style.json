@@ -1,0 +1,20 @@
+{
+ "slug": "mecha-anime",
+ "num": "",
+ "en": "Mecha Anime",
+ "cn": "机甲动画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Giant robots with panel lines, missiles and dramatic launches.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Launches",
+  "Action"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

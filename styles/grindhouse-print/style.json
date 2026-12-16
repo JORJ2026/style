@@ -1,0 +1,20 @@
+{
+ "slug": "grindhouse-print",
+ "num": "",
+ "en": "Grindhouse Print",
+ "cn": "刻痕影院拷贝",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Scratched worn exploitation-era prints with missing frames, colour fade and reel splices.",
+ "line_cn": "",
+ "uses": [
+  "Promos",
+  "Humour",
+  "Homage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "cga-four-colour",
+ "num": "",
+ "en": "CGA Four-colour PC Game",
+ "cn": "CGA 四色电脑游戏",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Early PC graphics in cyan, magenta, white and black.",
+ "line_cn": "",
+ "uses": [
+  "Tech history",
+  "Retro",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

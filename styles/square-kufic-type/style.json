@@ -1,0 +1,20 @@
+{
+ "slug": "square-kufic-type",
+ "num": "",
+ "en": "Square Kufic Type",
+ "cn": "方体库法体",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Arabic letters built on a square grid forming maze-like geometric panels.",
+ "line_cn": "",
+ "uses": [
+  "Culture",
+  "Architecture",
+  "Calligraphy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

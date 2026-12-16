@@ -1,0 +1,20 @@
+{
+ "slug": "falling-text-rain",
+ "num": "",
+ "en": "Falling Text Rain",
+ "cn": "文字雨",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Letters fall like rain and collect on objects and people, forming words when they land.",
+ "line_cn": "",
+ "uses": [
+  "Poetry",
+  "Interactive art",
+  "Ideas"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

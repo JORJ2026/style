@@ -1,0 +1,20 @@
+{
+ "slug": "alphabet-primer",
+ "num": "",
+ "en": "Alphabet Primer",
+ "cn": "字母识字书",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "A is for ..., one big letter per page with an illustration.",
+ "line_cn": "",
+ "uses": [
+  "Education",
+  "Glossaries",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

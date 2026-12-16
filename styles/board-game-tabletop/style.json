@@ -1,0 +1,20 @@
+{
+ "slug": "board-game-tabletop",
+ "num": "",
+ "en": "Board Game Tabletop",
+ "cn": "桌游",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Top-down board with pawns, dice and cards on a wooden table.",
+ "line_cn": "",
+ "uses": [
+  "Games",
+  "Probability",
+  "Family"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

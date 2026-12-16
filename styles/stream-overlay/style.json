@@ -1,0 +1,20 @@
+{
+ "slug": "stream-overlay",
+ "num": "",
+ "en": "Let's Play Stream Overlay",
+ "cn": "直播游玩叠加",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Gameplay with a facecam box, chat scrolling, alerts and donation-free hype events.",
+ "line_cn": "",
+ "uses": [
+  "Streaming",
+  "Community",
+  "Live events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

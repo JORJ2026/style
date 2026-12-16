@@ -1,0 +1,20 @@
+{
+ "slug": "mimeograph-zine",
+ "num": "",
+ "en": "Mimeograph Newsletter",
+ "cn": "油印小报",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Stencil-duplicated newsletters with grey-black type, hand-drawn headers and slight smudges.",
+ "line_cn": "",
+ "uses": [
+  "Communities",
+  "History",
+  "Schools"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

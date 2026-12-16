@@ -1,0 +1,20 @@
+{
+ "slug": "public-access-tv",
+ "num": "",
+ "en": "Public Access TV",
+ "cn": "公共频道节目",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Low-budget local TV with chroma key, amateur hosts and clunky graphics.",
+ "line_cn": "",
+ "uses": [
+  "Communities",
+  "Hobbies",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "achievement-unlocked",
+ "num": "",
+ "en": "Achievement Unlocked",
+ "cn": "成就解锁",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Pop-up badges announcing small achievements, trophy collections.",
+ "line_cn": "",
+ "uses": [
+  "Milestones",
+  "Habits",
+  "Celebration"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

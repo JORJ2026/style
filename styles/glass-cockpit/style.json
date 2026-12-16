@@ -1,0 +1,20 @@
+{
+ "slug": "glass-cockpit",
+ "num": "",
+ "en": "Glass Cockpit",
+ "cn": "玻璃座舱",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Aircraft displays with artificial horizon, tape speeds and moving map.",
+ "line_cn": "",
+ "uses": [
+  "Aviation",
+  "Navigation",
+  "Training"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

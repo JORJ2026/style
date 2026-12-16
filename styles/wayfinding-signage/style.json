@@ -1,0 +1,20 @@
+{
+ "slug": "wayfinding-signage",
+ "num": "",
+ "en": "Wayfinding Signage",
+ "cn": "导视标识",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Directional signs with arrows, pictograms and big sans type as in airports and stations.",
+ "line_cn": "",
+ "uses": [
+  "Navigation",
+  "Processes",
+  "Public spaces"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

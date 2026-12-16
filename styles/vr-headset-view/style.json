@@ -1,0 +1,20 @@
+{
+ "slug": "vr-headset-view",
+ "num": "",
+ "en": "VR Headset View",
+ "cn": "VR 头显视角",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Stereo or lens-distorted view with floating hands and UI panels.",
+ "line_cn": "",
+ "uses": [
+  "Training",
+  "Immersion",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

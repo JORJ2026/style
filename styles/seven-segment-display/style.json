@@ -1,0 +1,20 @@
+{
+ "slug": "seven-segment-display",
+ "num": "",
+ "en": "Seven-segment Display",
+ "cn": "七段数码管",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Glowing red or green segment digits on clocks, scoreboards and timers.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Scores",
+  "Countdowns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

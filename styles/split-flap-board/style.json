@@ -1,0 +1,20 @@
+{
+ "slug": "split-flap-board",
+ "num": "",
+ "en": "Split-flap Board",
+ "cn": "翻牌显示屏",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Mechanical departure boards with flaps clattering through letters to settle on words.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "Announcements",
+  "Countdowns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

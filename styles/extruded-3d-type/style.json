@@ -1,0 +1,20 @@
+{
+ "slug": "extruded-3d-type",
+ "num": "",
+ "en": "3D Extruded Type",
+ "cn": "立体挤出字",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Big chunky 3D letters with deep extrusions and studio lighting.",
+ "line_cn": "",
+ "uses": [
+  "Titles",
+  "Events",
+  "Promos"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

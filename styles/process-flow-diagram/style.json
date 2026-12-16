@@ -1,0 +1,20 @@
+{
+ "slug": "process-flow-diagram",
+ "num": "",
+ "en": "Process Flow Diagram",
+ "cn": "工艺流程图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Tanks, pumps, valves and pipes with flow arrows describing a plant process.",
+ "line_cn": "",
+ "uses": [
+  "Industry",
+  "Utilities",
+  "Food processing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

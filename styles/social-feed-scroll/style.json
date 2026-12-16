@@ -1,0 +1,20 @@
+{
+ "slug": "social-feed-scroll",
+ "num": "",
+ "en": "Social Feed Scroll",
+ "cn": "社交信息流",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A vertical feed of posts with likes, comments and images scrolling.",
+ "line_cn": "",
+ "uses": [
+  "Media literacy",
+  "Social",
+  "Trends"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

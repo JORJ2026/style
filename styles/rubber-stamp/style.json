@@ -1,0 +1,20 @@
+{
+ "slug": "rubber-stamp",
+ "num": "",
+ "en": "Rubber Stamp",
+ "cn": "橡皮章",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Images built from repeated rubber stamps with uneven ink and slightly crooked placements.",
+ "line_cn": "",
+ "uses": [
+  "Admin explainers",
+  "Kids",
+  "Patterns"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

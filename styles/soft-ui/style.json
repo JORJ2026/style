@@ -1,0 +1,20 @@
+{
+ "slug": "soft-ui",
+ "num": "",
+ "en": "Soft UI",
+ "cn": "新拟态",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Extruded and pressed buttons in the same colour as the background, soft shadows.",
+ "line_cn": "",
+ "uses": [
+  "UI design",
+  "Controls",
+  "Minimalism"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

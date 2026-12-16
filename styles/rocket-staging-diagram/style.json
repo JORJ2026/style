@@ -1,0 +1,20 @@
+{
+ "slug": "rocket-staging-diagram",
+ "num": "",
+ "en": "Rocket Staging Diagram",
+ "cn": "火箭分级图解",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Side-view rocket with stages separating along a trajectory arc.",
+ "line_cn": "",
+ "uses": [
+  "Space",
+  "Engineering",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

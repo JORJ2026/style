@@ -1,0 +1,20 @@
+{
+ "slug": "kinetic-speech-type",
+ "num": "",
+ "en": "Kinetic Speech Typography",
+ "cn": "动态文字演讲",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Every spoken word appears as type whose size, weight and motion follow the voice's stress and rhythm.",
+ "line_cn": "",
+ "uses": [
+  "Speeches",
+  "Quotes",
+  "Motivation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

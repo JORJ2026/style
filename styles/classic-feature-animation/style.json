@@ -1,0 +1,20 @@
+{
+ "slug": "classic-feature-animation",
+ "num": "",
+ "en": "Classic Feature Animation",
+ "cn": "经典长篇手绘动画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Fully animated hand-drawn characters on painted multiplane backgrounds.",
+ "line_cn": "",
+ "uses": [
+  "Storytelling",
+  "Music",
+  "Nature"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

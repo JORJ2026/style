@@ -1,0 +1,20 @@
+{
+ "slug": "tabletop-rpg-session",
+ "num": "",
+ "en": "Tabletop RPG Session",
+ "cn": "跑团",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A table with dice, character sheets, miniatures and a game master's screen.",
+ "line_cn": "",
+ "uses": [
+  "Storytelling",
+  "Teamwork",
+  "Friends"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

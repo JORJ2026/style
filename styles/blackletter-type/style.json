@@ -1,0 +1,20 @@
+{
+ "slug": "blackletter-type",
+ "num": "",
+ "en": "Blackletter Type",
+ "cn": "哥特黑体字",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Dense angular gothic letters with broad-nib strokes and ornamental capitals.",
+ "line_cn": "",
+ "uses": [
+  "Heritage",
+  "Music",
+  "Ceremony"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

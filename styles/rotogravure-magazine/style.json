@@ -1,0 +1,20 @@
+{
+ "slug": "rotogravure-magazine",
+ "num": "",
+ "en": "Rotogravure Magazine",
+ "cn": "凹版影写",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Sepia-toned photo magazine pages with soft gravure cells and elegant captions.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Fashion",
+  "Travel"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

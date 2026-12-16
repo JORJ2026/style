@@ -1,0 +1,20 @@
+{
+ "slug": "ui-micro-interactions",
+ "num": "",
+ "en": "UI Micro-interactions",
+ "cn": "界面微交互",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Close-ups on buttons, toggles and loaders animating with delightful details.",
+ "line_cn": "",
+ "uses": [
+  "UX",
+  "Product",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

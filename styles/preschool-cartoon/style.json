@@ -1,0 +1,20 @@
+{
+ "slug": "preschool-cartoon",
+ "num": "",
+ "en": "Preschool Cartoon",
+ "cn": "学龄前卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Soft round characters, simple backgrounds, slow pace and direct address to viewers.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Early learning",
+  "Routines"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "text-adventure",
+ "num": "",
+ "en": "Text Adventure",
+ "cn": "文字冒险",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A terminal with room descriptions and a > prompt where commands are typed.",
+ "line_cn": "",
+ "uses": [
+  "Interactive fiction",
+  "Education",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

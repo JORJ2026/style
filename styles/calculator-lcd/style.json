@@ -1,0 +1,20 @@
+{
+ "slug": "calculator-lcd",
+ "num": "",
+ "en": "Calculator LCD",
+ "cn": "计算器液晶",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Seven-segment digits on a calculator display with buttons.",
+ "line_cn": "",
+ "uses": [
+  "Maths",
+  "Budgets",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

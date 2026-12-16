@@ -1,0 +1,20 @@
+{
+ "slug": "ligne-claire",
+ "num": "",
+ "en": "Ligne Claire",
+ "cn": "清线漫画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Uniform clean outlines, flat colours, no hatching, realistic backgrounds.",
+ "line_cn": "",
+ "uses": [
+  "Adventure",
+  "Travel",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

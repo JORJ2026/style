@@ -1,0 +1,20 @@
+{
+ "slug": "typographic-map",
+ "num": "",
+ "en": "Typographic Map",
+ "cn": "文字地图",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Maps made only of place names, streets formed by their names.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Geography",
+  "Posters"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

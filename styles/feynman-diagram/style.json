@@ -1,0 +1,20 @@
+{
+ "slug": "feynman-diagram",
+ "num": "",
+ "en": "Feynman Diagram",
+ "cn": "费曼图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Particle interactions drawn as straight and wavy lines meeting at vertices.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Science",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

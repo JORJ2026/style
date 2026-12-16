@@ -1,0 +1,20 @@
+{
+ "slug": "icon-set-system",
+ "num": "",
+ "en": "Icon Set System",
+ "cn": "图标系统",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "A family of icons on a grid with consistent stroke, corners and metaphors.",
+ "line_cn": "",
+ "uses": [
+  "Design systems",
+  "Apps",
+  "UI"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "bios-boot-screen",
+ "num": "",
+ "en": "BIOS Boot Screen",
+ "cn": "BIOS 启动界面",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Text boot logs, memory counts and blue setup menus.",
+ "line_cn": "",
+ "uses": [
+  "Tech history",
+  "Systems",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

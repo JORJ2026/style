@@ -1,0 +1,20 @@
+{
+ "slug": "motion-comic",
+ "num": "",
+ "en": "Motion Comic",
+ "cn": "动态漫画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Comic panels with layers moving in parallax and effects.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Promos",
+  "Comics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

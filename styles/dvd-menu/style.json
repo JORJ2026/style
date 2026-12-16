@@ -1,0 +1,20 @@
+{
+ "slug": "dvd-menu",
+ "num": "",
+ "en": "DVD Menu",
+ "cn": "DVD 菜单",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Looping animated menus with chapters, a highlighted button and a short music loop.",
+ "line_cn": "",
+ "uses": [
+  "Chapters",
+  "Nostalgia",
+  "Navigation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

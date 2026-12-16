@@ -1,0 +1,20 @@
+{
+ "slug": "fighting-game",
+ "num": "",
+ "en": "Fighting Game",
+ "cn": "格斗游戏",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Two characters, health bars, a timer, special moves with input commands.",
+ "line_cn": "",
+ "uses": [
+  "Competitions",
+  "Comparisons",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

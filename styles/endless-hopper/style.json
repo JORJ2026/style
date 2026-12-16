@@ -1,0 +1,20 @@
+{
+ "slug": "endless-hopper",
+ "num": "",
+ "en": "Endless Hopper",
+ "cn": "无尽跳跃",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A blocky character hopping across roads, rivers and rails in an isometric endless lane.",
+ "line_cn": "",
+ "uses": [
+  "Risk",
+  "Persistence",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "flowchart",
+ "num": "",
+ "en": "Flowchart",
+ "cn": "流程图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Ovals, rectangles and diamonds connected by arrows, decisions branching yes/no.",
+ "line_cn": "",
+ "uses": [
+  "Processes",
+  "Algorithms",
+  "Training"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

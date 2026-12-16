@@ -1,0 +1,20 @@
+{
+ "slug": "playing-card-print",
+ "num": "",
+ "en": "Playing Card Print",
+ "cn": "扑克牌印刷",
+ "category_en": "Print & Printmaking",
+ "category_cn": "印刷版画",
+ "film": "",
+ "film_cn": "",
+ "line": "Court cards with mirrored figures, suits and pips, printed on card stock.",
+ "line_cn": "",
+ "uses": [
+  "Games",
+  "Probability",
+  "Strategy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "venn-euler-diagrams",
+ "num": "",
+ "en": "Venn & Euler Diagrams",
+ "cn": "韦恩图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Overlapping circles showing sets and their intersections.",
+ "line_cn": "",
+ "uses": [
+  "Logic",
+  "Comparisons",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

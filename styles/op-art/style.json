@@ -1,0 +1,20 @@
+{
+ "slug": "op-art",
+ "num": "",
+ "en": "Op Art",
+ "cn": "欧普艺术",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "High-contrast patterns that seem to vibrate, bulge and swirl through optical illusion.",
+ "line_cn": "",
+ "uses": [
+  "Perception",
+  "Science",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

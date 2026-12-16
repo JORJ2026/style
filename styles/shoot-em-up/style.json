@@ -1,0 +1,20 @@
+{
+ "slug": "shoot-em-up",
+ "num": "",
+ "en": "Shoot-'em-up",
+ "cn": "横版射击",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A small ship dodging patterns of glowing shapes in a scrolling starfield.",
+ "line_cn": "",
+ "uses": [
+  "Focus",
+  "Challenges",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

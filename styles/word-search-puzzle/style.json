@@ -1,0 +1,20 @@
+{
+ "slug": "word-search-puzzle",
+ "num": "",
+ "en": "Word Search Puzzle",
+ "cn": "找字谜",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of letters where hidden words are circled one by one.",
+ "line_cn": "",
+ "uses": [
+  "Education",
+  "Puzzles",
+  "Reviews"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

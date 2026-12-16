@@ -1,0 +1,20 @@
+{
+ "slug": "limited-tv-animation",
+ "num": "",
+ "en": "60s Limited TV Animation",
+ "cn": "60 年代有限动画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Characters with held bodies and moving mouths, looping painted backgrounds and repeated walk cycles.",
+ "line_cn": "",
+ "uses": [
+  "Comedy",
+  "Nostalgia",
+  "Kids"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

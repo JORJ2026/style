@@ -1,0 +1,20 @@
+{
+ "slug": "state-machine-diagram",
+ "num": "",
+ "en": "State Machine Diagram",
+ "cn": "状态机图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Circles for states with labelled arrows for transitions.",
+ "line_cn": "",
+ "uses": [
+  "Software",
+  "Logic",
+  "Systems"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "railway-track-plan",
+ "num": "",
+ "en": "Railway Track Plan",
+ "cn": "铁路配线图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Track lines with switches, sidings and signals, trains as blocks.",
+ "line_cn": "",
+ "uses": [
+  "Rail",
+  "Logistics",
+  "Systems"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "fishbone-diagram",
+ "num": "",
+ "en": "Fishbone Diagram",
+ "cn": "鱼骨图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "A spine to the problem with bones for categories of causes.",
+ "line_cn": "",
+ "uses": [
+  "Quality",
+  "Problem solving",
+  "Teams"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
