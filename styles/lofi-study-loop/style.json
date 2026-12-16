@@ -1,0 +1,20 @@
+{
+ "slug": "lofi-study-loop",
+ "num": "",
+ "en": "Lo-fi Study Loop",
+ "cn": "低保真学习循环",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "A character studying at a desk by a window with rain and lamp light, looping.",
+ "line_cn": "",
+ "uses": [
+  "Focus",
+  "Study",
+  "Calm"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

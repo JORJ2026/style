@@ -1,0 +1,20 @@
+{
+ "slug": "tycoon-sim",
+ "num": "",
+ "en": "Tycoon Sim",
+ "cn": "经营模拟",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Building and running a business with charts and happy customers.",
+ "line_cn": "",
+ "uses": [
+  "Business",
+  "Economics",
+  "Growth"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

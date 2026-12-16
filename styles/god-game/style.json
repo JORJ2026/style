@@ -1,0 +1,20 @@
+{
+ "slug": "god-game",
+ "num": "",
+ "en": "God Game",
+ "cn": "上帝模拟",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Overhead world where terrain is raised and villagers respond.",
+ "line_cn": "",
+ "uses": [
+  "Systems",
+  "Ecology",
+  "Strategy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

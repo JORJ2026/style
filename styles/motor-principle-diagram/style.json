@@ -1,0 +1,20 @@
+{
+ "slug": "motor-principle-diagram",
+ "num": "",
+ "en": "Motor Principle Diagram",
+ "cn": "电机原理图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Coil, magnets and commutator showing rotation from current.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "EVs",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

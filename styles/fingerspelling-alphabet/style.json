@@ -1,0 +1,20 @@
+{
+ "slug": "fingerspelling-alphabet",
+ "num": "",
+ "en": "Fingerspelling Alphabet",
+ "cn": "手语字母",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Hand shapes for each letter shown in clean illustrations.",
+ "line_cn": "",
+ "uses": [
+  "Accessibility",
+  "Language",
+  "Inclusion"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

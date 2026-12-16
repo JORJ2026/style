@@ -1,0 +1,20 @@
+{
+ "slug": "brick-breaker",
+ "num": "",
+ "en": "Brick Breaker",
+ "cn": "打砖块",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A paddle bouncing a ball into rows of bricks.",
+ "line_cn": "",
+ "uses": [
+  "Persistence",
+  "Physics",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

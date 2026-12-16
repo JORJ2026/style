@@ -1,0 +1,20 @@
+{
+ "slug": "dam-cross-section",
+ "num": "",
+ "en": "Dam Cross-section",
+ "cn": "大坝剖面",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "A dam profile with reservoir, spillway, turbines and water flows.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "Water",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

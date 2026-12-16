@@ -1,0 +1,20 @@
+{
+ "slug": "mythology-cartoon",
+ "num": "",
+ "en": "Mythology Cartoon",
+ "cn": "神话卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Gods and creatures from myths in bright cartoon style.",
+ "line_cn": "",
+ "uses": [
+  "Myths",
+  "History",
+  "Stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

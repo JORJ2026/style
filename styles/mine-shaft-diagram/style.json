@@ -1,0 +1,20 @@
+{
+ "slug": "mine-shaft-diagram",
+ "num": "",
+ "en": "Mine Shaft Diagram",
+ "cn": "矿井剖面",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Vertical shafts and horizontal levels with lifts and ore bodies.",
+ "line_cn": "",
+ "uses": [
+  "Mining",
+  "Resources",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

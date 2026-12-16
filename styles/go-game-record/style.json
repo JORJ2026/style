@@ -1,0 +1,20 @@
+{
+ "slug": "go-game-record",
+ "num": "",
+ "en": "Go Game Record",
+ "cn": "围棋棋谱",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Black and white stones with move numbers on a grid.",
+ "line_cn": "",
+ "uses": [
+  "Strategy",
+  "Culture",
+  "Games"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

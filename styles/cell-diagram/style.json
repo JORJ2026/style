@@ -1,0 +1,20 @@
+{
+ "slug": "cell-diagram",
+ "num": "",
+ "en": "Cell Diagram",
+ "cn": "细胞结构图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "A cutaway cell with labelled organelles in soft colours.",
+ "line_cn": "",
+ "uses": [
+  "Biology",
+  "Education",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

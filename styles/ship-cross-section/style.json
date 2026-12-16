@@ -1,0 +1,20 @@
+{
+ "slug": "ship-cross-section",
+ "num": "",
+ "en": "Ship Cross-section",
+ "cn": "船舶剖面图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "A ship cut lengthwise showing decks, engines, cargo and cabins.",
+ "line_cn": "",
+ "uses": [
+  "Maritime",
+  "Logistics",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

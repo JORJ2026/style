@@ -1,0 +1,20 @@
+{
+ "slug": "pirate-adventure-cartoon",
+ "num": "",
+ "en": "Pirate Adventure Cartoon",
+ "cn": "海盗冒险卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Ships, treasure maps, parrots and swashbuckling crews.",
+ "line_cn": "",
+ "uses": [
+  "Adventure",
+  "Kids",
+  "Teamwork"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

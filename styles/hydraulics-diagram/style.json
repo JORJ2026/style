@@ -1,0 +1,20 @@
+{
+ "slug": "hydraulics-diagram",
+ "num": "",
+ "en": "Hydraulics Diagram",
+ "cn": "液压原理图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Pistons of different sizes connected by fluid showing force multiplication.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Machines",
+  "Engineering"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

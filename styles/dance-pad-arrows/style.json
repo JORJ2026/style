@@ -1,0 +1,20 @@
+{
+ "slug": "dance-pad-arrows",
+ "num": "",
+ "en": "Dance Pad Arrows",
+ "cn": "跳舞毯箭头",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Arrows scrolling up as feet hit a glowing dance pad.",
+ "line_cn": "",
+ "uses": [
+  "Fitness",
+  "Rhythm",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

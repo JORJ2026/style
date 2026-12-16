@@ -1,0 +1,20 @@
+{
+ "slug": "heat-pump-cycle",
+ "num": "",
+ "en": "Heat Pump Cycle",
+ "cn": "热泵循环图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Compressor, condenser, expansion valve and evaporator in a loop.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "Homes",
+  "Climate"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

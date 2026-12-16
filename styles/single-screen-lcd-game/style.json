@@ -1,0 +1,20 @@
+{
+ "slug": "single-screen-lcd-game",
+ "num": "",
+ "en": "Single-screen LCD Game",
+ "cn": "单屏液晶游戏机",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Segmented LCD figures switching on and off over a printed backdrop.",
+ "line_cn": "",
+ "uses": [
+  "Nostalgia",
+  "Simplicity",
+  "Retro"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

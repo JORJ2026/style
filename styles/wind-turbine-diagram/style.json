@@ -1,0 +1,20 @@
+{
+ "slug": "wind-turbine-diagram",
+ "num": "",
+ "en": "Wind Turbine Diagram",
+ "cn": "风机原理图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Blades, gearbox and generator in a nacelle, wind arrows.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "Engineering",
+  "Renewables"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "turn-based-battle-menu",
+ "num": "",
+ "en": "Turn-based Battle Menu",
+ "cn": "回合制战斗菜单",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Party and enemies facing off with menus for actions and HP bars.",
+ "line_cn": "",
+ "uses": [
+  "Decisions",
+  "Games",
+  "Teams"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

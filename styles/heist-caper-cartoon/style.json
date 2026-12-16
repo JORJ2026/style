@@ -1,0 +1,20 @@
+{
+ "slug": "heist-caper-cartoon",
+ "num": "",
+ "en": "Heist Caper Cartoon",
+ "cn": "盗宝奇谋卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "A crew planning and pulling off a playful caper with gadgets.",
+ "line_cn": "",
+ "uses": [
+  "Teamwork",
+  "Planning",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

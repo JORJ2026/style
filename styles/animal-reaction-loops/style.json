@@ -1,0 +1,20 @@
+{
+ "slug": "animal-reaction-loops",
+ "num": "",
+ "en": "Animal Reaction Loops",
+ "cn": "动物表情循环",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Short looping cartoons of animals reacting with exaggerated expressions.",
+ "line_cn": "",
+ "uses": [
+  "Social",
+  "Humour",
+  "Reactions"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

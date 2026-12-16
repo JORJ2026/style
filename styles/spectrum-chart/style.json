@@ -1,0 +1,20 @@
+{
+ "slug": "spectrum-chart",
+ "num": "",
+ "en": "Spectrum Chart",
+ "cn": "电磁波谱图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Bands from radio to gamma with wavelength scale and icons.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Technology",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

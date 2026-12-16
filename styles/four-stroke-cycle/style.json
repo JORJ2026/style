@@ -1,0 +1,20 @@
+{
+ "slug": "four-stroke-cycle",
+ "num": "",
+ "en": "Four-stroke Cycle Diagram",
+ "cn": "四冲程循环图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Cylinder, piston and valves animating intake, compression, power, exhaust.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Cars",
+  "Energy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

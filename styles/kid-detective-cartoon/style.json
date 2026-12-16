@@ -1,0 +1,20 @@
+{
+ "slug": "kid-detective-cartoon",
+ "num": "",
+ "en": "Kid Detective Cartoon",
+ "cn": "少年侦探卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Kids with magnifying glasses solving mysteries in their town.",
+ "line_cn": "",
+ "uses": [
+  "Kids",
+  "Logic",
+  "Mystery"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

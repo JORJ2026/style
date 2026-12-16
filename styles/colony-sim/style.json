@@ -1,0 +1,20 @@
+{
+ "slug": "colony-sim",
+ "num": "",
+ "en": "Colony Sim",
+ "cn": "殖民地模拟",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Top-down base with colonists, jobs, needs and events.",
+ "line_cn": "",
+ "uses": [
+  "Communities",
+  "Resources",
+  "Resilience"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

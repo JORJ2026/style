@@ -1,0 +1,20 @@
+{
+ "slug": "euro-scifi-comic",
+ "num": "",
+ "en": "Euro Sci-fi Comic",
+ "cn": "法式科幻漫画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Vast alien deserts, fine hatching and flat dreamy colours.",
+ "line_cn": "",
+ "uses": [
+  "Sci-fi",
+  "Exploration",
+  "Art"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "public-notice-board",
+ "num": "",
+ "en": "Public Notice Board",
+ "cn": "公告栏",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Glass-fronted boards with official notices pinned in rows.",
+ "line_cn": "",
+ "uses": [
+  "Community",
+  "Announcements",
+  "Rules"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

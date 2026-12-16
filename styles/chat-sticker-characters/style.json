@@ -1,0 +1,20 @@
+{
+ "slug": "chat-sticker-characters",
+ "num": "",
+ "en": "Chat Sticker Characters",
+ "cn": "聊天表情贴纸角色",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "A set of characters with expressions and captions for messaging.",
+ "line_cn": "",
+ "uses": [
+  "Messaging",
+  "Branding",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

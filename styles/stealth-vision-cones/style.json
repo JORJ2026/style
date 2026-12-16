@@ -1,0 +1,20 @@
+{
+ "slug": "stealth-vision-cones",
+ "num": "",
+ "en": "Stealth Vision Cones",
+ "cn": "潜行视野锥",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Top-down levels with guards' vision cones and sneaking paths.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Timing",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

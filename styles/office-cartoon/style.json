@@ -1,0 +1,20 @@
+{
+ "slug": "office-cartoon",
+ "num": "",
+ "en": "Office Cartoon",
+ "cn": "办公室卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Cubicles, coffee machines and meetings with deadpan humour.",
+ "line_cn": "",
+ "uses": [
+  "Workplace",
+  "Humour",
+  "Teams"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

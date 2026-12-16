@@ -1,0 +1,20 @@
+{
+ "slug": "arcade-cabinet",
+ "num": "",
+ "en": "Arcade Cabinet",
+ "cn": "街机机台",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Upright cabinets with side art, marquee and glowing screen in a dark arcade.",
+ "line_cn": "",
+ "uses": [
+  "Nostalgia",
+  "Gaming history",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

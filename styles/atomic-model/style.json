@@ -1,0 +1,20 @@
+{
+ "slug": "atomic-model",
+ "num": "",
+ "en": "Atomic Model",
+ "cn": "原子模型图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Nucleus with electron shells or clouds.",
+ "line_cn": "",
+ "uses": [
+  "Chemistry",
+  "Physics",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

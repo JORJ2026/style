@@ -1,0 +1,20 @@
+{
+ "slug": "poster-series",
+ "num": "",
+ "en": "Poster Series",
+ "cn": "系列海报",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "A set of posters sharing a grid and style, shown side by side.",
+ "line_cn": "",
+ "uses": [
+  "Campaigns",
+  "Events",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

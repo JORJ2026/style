@@ -1,0 +1,20 @@
+{
+ "slug": "juggling-pattern-diagram",
+ "num": "",
+ "en": "Juggling Pattern Diagram",
+ "cn": "抛接杂耍图解",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Arcs of balls between hands with timing numbers.",
+ "line_cn": "",
+ "uses": [
+  "Patterns",
+  "Maths",
+  "Skills"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

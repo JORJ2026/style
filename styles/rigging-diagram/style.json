@@ -1,0 +1,20 @@
+{
+ "slug": "rigging-diagram",
+ "num": "",
+ "en": "Rigging Diagram",
+ "cn": "索具图解",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Masts, lines and blocks labelled for sailing ships.",
+ "line_cn": "",
+ "uses": [
+  "Sailing",
+  "History",
+  "Systems"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

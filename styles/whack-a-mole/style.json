@@ -1,0 +1,20 @@
+{
+ "slug": "whack-a-mole",
+ "num": "",
+ "en": "Whack-a-mole",
+ "cn": "打地鼠",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Moles popping from holes and being bopped with a mallet.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Problems",
+  "Reflexes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

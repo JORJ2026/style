@@ -1,0 +1,20 @@
+{
+ "slug": "bicycle-diagram",
+ "num": "",
+ "en": "Bicycle Diagram",
+ "cn": "自行车结构图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "A bicycle drawn with every part labelled and the chain path traced.",
+ "line_cn": "",
+ "uses": [
+  "Cycling",
+  "Mechanics",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

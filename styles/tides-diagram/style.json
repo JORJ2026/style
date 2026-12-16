@@ -1,0 +1,20 @@
+{
+ "slug": "tides-diagram",
+ "num": "",
+ "en": "Tides Diagram",
+ "cn": "潮汐成因图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Earth, Moon and Sun with water bulges and tide times.",
+ "line_cn": "",
+ "uses": [
+  "Oceans",
+  "Physics",
+  "Coasts"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

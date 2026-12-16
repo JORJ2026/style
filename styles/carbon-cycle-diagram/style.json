@@ -1,0 +1,20 @@
+{
+ "slug": "carbon-cycle-diagram",
+ "num": "",
+ "en": "Carbon Cycle Diagram",
+ "cn": "碳循环图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Carbon moving between air, plants, oceans and rocks with flux arrows.",
+ "line_cn": "",
+ "uses": [
+  "Climate",
+  "Ecology",
+  "Science"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

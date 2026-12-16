@@ -1,0 +1,20 @@
+{
+ "slug": "pruning-diagram",
+ "num": "",
+ "en": "Pruning Diagram",
+ "cn": "修剪示意图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Tree drawings with cut marks and before-after growth.",
+ "line_cn": "",
+ "uses": [
+  "Gardening",
+  "Editing",
+  "Growth"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

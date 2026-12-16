@@ -1,0 +1,20 @@
+{
+ "slug": "threading-path-diagram",
+ "num": "",
+ "en": "Threading Path Diagram",
+ "cn": "穿线路径图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Numbered guides showing how thread runs through a machine.",
+ "line_cn": "",
+ "uses": [
+  "Sewing",
+  "Machines",
+  "How-tos"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

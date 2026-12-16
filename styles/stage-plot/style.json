@@ -1,0 +1,20 @@
+{
+ "slug": "stage-plot",
+ "num": "",
+ "en": "Stage Plot",
+ "cn": "舞台布置图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Top-down stage with instrument, mic and monitor positions.",
+ "line_cn": "",
+ "uses": [
+  "Events",
+  "Music",
+  "Logistics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

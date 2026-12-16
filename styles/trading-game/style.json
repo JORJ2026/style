@@ -1,0 +1,20 @@
+{
+ "slug": "trading-game",
+ "num": "",
+ "en": "Trading Game",
+ "cn": "贸易游戏",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Routes between ports with goods and prices changing.",
+ "line_cn": "",
+ "uses": [
+  "Trade",
+  "Economics",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

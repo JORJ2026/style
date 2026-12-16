@@ -1,0 +1,20 @@
+{
+ "slug": "inventory-grid",
+ "num": "",
+ "en": "Inventory Grid",
+ "cn": "背包格子",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid backpack with items of different sizes packed tightly.",
+ "line_cn": "",
+ "uses": [
+  "Packing",
+  "Resources",
+  "Organisation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

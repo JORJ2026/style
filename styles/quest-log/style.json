@@ -1,0 +1,20 @@
+{
+ "slug": "quest-log",
+ "num": "",
+ "en": "Quest Log",
+ "cn": "任务日志",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A list of objectives with checkmarks and rewards.",
+ "line_cn": "",
+ "uses": [
+  "Goals",
+  "Onboarding",
+  "Projects"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

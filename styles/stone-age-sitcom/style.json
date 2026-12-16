@@ -1,0 +1,20 @@
+{
+ "slug": "stone-age-sitcom",
+ "num": "",
+ "en": "Stone-age Sitcom",
+ "cn": "石器时代卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Cave families using stone gadgets powered by animals.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Technology",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

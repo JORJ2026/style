@@ -1,0 +1,20 @@
+{
+ "slug": "shonen-battle-anime",
+ "num": "",
+ "en": "Shōnen Battle Anime",
+ "cn": "热血战斗番",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Speed lines, power auras, shouted attack names and dramatic close-ups.",
+ "line_cn": "",
+ "uses": [
+  "Perseverance",
+  "Youth",
+  "Action"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

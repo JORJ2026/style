@@ -1,0 +1,20 @@
+{
+ "slug": "walking-simulator",
+ "num": "",
+ "en": "Walking Simulator",
+ "cn": "步行模拟",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Slow first-person exploration of places with notes and voices.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Places",
+  "Memory"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "cooking-rush-game",
+ "num": "",
+ "en": "Cooking Rush Game",
+ "cn": "料理快手游戏",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Orders piling up, ingredients chopped and plates served against a timer.",
+ "line_cn": "",
+ "uses": [
+  "Teamwork",
+  "Multitasking",
+  "Food"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

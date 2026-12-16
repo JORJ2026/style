@@ -1,0 +1,20 @@
+{
+ "slug": "gag-manga-reactions",
+ "num": "",
+ "en": "Gag Manga Reactions",
+ "cn": "搞笑漫画表情",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Characters with sweat drops, blank eyes and vein marks reacting.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Reactions",
+  "Social"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

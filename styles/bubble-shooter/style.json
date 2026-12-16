@@ -1,0 +1,20 @@
+{
+ "slug": "bubble-shooter",
+ "num": "",
+ "en": "Bubble Shooter",
+ "cn": "泡泡龙",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A launcher shooting coloured bubbles to match and drop clusters.",
+ "line_cn": "",
+ "uses": [
+  "Fun",
+  "Angles",
+  "Puzzles"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

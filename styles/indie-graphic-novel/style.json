@@ -1,0 +1,20 @@
+{
+ "slug": "indie-graphic-novel",
+ "num": "",
+ "en": "Indie Graphic Novel",
+ "cn": "独立图像小说",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Quiet panels, limited colour and introspective pacing.",
+ "line_cn": "",
+ "uses": [
+  "Memoir",
+  "Reflection",
+  "Stories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

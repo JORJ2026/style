@@ -1,0 +1,20 @@
+{
+ "slug": "lighting-plot",
+ "num": "",
+ "en": "Lighting Plot",
+ "cn": "灯光布置图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Bars with lighting fixtures, channels and focus areas.",
+ "line_cn": "",
+ "uses": [
+  "Theatre",
+  "Events",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "moon-phases-diagram",
+ "num": "",
+ "en": "Moon Phases Diagram",
+ "cn": "月相图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Sun, Earth and Moon positions with the phase seen from Earth.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Kids",
+  "Calendars"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

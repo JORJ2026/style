@@ -1,0 +1,20 @@
+{
+ "slug": "magazine-cover-layout",
+ "num": "",
+ "en": "Magazine Cover Layout",
+ "cn": "杂志封面",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Masthead, cover image and coverlines stacked in hierarchy.",
+ "line_cn": "",
+ "uses": [
+  "Profiles",
+  "Features",
+  "Announcements"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

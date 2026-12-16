@@ -1,0 +1,20 @@
+{
+ "slug": "walker-guide-puzzle",
+ "num": "",
+ "en": "Walker Guide Puzzle",
+ "cn": "旅鼠式解谜",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Tiny walkers marching forward while you assign jobs to guide them.",
+ "line_cn": "",
+ "uses": [
+  "Teamwork",
+  "Leadership",
+  "Puzzles"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

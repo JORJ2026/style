@@ -1,0 +1,20 @@
+{
+ "slug": "grid-tactics",
+ "num": "",
+ "en": "Grid Tactics",
+ "cn": "战棋",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Isometric or top-down grid battles where units move tile by tile with highlighted ranges.",
+ "line_cn": "",
+ "uses": [
+  "Strategy",
+  "Planning",
+  "Games"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

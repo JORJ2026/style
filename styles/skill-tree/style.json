@@ -1,0 +1,20 @@
+{
+ "slug": "skill-tree",
+ "num": "",
+ "en": "Skill Tree",
+ "cn": "技能树",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Nodes branching into abilities unlocked with points.",
+ "line_cn": "",
+ "uses": [
+  "Learning",
+  "Careers",
+  "Growth"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

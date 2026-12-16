@@ -1,0 +1,20 @@
+{
+ "slug": "isometric-piping-drawing",
+ "num": "",
+ "en": "Isometric Piping Drawing",
+ "cn": "管道轴测图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Single-line pipe runs drawn on a 30° isometric grid with fittings, valves and flow arrows.",
+ "line_cn": "",
+ "uses": [
+  "Building services",
+  "Engineering",
+  "Homes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

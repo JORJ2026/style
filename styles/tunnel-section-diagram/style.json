@@ -1,0 +1,20 @@
+{
+ "slug": "tunnel-section-diagram",
+ "num": "",
+ "en": "Tunnel Section Diagram",
+ "cn": "隧道断面图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Circular tunnel sections with rings, tracks and services labelled.",
+ "line_cn": "",
+ "uses": [
+  "Infrastructure",
+  "Engineering",
+  "Cities"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

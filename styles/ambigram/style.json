@@ -1,0 +1,20 @@
+{
+ "slug": "ambigram",
+ "num": "",
+ "en": "Ambigram",
+ "cn": "双向字",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Words that read the same when rotated or mirrored.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Duality",
+  "Branding"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

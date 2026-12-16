@@ -1,0 +1,20 @@
+{
+ "slug": "letter-tiles-board",
+ "num": "",
+ "en": "Letter Tiles Board",
+ "cn": "字母方块拼词",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Wooden letter tiles with points placed on a grid to form words.",
+ "line_cn": "",
+ "uses": [
+  "Games",
+  "Vocabulary",
+  "Strategy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

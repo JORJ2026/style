@@ -1,0 +1,20 @@
+{
+ "slug": "bento-grid-layout",
+ "num": "",
+ "en": "Bento Grid Layout",
+ "cn": "便当格布局",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Rounded rectangles of varied sizes packing features into a tidy grid.",
+ "line_cn": "",
+ "uses": [
+  "Product",
+  "Features",
+  "Portfolios"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

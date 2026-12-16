@@ -1,0 +1,20 @@
+{
+ "slug": "three-lane-arena-map",
+ "num": "",
+ "en": "Three-lane Arena Map",
+ "cn": "三路竞技地图",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A map with three lanes, bases and towers seen from above.",
+ "line_cn": "",
+ "uses": [
+  "Esports",
+  "Teams",
+  "Strategy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

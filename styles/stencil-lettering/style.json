@@ -1,0 +1,20 @@
+{
+ "slug": "stencil-lettering",
+ "num": "",
+ "en": "Stencil Lettering",
+ "cn": "模板字",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Bold letters with bridges and gaps as if sprayed through cut stencils onto crates and walls.",
+ "line_cn": "",
+ "uses": [
+  "Logistics",
+  "Industrial",
+  "Design"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

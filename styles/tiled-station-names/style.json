@@ -1,0 +1,20 @@
+{
+ "slug": "tiled-station-names",
+ "num": "",
+ "en": "Tiled Station Names",
+ "cn": "瓷砖站名",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Station names in ceramic tile mosaics along platform walls.",
+ "line_cn": "",
+ "uses": [
+  "Transport",
+  "Places",
+  "Heritage"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

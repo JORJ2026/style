@@ -1,0 +1,20 @@
+{
+ "slug": "save-point",
+ "num": "",
+ "en": "Save Point",
+ "cn": "存档点",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A glowing object that saves progress, with a confirmation box.",
+ "line_cn": "",
+ "uses": [
+  "Backups",
+  "Milestones",
+  "Rest"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

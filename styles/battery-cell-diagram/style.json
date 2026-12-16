@@ -1,0 +1,20 @@
+{
+ "slug": "battery-cell-diagram",
+ "num": "",
+ "en": "Battery Cell Diagram",
+ "cn": "电池原理图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Anode, cathode, electrolyte with ions moving during charge and discharge.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "EVs",
+  "Technology"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

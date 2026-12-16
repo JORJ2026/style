@@ -1,0 +1,20 @@
+{
+ "slug": "anime-opening-sequence",
+ "num": "",
+ "en": "Anime Opening Sequence",
+ "cn": "动画片头",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Fast character introductions, running shots and title drop synced to a song.",
+ "line_cn": "",
+ "uses": [
+  "Intros",
+  "Teams",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

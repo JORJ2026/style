@@ -1,0 +1,20 @@
+{
+ "slug": "saturday-morning-adventure",
+ "num": "",
+ "en": "Saturday-morning Adventure Toon",
+ "cn": "周六早间冒险卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Bold outlines, team of heroes, vehicles and catchphrases with stock poses.",
+ "line_cn": "",
+ "uses": [
+  "Teams",
+  "Nostalgia",
+  "Adventure"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

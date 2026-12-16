@@ -1,0 +1,20 @@
+{
+ "slug": "pet-comedy-cartoon",
+ "num": "",
+ "en": "Pet Comedy Cartoon",
+ "cn": "宠物喜剧卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Mischievous cats and dogs causing chaos at home.",
+ "line_cn": "",
+ "uses": [
+  "Pets",
+  "Humour",
+  "Homes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

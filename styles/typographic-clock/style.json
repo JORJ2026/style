@@ -1,0 +1,20 @@
+{
+ "slug": "typographic-clock",
+ "num": "",
+ "en": "Typographic Clock",
+ "cn": "文字时钟",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Time shown by lighting words in a letter grid.",
+ "line_cn": "",
+ "uses": [
+  "Time",
+  "Design",
+  "Routines"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

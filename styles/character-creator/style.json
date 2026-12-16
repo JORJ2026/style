@@ -1,0 +1,20 @@
+{
+ "slug": "character-creator",
+ "num": "",
+ "en": "Character Creator",
+ "cn": "角色创建界面",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Sliders and options shaping a character before the game starts.",
+ "line_cn": "",
+ "uses": [
+  "Identity",
+  "Choices",
+  "Games"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

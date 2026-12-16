@@ -1,0 +1,20 @@
+{
+ "slug": "intersection-diagram",
+ "num": "",
+ "en": "Intersection Diagram",
+ "cn": "路口示意图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Top-down roads with lanes, signals and vehicle paths.",
+ "line_cn": "",
+ "uses": [
+  "Traffic",
+  "Urban design",
+  "Rules"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

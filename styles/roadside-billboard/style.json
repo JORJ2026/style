@@ -1,0 +1,20 @@
+{
+ "slug": "roadside-billboard",
+ "num": "",
+ "en": "Roadside Billboard",
+ "cn": "路边广告牌",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Large billboards on poles with big type and simple images seen from a car.",
+ "line_cn": "",
+ "uses": [
+  "Advertising",
+  "Roads",
+  "Brevity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

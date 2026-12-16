@@ -1,0 +1,20 @@
+{
+ "slug": "solar-panel-diagram",
+ "num": "",
+ "en": "Solar Panel Diagram",
+ "cn": "光伏原理图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Photons hitting cells, electrons flowing to an inverter and home.",
+ "line_cn": "",
+ "uses": [
+  "Energy",
+  "Renewables",
+  "Homes"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "card-solitaire",
+ "num": "",
+ "en": "Card Solitaire",
+ "cn": "纸牌接龙",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Cards in columns moved to foundations, cascading when won.",
+ "line_cn": "",
+ "uses": [
+  "Patience",
+  "Sorting",
+  "Nostalgia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

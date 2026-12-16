@@ -1,0 +1,20 @@
+{
+ "slug": "editorial-spread",
+ "num": "",
+ "en": "Editorial Spread",
+ "cn": "杂志内页跨页",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Double-page layouts with big image, pull quote and columns.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Interviews",
+  "Reports"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "chess-diagram",
+ "num": "",
+ "en": "Chess Diagram",
+ "cn": "国际象棋图解",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Board diagrams with pieces and arrows showing moves.",
+ "line_cn": "",
+ "uses": [
+  "Strategy",
+  "Puzzles",
+  "Games"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

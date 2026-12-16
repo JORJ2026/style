@@ -1,0 +1,20 @@
+{
+ "slug": "periodic-table-words",
+ "num": "",
+ "en": "Periodic Table Words",
+ "cn": "元素周期表拼词",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Words spelled with element tiles from the periodic table.",
+ "line_cn": "",
+ "uses": [
+  "Chemistry",
+  "Fun",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "signal-flags",
+ "num": "",
+ "en": "Signal Flags",
+ "cn": "信号旗",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Square and pennant maritime flags hoisted to spell messages.",
+ "line_cn": "",
+ "uses": [
+  "Maritime",
+  "Codes",
+  "Celebration"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "pause-menu",
+ "num": "",
+ "en": "Pause Menu",
+ "cn": "暂停菜单",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "The game freezes, blurs and a simple menu appears.",
+ "line_cn": "",
+ "uses": [
+  "Breaks",
+  "Reflection",
+  "Choices"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

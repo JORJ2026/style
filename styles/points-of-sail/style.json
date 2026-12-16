@@ -1,0 +1,20 @@
+{
+ "slug": "points-of-sail",
+ "num": "",
+ "en": "Points of Sail",
+ "cn": "帆船航向图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "A compass of wind directions with boats showing sail trim.",
+ "line_cn": "",
+ "uses": [
+  "Sailing",
+  "Physics",
+  "Outdoors"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

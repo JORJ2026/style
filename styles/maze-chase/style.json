@@ -1,0 +1,20 @@
+{
+ "slug": "maze-chase",
+ "num": "",
+ "en": "Maze Chase",
+ "cn": "迷宫追逐",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A hungry hero eating dots in a maze while chasers roam.",
+ "line_cn": "",
+ "uses": [
+  "Fun",
+  "Strategy",
+  "Retro"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

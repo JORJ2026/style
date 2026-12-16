@@ -1,0 +1,20 @@
+{
+ "slug": "claw-machine",
+ "num": "",
+ "en": "Claw Machine",
+ "cn": "抓娃娃机",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A claw descending over plushies in a glass case.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Persistence",
+  "Arcade"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

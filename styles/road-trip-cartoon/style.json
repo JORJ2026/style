@@ -1,0 +1,20 @@
+{
+ "slug": "road-trip-cartoon",
+ "num": "",
+ "en": "Road Trip Cartoon",
+ "cn": "公路旅行卡通",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "A family car on winding roads with sights out the window.",
+ "line_cn": "",
+ "uses": [
+  "Families",
+  "Travel",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

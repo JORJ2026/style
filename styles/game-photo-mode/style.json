@@ -1,0 +1,20 @@
+{
+ "slug": "game-photo-mode",
+ "num": "",
+ "en": "Game Photo Mode",
+ "cn": "游戏拍照模式",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A paused game with camera controls, filters and frames.",
+ "line_cn": "",
+ "uses": [
+  "Photography",
+  "Moments",
+  "Games"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

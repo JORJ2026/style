@@ -1,0 +1,20 @@
+{
+ "slug": "cooking-anime",
+ "num": "",
+ "en": "Cooking Anime",
+ "cn": "美食番",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Glistening food close-ups, sparkle effects and dramatic tasting reactions.",
+ "line_cn": "",
+ "uses": [
+  "Food",
+  "Recipes",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

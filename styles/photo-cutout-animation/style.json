@@ -1,0 +1,20 @@
+{
+ "slug": "photo-cutout-animation",
+ "num": "",
+ "en": "Photo Cut-out Animation",
+ "cn": "照片剪贴动画",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Old photos and engravings cut out and animated absurdly.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "History",
+  "Transitions"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

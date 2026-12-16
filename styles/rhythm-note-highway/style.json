@@ -1,0 +1,20 @@
+{
+ "slug": "rhythm-note-highway",
+ "num": "",
+ "en": "Rhythm Note Highway",
+ "cn": "音游下落轨道",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Notes scroll down lanes toward a hit line with combo counters.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Timing",
+  "Practice"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

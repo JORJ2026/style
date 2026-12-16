@@ -1,0 +1,20 @@
+{
+ "slug": "fishing-minigame",
+ "num": "",
+ "en": "Fishing Minigame",
+ "cn": "钓鱼小游戏",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "A bobber, a tension bar and a fish to reel in.",
+ "line_cn": "",
+ "uses": [
+  "Relaxation",
+  "Patience",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

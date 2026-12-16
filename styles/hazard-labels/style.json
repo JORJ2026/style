@@ -1,0 +1,20 @@
+{
+ "slug": "hazard-labels",
+ "num": "",
+ "en": "Hazard Labels",
+ "cn": "危险品标签",
+ "category_en": "Graphic & Type",
+ "category_cn": "平面排版",
+ "film": "",
+ "film_cn": "",
+ "line": "Diamond warning labels with pictograms and numbers.",
+ "line_cn": "",
+ "uses": [
+  "Safety",
+  "Logistics",
+  "Chemistry"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

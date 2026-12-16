@@ -1,0 +1,20 @@
+{
+ "slug": "high-fantasy-anime",
+ "num": "",
+ "en": "High Fantasy Anime",
+ "cn": "奇幻番",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "Painted fantasy landscapes, guild halls and cel-shaded adventurers with glowing magic circles.",
+ "line_cn": "",
+ "uses": [
+  "Fantasy",
+  "Learning",
+  "Adventure"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

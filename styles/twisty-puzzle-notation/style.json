@@ -1,0 +1,20 @@
+{
+ "slug": "twisty-puzzle-notation",
+ "num": "",
+ "en": "Twisty Puzzle Notation",
+ "cn": "魔方公式图解",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Cube diagrams with turn arrows and letter notation.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Algorithms",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

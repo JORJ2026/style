@@ -1,0 +1,20 @@
+{
+ "slug": "rotating-perspective-puzzle",
+ "num": "",
+ "en": "Rotating Perspective Puzzle",
+ "cn": "视角旋转解谜",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Impossible structures that connect when the view rotates.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Perception",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

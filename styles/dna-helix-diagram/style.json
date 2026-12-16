@@ -1,0 +1,20 @@
+{
+ "slug": "dna-helix-diagram",
+ "num": "",
+ "en": "DNA Double Helix Diagram",
+ "cn": "DNA 双螺旋图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Two strands twisting with base pairs as coloured rungs.",
+ "line_cn": "",
+ "uses": [
+  "Genetics",
+  "Biology",
+  "Education"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

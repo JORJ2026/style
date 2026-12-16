@@ -1,0 +1,20 @@
+{
+ "slug": "orbit-diagram",
+ "num": "",
+ "en": "Orbit Diagram",
+ "cn": "轨道示意图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Ellipses, foci and planets with sweep areas.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Physics",
+  "Space"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "tile-matching-solitaire",
+ "num": "",
+ "en": "Tile-matching Solitaire",
+ "cn": "麻将连连看",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Stacked tiles removed in matching pairs.",
+ "line_cn": "",
+ "uses": [
+  "Relaxation",
+  "Patterns",
+  "Focus"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

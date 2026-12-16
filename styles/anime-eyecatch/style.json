@@ -1,0 +1,20 @@
+{
+ "slug": "anime-eyecatch",
+ "num": "",
+ "en": "Anime Eyecatch",
+ "cn": "动画眼睛卡",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "film": "",
+ "film_cn": "",
+ "line": "A short illustrated card marking a mid-episode break.",
+ "line_cn": "",
+ "uses": [
+  "Transitions",
+  "Chapters",
+  "Humour"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

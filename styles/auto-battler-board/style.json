@@ -1,0 +1,20 @@
+{
+ "slug": "auto-battler-board",
+ "num": "",
+ "en": "Auto Battler Board",
+ "cn": "自走棋",
+ "category_en": "Games",
+ "category_cn": "电子游戏",
+ "film": "",
+ "film_cn": "",
+ "line": "Units placed on a board then fighting automatically.",
+ "line_cn": "",
+ "uses": [
+  "Strategy",
+  "Teams",
+  "Games"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

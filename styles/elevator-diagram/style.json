@@ -1,0 +1,20 @@
+{
+ "slug": "elevator-diagram",
+ "num": "",
+ "en": "Elevator Diagram",
+ "cn": "电梯原理图",
+ "category_en": "Line Diagrams",
+ "category_cn": "线稿图解",
+ "film": "",
+ "film_cn": "",
+ "line": "Car, counterweight, cables and pulley in a shaft.",
+ "line_cn": "",
+ "uses": [
+  "Engineering",
+  "Buildings",
+  "Physics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
