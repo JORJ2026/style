@@ -1,0 +1,20 @@
+{
+ "slug": "solar-eclipse",
+ "num": "",
+ "en": "Solar Eclipse",
+ "cn": "日食",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "The moon covering the sun, corona glowing and daylight dimming.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Awe",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

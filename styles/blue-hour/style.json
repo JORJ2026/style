@@ -1,0 +1,20 @@
+{
+ "slug": "blue-hour",
+ "num": "",
+ "en": "Blue Hour",
+ "cn": "蓝调时刻",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "City and landscape in deep blue twilight with first lights coming on.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Calm",
+  "Transitions"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

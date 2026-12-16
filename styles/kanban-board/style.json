@@ -1,0 +1,20 @@
+{
+ "slug": "kanban-board",
+ "num": "",
+ "en": "Kanban Board",
+ "cn": "看板",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Cards moving across To do, Doing and Done columns.",
+ "line_cn": "",
+ "uses": [
+  "Projects",
+  "Teams",
+  "Workflow"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

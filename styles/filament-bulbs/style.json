@@ -1,0 +1,20 @@
+{
+ "slug": "filament-bulbs",
+ "num": "",
+ "en": "Filament Bulbs",
+ "cn": "灯丝灯泡",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Exposed glowing filaments in glass bulbs hanging in dark rooms.",
+ "line_cn": "",
+ "uses": [
+  "Ideas",
+  "Interiors",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

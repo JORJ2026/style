@@ -1,0 +1,20 @@
+{
+ "slug": "qr-scan-flow",
+ "num": "",
+ "en": "QR Scan Flow",
+ "cn": "扫码流程",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A phone camera finding a code, a frame snapping, and a page opening.",
+ "line_cn": "",
+ "uses": [
+  "Retail",
+  "Tickets",
+  "Menus"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

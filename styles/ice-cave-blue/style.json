@@ -1,0 +1,20 @@
+{
+ "slug": "ice-cave-blue",
+ "num": "",
+ "en": "Ice Cave Blue",
+ "cn": "冰洞蓝光",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Glowing blue light filtering through glacier ice.",
+ "line_cn": "",
+ "uses": [
+  "Climate",
+  "Nature",
+  "Wonder"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

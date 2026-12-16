@@ -1,0 +1,20 @@
+{
+ "slug": "music-player",
+ "num": "",
+ "en": "Music Player",
+ "cn": "音乐播放器",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Album art, progress bar and controls with waveform.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Playlists",
+  "Moods"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

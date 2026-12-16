@@ -1,0 +1,20 @@
+{
+ "slug": "recipe-app",
+ "num": "",
+ "en": "Recipe App",
+ "cn": "菜谱应用",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Ingredients, step cards and timers on a phone propped in the kitchen.",
+ "line_cn": "",
+ "uses": [
+  "Cooking",
+  "Steps",
+  "Timing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

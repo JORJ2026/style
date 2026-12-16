@@ -1,0 +1,20 @@
+{
+ "slug": "embers",
+ "num": "",
+ "en": "Embers",
+ "cn": "余烬",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Glowing coals pulsing orange and fading to ash.",
+ "line_cn": "",
+ "uses": [
+  "Endings",
+  "Warmth",
+  "Memory"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

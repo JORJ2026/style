@@ -1,0 +1,20 @@
+{
+ "slug": "lock-screen-widgets",
+ "num": "",
+ "en": "Lock Screen Widgets",
+ "cn": "锁屏小组件",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Glanceable widgets over a wallpaper with time and notifications.",
+ "line_cn": "",
+ "uses": [
+  "Info design",
+  "Habits",
+  "Daily life"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "cloud-sync",
+ "num": "",
+ "en": "Cloud Sync",
+ "cn": "云同步",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Files uploading with progress, devices syncing and checkmarks.",
+ "line_cn": "",
+ "uses": [
+  "Backups",
+  "Tech",
+  "Collaboration"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

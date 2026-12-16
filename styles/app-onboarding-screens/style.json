@@ -1,0 +1,20 @@
+{
+ "slug": "app-onboarding-screens",
+ "num": "",
+ "en": "App Onboarding Screens",
+ "cn": "应用引导页",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Swipeable intro screens with illustrations and dots.",
+ "line_cn": "",
+ "uses": [
+  "Product",
+  "Onboarding",
+  "UX"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "jacobs-ladder-arc",
+ "num": "",
+ "en": "Jacob's Ladder Arc",
+ "cn": "雅各布天梯电弧",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "An electric arc climbing between two rods, snapping at the top.",
+ "line_cn": "",
+ "uses": [
+  "Science",
+  "Electricity",
+  "Cycles"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

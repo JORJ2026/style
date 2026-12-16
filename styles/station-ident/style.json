@@ -1,0 +1,20 @@
+{
+ "slug": "station-ident",
+ "num": "",
+ "en": "Station Ident",
+ "cn": "电视台呼号片头",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Short logo animations between programmes with a jingle.",
+ "line_cn": "",
+ "uses": [
+  "Branding",
+  "Transitions",
+  "Media"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

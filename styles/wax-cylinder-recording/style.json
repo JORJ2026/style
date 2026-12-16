@@ -1,0 +1,20 @@
+{
+ "slug": "wax-cylinder-recording",
+ "num": "",
+ "en": "Wax Cylinder Recording",
+ "cn": "蜡筒录音",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "A horn and rotating wax cylinder capturing scratchy early sound.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Sound",
+  "Archives"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

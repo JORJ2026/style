@@ -1,0 +1,20 @@
+{
+ "slug": "translation-app",
+ "num": "",
+ "en": "Translation App",
+ "cn": "翻译应用",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Two-panel translation with languages swapping and camera translate.",
+ "line_cn": "",
+ "uses": [
+  "Travel",
+  "Language",
+  "Communication"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

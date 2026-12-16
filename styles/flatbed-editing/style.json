@@ -1,0 +1,20 @@
+{
+ "slug": "flatbed-editing",
+ "num": "",
+ "en": "Flatbed Editing",
+ "cn": "平台剪辑台",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Film running across a flatbed viewer, grease pencil marks, trims on hooks.",
+ "line_cn": "",
+ "uses": [
+  "Film craft",
+  "Editing",
+  "History"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

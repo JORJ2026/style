@@ -1,0 +1,20 @@
+{
+ "slug": "weather-app",
+ "num": "",
+ "en": "Weather App",
+ "cn": "天气应用",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Cards of temperature, hourly strip and animated conditions.",
+ "line_cn": "",
+ "uses": [
+  "Weather",
+  "Planning",
+  "Daily life"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "smart-tv-home",
+ "num": "",
+ "en": "Smart TV Home Screen",
+ "cn": "智能电视主页",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of tiles and a remote-controlled focus highlight.",
+ "line_cn": "",
+ "uses": [
+  "Media",
+  "Choices",
+  "Habits"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "light-through-blinds",
+ "num": "",
+ "en": "Light Through Blinds",
+ "cn": "百叶窗光影",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Striped light across walls and faces moving with the sun.",
+ "line_cn": "",
+ "uses": [
+  "Mood",
+  "Interiors",
+  "Time"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

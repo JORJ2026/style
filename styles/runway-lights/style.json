@@ -1,0 +1,20 @@
+{
+ "slug": "runway-lights",
+ "num": "",
+ "en": "Runway Lights",
+ "cn": "跑道灯",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of runway and approach lights at night guiding planes.",
+ "line_cn": "",
+ "uses": [
+  "Aviation",
+  "Guidance",
+  "Travel"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

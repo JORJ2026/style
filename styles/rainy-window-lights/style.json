@@ -1,0 +1,20 @@
+{
+ "slug": "rainy-window-lights",
+ "num": "",
+ "en": "Rainy Window Lights",
+ "cn": "雨窗灯影",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "City lights blurred through a rain-streaked window.",
+ "line_cn": "",
+ "uses": [
+  "Mood",
+  "Cities",
+  "Reflection"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

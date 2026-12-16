@@ -1,0 +1,20 @@
+{
+ "slug": "stadium-floodlights",
+ "num": "",
+ "en": "Stadium Floodlights",
+ "cn": "体育场照明",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Banks of floodlights switching on over a pitch at dusk.",
+ "line_cn": "",
+ "uses": [
+  "Sport",
+  "Events",
+  "Anticipation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

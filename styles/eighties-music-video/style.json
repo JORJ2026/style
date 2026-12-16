@@ -1,0 +1,20 @@
+{
+ "slug": "eighties-music-video",
+ "num": "",
+ "en": "80s Music Video",
+ "cn": "80 年代音乐录像",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Smoke, neon, slow pans across performers and video effects.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Nostalgia",
+  "Parody"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

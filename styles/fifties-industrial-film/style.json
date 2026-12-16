@@ -1,0 +1,20 @@
+{
+ "slug": "fifties-industrial-film",
+ "num": "",
+ "en": "1950s Industrial Film",
+ "cn": "50 年代工业宣传片",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Optimistic narrators touring factories with charts and smiling workers.",
+ "line_cn": "",
+ "uses": [
+  "History",
+  "Manufacturing",
+  "Parody"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

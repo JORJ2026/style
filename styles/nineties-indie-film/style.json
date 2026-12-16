@@ -1,0 +1,20 @@
+{
+ "slug": "nineties-indie-film",
+ "num": "",
+ "en": "90s Indie Film",
+ "cn": "90 年代独立电影",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Grainy 16mm, long conversations, diners and handheld wanders.",
+ "line_cn": "",
+ "uses": [
+  "Stories",
+  "Dialogue",
+  "Culture"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

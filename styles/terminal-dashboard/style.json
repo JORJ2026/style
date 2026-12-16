@@ -1,0 +1,20 @@
+{
+ "slug": "terminal-dashboard",
+ "num": "",
+ "en": "Terminal Dashboard",
+ "cn": "终端仪表盘",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Text-mode panels with ASCII bar graphs, sparklines and live stats.",
+ "line_cn": "",
+ "uses": [
+  "DevOps",
+  "Monitoring",
+  "Tech"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

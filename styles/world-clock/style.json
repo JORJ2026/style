@@ -1,0 +1,20 @@
+{
+ "slug": "world-clock",
+ "num": "",
+ "en": "World Clock",
+ "cn": "世界时钟",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Rows of cities with times and day-night arcs.",
+ "line_cn": "",
+ "uses": [
+  "Global",
+  "Time zones",
+  "Travel"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

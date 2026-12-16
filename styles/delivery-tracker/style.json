@@ -1,0 +1,20 @@
+{
+ "slug": "delivery-tracker",
+ "num": "",
+ "en": "Delivery Tracker",
+ "cn": "配送追踪",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A map with a moving courier icon and status steps.",
+ "line_cn": "",
+ "uses": [
+  "Logistics",
+  "Services",
+  "Waiting"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

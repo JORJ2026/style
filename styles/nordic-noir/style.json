@@ -1,0 +1,20 @@
+{
+ "slug": "nordic-noir",
+ "num": "",
+ "en": "Nordic Noir",
+ "cn": "北欧黑色剧",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Cold grey landscapes, minimal interiors and quiet investigators.",
+ "line_cn": "",
+ "uses": [
+  "Mystery",
+  "Nature",
+  "Drama"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

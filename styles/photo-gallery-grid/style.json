@@ -1,0 +1,20 @@
+{
+ "slug": "photo-gallery-grid",
+ "num": "",
+ "en": "Photo Gallery Grid",
+ "cn": "相册网格",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A grid of thumbnails, one tapped to full screen.",
+ "line_cn": "",
+ "uses": [
+  "Memories",
+  "Portfolios",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

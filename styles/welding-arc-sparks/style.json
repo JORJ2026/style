@@ -1,0 +1,20 @@
+{
+ "slug": "welding-arc-sparks",
+ "num": "",
+ "en": "Welding Arc Sparks",
+ "cn": "电焊弧光",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Blinding arc light with sparks flying through a dark workshop.",
+ "line_cn": "",
+ "uses": [
+  "Trades",
+  "Manufacturing",
+  "Joining"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

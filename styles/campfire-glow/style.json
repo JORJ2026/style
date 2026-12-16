@@ -1,0 +1,20 @@
+{
+ "slug": "campfire-glow",
+ "num": "",
+ "en": "Campfire Glow",
+ "cn": "篝火光",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Faces lit by flickering firelight under stars.",
+ "line_cn": "",
+ "uses": [
+  "Outdoors",
+  "Stories",
+  "Community"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

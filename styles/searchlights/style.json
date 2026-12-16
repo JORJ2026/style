@@ -1,0 +1,20 @@
+{
+ "slug": "searchlights",
+ "num": "",
+ "en": "Searchlights",
+ "cn": "探照灯",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Crossing beams sweeping the night sky at premieres.",
+ "line_cn": "",
+ "uses": [
+  "Events",
+  "Openings",
+  "Spectacle"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

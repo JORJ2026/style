@@ -1,0 +1,20 @@
+{
+ "slug": "screwball-comedy",
+ "num": "",
+ "en": "Screwball Comedy",
+ "cn": "神经喜剧",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Fast-talking dialogue, doors slamming and witty banter in black and white.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Dialogue",
+  "Relationships"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "laser-grid-maze",
+ "num": "",
+ "en": "Laser Grid Maze",
+ "cn": "激光迷阵",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "A room crossed by thin laser beams to navigate through.",
+ "line_cn": "",
+ "uses": [
+  "Puzzles",
+  "Challenges",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

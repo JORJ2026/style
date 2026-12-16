@@ -1,0 +1,20 @@
+{
+ "slug": "film-leader-countdown",
+ "num": "",
+ "en": "Film Leader",
+ "cn": "胶片片头倒数",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Academy-style countdown with sweeping hand and numbers.",
+ "line_cn": "",
+ "uses": [
+  "Openings",
+  "Film",
+  "Anticipation"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "moonlit-night",
+ "num": "",
+ "en": "Moonlit Night",
+ "cn": "月光夜色",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Silver moonlight on water and fields, soft shadows and a bright moon.",
+ "line_cn": "",
+ "uses": [
+  "Night",
+  "Calm",
+  "Folklore"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

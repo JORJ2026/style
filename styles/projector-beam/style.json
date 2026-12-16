@@ -1,0 +1,20 @@
+{
+ "slug": "projector-beam",
+ "num": "",
+ "en": "Projector Beam",
+ "cn": "放映光束",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "A beam of light cutting through dust in a dark room toward a screen.",
+ "line_cn": "",
+ "uses": [
+  "Cinema",
+  "Stories",
+  "Memories"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

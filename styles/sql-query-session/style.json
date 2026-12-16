@@ -1,0 +1,20 @@
+{
+ "slug": "sql-query-session",
+ "num": "",
+ "en": "SQL Query Session",
+ "cn": "SQL 查询会话",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A query typed, run and a result table appearing.",
+ "line_cn": "",
+ "uses": [
+  "Data",
+  "Analysis",
+  "Teaching"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

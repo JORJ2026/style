@@ -1,0 +1,20 @@
+{
+ "slug": "ferris-wheel-lights",
+ "num": "",
+ "en": "Ferris Wheel Lights",
+ "cn": "摩天轮灯光",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "A turning wheel of patterned lights at a night fair.",
+ "line_cn": "",
+ "uses": [
+  "Fairs",
+  "Romance",
+  "Cycles"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

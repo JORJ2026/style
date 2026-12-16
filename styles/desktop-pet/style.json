@@ -1,0 +1,20 @@
+{
+ "slug": "desktop-pet",
+ "num": "",
+ "en": "Desktop Pet",
+ "cn": "桌面宠物",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A tiny creature walking over windows and the taskbar.",
+ "line_cn": "",
+ "uses": [
+  "Humour",
+  "Nostalgia",
+  "Productivity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

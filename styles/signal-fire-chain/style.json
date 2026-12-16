@@ -1,0 +1,20 @@
+{
+ "slug": "signal-fire-chain",
+ "num": "",
+ "en": "Signal Fire Chain",
+ "cn": "烽火传讯",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Beacons lighting one after another across hilltops.",
+ "line_cn": "",
+ "uses": [
+  "Communication",
+  "History",
+  "Networks"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

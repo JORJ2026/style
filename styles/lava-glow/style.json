@@ -1,0 +1,20 @@
+{
+ "slug": "lava-glow",
+ "num": "",
+ "en": "Lava Glow",
+ "cn": "熔岩光",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Molten rock glowing orange with cooling black crust cracking.",
+ "line_cn": "",
+ "uses": [
+  "Geology",
+  "Nature",
+  "Energy"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

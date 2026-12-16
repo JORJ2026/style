@@ -1,0 +1,20 @@
+{
+ "slug": "word-processor-document",
+ "num": "",
+ "en": "Word Processor Document",
+ "cn": "文字处理文档",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A page with a ruler, cursor typing and formatting applied.",
+ "line_cn": "",
+ "uses": [
+  "Writing",
+  "School",
+  "Office"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

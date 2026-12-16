@@ -1,0 +1,20 @@
+{
+ "slug": "live-captions",
+ "num": "",
+ "en": "Live Captions",
+ "cn": "实时字幕",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Captions appearing word by word under speakers, correcting as they go.",
+ "line_cn": "",
+ "uses": [
+  "Accessibility",
+  "Meetings",
+  "Speech tech"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

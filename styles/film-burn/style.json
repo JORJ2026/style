@@ -1,0 +1,20 @@
+{
+ "slug": "film-burn",
+ "num": "",
+ "en": "Film Burn",
+ "cn": "胶片烧穿",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "The frame melting and burning through when the projector stops.",
+ "line_cn": "",
+ "uses": [
+  "Transitions",
+  "Endings",
+  "Drama"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

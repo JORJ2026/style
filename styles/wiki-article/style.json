@@ -1,0 +1,20 @@
+{
+ "slug": "wiki-article",
+ "num": "",
+ "en": "Wiki Article",
+ "cn": "百科词条页",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "An encyclopedia page with infobox, citations and links.",
+ "line_cn": "",
+ "uses": [
+  "Knowledge",
+  "Research",
+  "Curiosity"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "headlights-in-tunnels",
+ "num": "",
+ "en": "Headlights in Tunnels",
+ "cn": "隧道车灯",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Repeating tunnel lights sweeping over a car interior.",
+ "line_cn": "",
+ "uses": [
+  "Journeys",
+  "Transitions",
+  "Mood"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

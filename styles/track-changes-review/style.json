@@ -1,0 +1,20 @@
+{
+ "slug": "track-changes-review",
+ "num": "",
+ "en": "Track Changes Review",
+ "cn": "修订批注",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Document with coloured insertions, strikethroughs and margin comments.",
+ "line_cn": "",
+ "uses": [
+  "Editing",
+  "Collaboration",
+  "Writing"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "oil-slick-iridescence",
+ "num": "",
+ "en": "Oil Slick Iridescence",
+ "cn": "油膜虹彩",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Rainbow swirls on wet pavement or water from thin films.",
+ "line_cn": "",
+ "uses": [
+  "Physics",
+  "Cities",
+  "Environment"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "backlit-lightbox-signs",
+ "num": "",
+ "en": "Backlit Lightbox Signs",
+ "cn": "灯箱招牌",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Glowing box signs over shops and streets at night.",
+ "line_cn": "",
+ "uses": [
+  "Cities",
+  "Business",
+  "Night"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "vinyl-record",
+ "num": "",
+ "en": "Vinyl Record",
+ "cn": "黑胶唱片",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "A record spinning, needle dropping, grooves glinting.",
+ "line_cn": "",
+ "uses": [
+  "Music",
+  "Nostalgia",
+  "Collections"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

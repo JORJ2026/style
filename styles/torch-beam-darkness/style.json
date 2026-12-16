@@ -1,0 +1,20 @@
+{
+ "slug": "torch-beam-darkness",
+ "num": "",
+ "en": "Torch Beam in Darkness",
+ "cn": "手电光束",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "A handheld torch revealing parts of a dark space.",
+ "line_cn": "",
+ "uses": [
+  "Exploration",
+  "Mystery",
+  "Discovery"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

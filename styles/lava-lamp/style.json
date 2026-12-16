@@ -1,0 +1,20 @@
+{
+ "slug": "lava-lamp",
+ "num": "",
+ "en": "Lava Lamp",
+ "cn": "熔岩灯",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Wax blobs rising and falling in a glowing lamp.",
+ "line_cn": "",
+ "uses": [
+  "Retro",
+  "Calm",
+  "Physics"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

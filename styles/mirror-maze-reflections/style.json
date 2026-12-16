@@ -1,0 +1,20 @@
+{
+ "slug": "mirror-maze-reflections",
+ "num": "",
+ "en": "Mirror Maze Reflections",
+ "cn": "镜子迷宫",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Endless reflections of a person in angled mirrors.",
+ "line_cn": "",
+ "uses": [
+  "Perception",
+  "Identity",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

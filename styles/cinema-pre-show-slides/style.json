@@ -1,0 +1,20 @@
+{
+ "slug": "cinema-pre-show-slides",
+ "num": "",
+ "en": "Cinema Pre-show Slides",
+ "cn": "影院映前广告幻灯",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Static local ads and trivia slides on a big screen before the film.",
+ "line_cn": "",
+ "uses": [
+  "Local business",
+  "Nostalgia",
+  "Trivia"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

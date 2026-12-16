@@ -1,0 +1,20 @@
+{
+ "slug": "kinetic-light-sculpture",
+ "num": "",
+ "en": "Kinetic Light Sculpture",
+ "cn": "动态光雕塑",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "Hundreds of suspended lights rising and falling in waves.",
+ "line_cn": "",
+ "uses": [
+  "Art",
+  "Data",
+  "Events"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

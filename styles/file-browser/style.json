@@ -1,0 +1,20 @@
+{
+ "slug": "file-browser",
+ "num": "",
+ "en": "File Browser",
+ "cn": "文件管理器",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Folders opening into folders, files dragged and sorted.",
+ "line_cn": "",
+ "uses": [
+  "Organisation",
+  "Humour",
+  "Data"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

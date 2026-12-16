@@ -1,0 +1,20 @@
+{
+ "slug": "api-request-inspector",
+ "num": "",
+ "en": "API Request Inspector",
+ "cn": "接口请求检查器",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Request and response panels with headers, JSON and status codes.",
+ "line_cn": "",
+ "uses": [
+  "Software",
+  "APIs",
+  "Debugging"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

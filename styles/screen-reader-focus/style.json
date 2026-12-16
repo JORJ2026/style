@@ -1,0 +1,20 @@
+{
+ "slug": "screen-reader-focus",
+ "num": "",
+ "en": "Screen Reader Focus",
+ "cn": "读屏焦点",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "A focus ring moving element by element with spoken labels shown as captions.",
+ "line_cn": "",
+ "uses": [
+  "Accessibility",
+  "UX",
+  "Inclusion"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

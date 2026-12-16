@@ -1,0 +1,20 @@
+{
+ "slug": "screensavers",
+ "num": "",
+ "en": "Screensavers",
+ "cn": "屏幕保护程序",
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "",
+ "film_cn": "",
+ "line": "Flying objects, pipes and bouncing logos on a dark screen.",
+ "line_cn": "",
+ "uses": [
+  "Nostalgia",
+  "Idle",
+  "Fun"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

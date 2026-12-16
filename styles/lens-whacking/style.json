@@ -1,0 +1,20 @@
+{
+ "slug": "lens-whacking",
+ "num": "",
+ "en": "Lens Whacking",
+ "cn": "脱卸镜头漏光",
+ "category_en": "Film & Tape",
+ "category_cn": "胶片录像",
+ "film": "",
+ "film_cn": "",
+ "line": "Light leaks and dreamy focus from a detached lens moved by hand.",
+ "line_cn": "",
+ "uses": [
+  "Dreams",
+  "Memory",
+  "Romance"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "milky-way-sky",
+ "num": "",
+ "en": "Milky Way Sky",
+ "cn": "银河星空",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "A dark sky with the band of the galaxy arching over a landscape.",
+ "line_cn": "",
+ "uses": [
+  "Astronomy",
+  "Nature",
+  "Wonder"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "match-strike",
+ "num": "",
+ "en": "Match Strike",
+ "cn": "擦火柴",
+ "category_en": "Light & Lines",
+ "category_cn": "发光线条",
+ "film": "",
+ "film_cn": "",
+ "line": "A match striking, flaring and burning down in darkness.",
+ "line_cn": "",
+ "uses": [
+  "Ideas",
+  "Beginnings",
+  "Drama"
+ ],
+ "frame_sec": 0,
+ "dur": 0,
+ "extended": true
+}
